@@ -143,7 +143,7 @@ class Analyzator:
     def __init__(self, config: dict, profil: str):
         self.c = config
         self.profil = profil
-        self.client = anthropic.Anthropic()
+        self.client = anthropic.Anthropic(max_retries=6)  # viac pokusov pri limitoch API
         self.system = [{"type": "text", "text": SYSTEM},
                        {"type": "text", "text": "PROFIL MESTA LIPANY:\n" + profil,
                         "cache_control": {"type": "ephemeral"}}]

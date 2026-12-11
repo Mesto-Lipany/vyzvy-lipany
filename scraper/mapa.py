@@ -217,9 +217,13 @@ def parsuj_detail(html: str, v: Vyzva) -> Vyzva:
     def spoj(k: str) -> str:
         return " ".join(hodnoty.get(k, [])).strip()
 
-    h1 = soup.find("h1")
-    if h1 and len(h1.get_text(strip=True)) > 6:
-        v.nazov = " ".join(h1.get_text(" ").split())
+    # názov: zo zoznamu; nadpis z detailu len ak chýba (h1 na webe je často len „Mapa partnerstva“)
+    if len(v.nazov) < 6 or "mapa partnerstva" in v.nazov.lower():
+        for h in obsah.find_all(["h1", "h2", "h3"]) + soup.find_all(["h1", "h2"]):
+            t = " ".join(h.get_text(" ").split())
+            if len(t) > 6 and "mapa partnerstva" not in t.lower() and t.lower().rstrip(":") not in POLIA:
+                v.nazov = t
+                break
     if hodnoty.get("datum_vyhlasenia"):
         v.datum_vyhlasenia = parse_datum(spoj("datum_vyhlasenia")) or v.datum_vyhlasenia
     if "datum_ukoncenia" in hodnoty:

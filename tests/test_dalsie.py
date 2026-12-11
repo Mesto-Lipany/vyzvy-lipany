@@ -92,3 +92,22 @@ def test_cely_beh_offline(monkeypatch, tmp_path):
     assert "Mapa partnerstva" in {v["zdroj"] for v in out["vyzvy"]}
     assert "Obnovme si svoj dom 2027" in {v["nazov"] for v in out["vyzvy"]}
     assert all(v.get("analyza") for v in out["vyzvy"])
+
+
+def test_chyba_jednej_vyzvy_nezhodi_beh(monkeypatch, tmp_path, capsys):
+    from scraper import pipeline, analyza, itms
+    from tests.test_pipeline import ZOZNAM, DETAIL
+    monkeypatch.setattr(mapa, "stiahni", lambda url, s=None, pokusy=3: DETAIL if "vyzvy=" in url else ZOZNAM)
+    monkeypatch.setattr(dalsie, "nacitaj_zdroje", lambda *a: [])
+    monkeypatch.setattr(itms, "nacitaj_detail", lambda *a: (None, None))
+
+    class Padajuci:
+        def __init__(self, c, p): pass
+        def zatried(self, v): raise RuntimeError("API 429 rate limit")
+
+    monkeypatch.setattr(analyza, "Analyzator", Padajuci)
+    monkeypatch.setattr(pipeline, "STAV", tmp_path / "stav.json")
+    monkeypatch.setattr(pipeline, "WEB_DATA", tmp_path / "web")
+    pipeline.spusti()  # nesmie spadnúť
+    assert (tmp_path / "web" / "vyzvy.json").exists() and (tmp_path / "stav.json").exists()
+    assert "chyba pri výzve" in capsys.readouterr().out

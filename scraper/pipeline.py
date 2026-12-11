@@ -120,7 +120,11 @@ def spusti(bez_ai: bool = False, limit: int | None = None):
 
     s = mapa._session()
     pocet_analyz = 0
-    for v in kandidati:
+    chyby = 0
+    for i, v in enumerate(kandidati):
+      if i and i % 5 == 0:
+          uloz_json(STAV, stav)  # priebežne ukladať, aby sa pri páde nestratila zaplatená práca
+      try:
         zaznam = stav["vyzvy"].get(v.slug, {})
         if zaznam.get("odtlacok_zoznam") == v.odtlacok() and zaznam.get("triedenie"):
             continue  # nič sa nezmenilo
@@ -180,6 +184,17 @@ def spusti(bez_ai: bool = False, limit: int | None = None):
                 except Exception as e:
                     print(f"    ! analýza zlyhala: {e}")
         stav["vyzvy"][v.slug] = zaznam
+      except Exception as e:
+        chyby += 1
+        import traceback
+        print(f"    ! chyba pri výzve {v.slug}: {type(e).__name__}: {e}")
+        traceback.print_exc()
+        if "credit balance" in str(e).lower() or "spend limit" in str(e).lower():
+            print("    ! Minul sa kredit alebo mesačný limit API – beh pokračuje bez AI.")
+            break
+    uloz_json(STAV, stav)
+    if chyby:
+        print(f"Počet výziev s chybou: {chyby} (skúsia sa znova pri ďalšom behu)")
 
     # výstup pre web
     aktivne_slugy = {v.slug for v in kandidati}

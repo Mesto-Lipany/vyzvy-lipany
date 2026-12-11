@@ -117,3 +117,12 @@ def test_vynutenie_nastroja():
     assert out == {"zhrnutie": "ok"}
     assert k.volania[0]["tool_choice"] == {"type": "auto"}
     assert k.volania[2]["tool_choice"] == {"type": "tool", "name": "analyza_vyzvy"}
+
+
+def test_nazov_neprepise_generickym_h1():
+    html = DETAIL.replace("<main><h1>Výstavba, rekonštrukcia a obnova zariadení starostlivosti o deti do 3 rokov</h1>",
+                          "<header><h1>Mapa partnerstva</h1></header><main><h2>Výstavba jaslí</h2>")
+    v = mapa.parsuj_detail(html, mapa.Vyzva(slug="x", nazov="Názov zo zoznamu výziev"))
+    assert v.nazov == "Názov zo zoznamu výziev"
+    v2 = mapa.parsuj_detail(html, mapa.Vyzva(slug="x"))
+    assert v2.nazov == "Výstavba jaslí"
