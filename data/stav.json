@@ -2842,7 +2842,337 @@
     "hlavny_ziadatel": "Mesto Lipany ako vlastník a prevádzkovateľ nájomných bytov a komunitného centra v lokalite Za traťou (obec s marginalizovanou rómskou komunitou)",
     "dovod": "Výzva zameraná na dostupné bývanie v obciach z Atlasu rómskych komunít s územím zahŕňajúcim PSK, a Lipany majú MRK v lokalite Za traťou, takže sú potenciálne oprávnené. Skóre je znížené, lebo chýba vyhlasovateľ, typ výzvy, oprávnení žiadatelia, alokácia aj podmienky a text výzvy je takmer prázdny; treba overiť, či Lipany sú v Atlase rómskych komunít 2019 a či výzva nie je len pre konkrétne obce.",
     "vylucujuci_dovod": null
-   }
+   },
+   "analyza": {
+    "zhrnutie": "Dopytovo-orientovaná výzva Úradu vlády SR (Program Slovensko 2021–2027, EFRR) na výstavbu, nadstavbu, rekonštrukciu a obstaranie nájomných bytov v obciach z Atlasu rómskych komunít 2019. Alokácia je cca 35,3 mil. € (EFRR + štátny rozpočet), NFP je 100 % oprávnených výdavkov, minimálne celkové oprávnené výdavky 100 000 €. Byty musia mať regulované nájomné a sociálno-nájomný charakter minimálne 20 rokov; povinné kvóty: min. 30 % bytov pre MRK (obce s podielom MRK do 50 %) a 15 % univerzálne navrhnutých/bezbariérových bytov pre zdravotne znevýhodnených; z nájomného sa tvorí fond opráv min. 0,5 % ročne z obstarávacej ceny bytu. Novinka oproti 1. výzve: právoplatné stavebné povolenie je potrebné už pri podaní žiadosti. DÔLEŽITÉ: uzávierka 2. hodnotiaceho kola bola 30. 11. 2026 (už uplynula) a podľa oznamu z 7. 12. 2026 žiadané sumy prevyšujú alokáciu, takže sa uplatní zásobník projektov. Nový termín podania nie je známy – Lipany môžu realisticky počítať len s prípadným ďalším kolom/zmenou výzvy alebo s inou, nadväznou výzvou.",
+    "kto_ma_podat": "Mesto Lipany (štatutár: Jozef Kanuščák, primátor) ako hlavný žiadateľ a budúci vlastník/prevádzkovateľ nájomných bytov v lokalite Za traťou; škola, cirkev ani OZ nie sú oprávnení žiadatelia.",
+    "ziadatelia_v_lipanoch": [
+     {
+      "kategoria": "mesto",
+      "subjekt": "Mesto Lipany (Mestský úrad, Krivianska 1, 082 71 Lipany, IČO 00327379)",
+      "rola": "hlavný žiadateľ",
+      "preco": "Oprávnený žiadateľ je obec z Atlasu rómskych komunít (územná samospráva). Mesto vlastní nájomné byty a komunitné centrum Za traťou a má tam MRK (podľa Rómskej encyklopédie cca 660 obyvateľov – cca 10 % mesta, teda pásmo „MRK do 50 %“ → min. 30 % bytov pre MRK; údaj overiť v Atlase 2019/pomôcke ÚSVRK). Zaradenie Lipán v Atlase 2019 treba potvrdiť."
+     },
+     {
+      "kategoria": "ine",
+      "subjekt": "Technické služby Lipany, s.r.o. (ak je vlastníctvo mestom potvrdené)",
+      "rola": "partner",
+      "preco": "Môže zabezpečovať správu bytov, údržbu a fond opráv; nie je samostatný žiadateľ. Role nutné overiť."
+     },
+     {
+      "kategoria": "oz",
+      "subjekt": "Komunitné centrum Za traťou / terénni a komunitní pracovníci, prípadne miestne OZ [doplniť]",
+      "rola": "partner",
+      "preco": "Asistent bývania (oprávnený výdavok) a sprievodné služby – spolupráca pri prideľovaní bytov a udržateľnosti nájmov."
+     }
+    ],
+    "termin_podania": null,
+    "termin_poznamka": "Výzva je dopytovo-orientovaná s hodnotiacimi kolami. Uzávierka 1. kola: 4. 9. 2026, 2. kola: 30. 11. 2026 (obe uplynuli). Podľa Oznamu ÚSVRK z 7. 12. 2026 žiadaná suma po 2. kole prevyšuje alokáciu a uplatní sa zásobník projektov. Mapa partnerstva uvádza dátum ukončenia „null“; o ďalšom (3.) kole nie sú overené informácie. Odporúčanie: okamžite kontaktovať Úrad vlády/ÚSVRK (sekcia európskych programov) a overiť (a) či mesto podalo v 2. kole, (b) či a kedy bude ďalšie kolo, (c) pravidlá zásobníka. Dni v úlohách sú počítané voči budúcemu termínu podania (zatiaľ neznámemu).",
+    "uzavierky": [
+     {
+      "datum": "2026-09-04",
+      "popis": "Uzávierka 1. hodnotiaceho kola (uplynula)"
+     },
+     {
+      "datum": "2026-11-30",
+      "popis": "Uzávierka 2. hodnotiaceho kola (uplynula); po kole prevyšuje žiadaná suma alokáciu, uplatní sa zásobník projektov (oznam 7. 12. 2026)"
+     },
+     {
+      "datum": null,
+      "popis": "Ďalšie kolo – nie je zverejnené/overené"
+     }
+    ],
+    "alokacia": "Takmer 35,3 mil. € (EFRR + štátny rozpočet) podľa tlačovej správy ÚV SR; niektoré médiá uvádzajú 30 mil. € zo zdrojov EÚ. Menej rozvinuté regióny (všetky kraje okrem BA). Po 2. kole je alokácia prekročená dopytom.",
+    "vyska_prispevku": "Min. celkové oprávnené výdavky 100 000 € na projekt (údaj z predchádzajúcej a súčasnej výzvy podľa sekundárnych zdrojov). Maximálna výška nezistená – overiť vo výzve (limity na byt/m² a Hodnota za peniaze).",
+    "spolufinancovanie": "0 % – NFP vo výške 100 % oprávnených výdavkov (špecifické pravidlo pre obce z ARK; zdroj: Premier Consulting a predchádzajúca výzva; potvrdiť v texte výzvy). Mesto musí financovať neoprávnené výdavky a predfinancovanie/cash-flow (výzva umožňuje predfinancovanie, refundáciu aj zálohové platby). Dĺžka realizácie max. 24 mesiacov, oprávnenosť výdavkov 1. 1. 2021 – 31. 12. 2030.",
+    "sposob_podania": "Elektronicky cez ITMS21+ (portál https://www.itms21.sk, formulár ŽoNFP s prílohami); prístup a autorizácia štatutára mesta (primátora) – overiť aktuálne prístupy/elektronický podpis.",
+    "opravnene_aktivity": [
+     "Nová výstavba nájomného bytu v bytovom/rodinnom dome",
+     "Obstaranie nájomného bytu stavebnými úpravami (nadstavba, prístavba, stavebné úpravy budovy)",
+     "Rekonštrukcia nájomného bytu",
+     "Technická vybavenosť (vodovodná, kanalizačná prípojka, parkovanie, stojisko na kontajnery)",
+     "Interiérové vybavenie bytov",
+     "Prípravná a projektová dokumentácia, stavebný dozor",
+     "Nákup pozemkov do 10 % oprávnených výdavkov",
+     "Výdavky na činnosť asistenta bývania",
+     "Paušálna sadzba na nepriame výdavky do 7 %"
+    ],
+    "obmedzenia": [
+     "Obec musí byť v Atlase rómskych komunít 2019 – overiť Lipany",
+     "Právoplatné stavebné povolenie musí byť k termínu predloženia ŽoNFP (novinka oproti 1. výzve)",
+     "Min. 30 % bytov pre MRK (obce s podielom MRK do 50 %) / 50 % (nad 50 %)",
+     "Min. 15 % univerzálne navrhnutých (bezbariérových) bytov z celého bytového súboru vrátane rodinných domov",
+     "Sociálno-nájomný charakter a regulované nájomné min. 20 rokov",
+     "Povinný fond prevádzky, údržby a opráv z nájomného min. 0,5 % ročne z obstarávacej ceny bytu",
+     "Min. celkové oprávnené výdavky 100 000 €",
+     "Max. dĺžka realizácie 24 mesiacov",
+     "Nevyhnutné vlastníctvo/právny vzťah k pozemkom a budovám",
+     "Alokácia je vyčerpaná dopytom po 2. kole – hrozí, že nové kolo nebude alebo bude len zásobník",
+     "Mesto nad 1 000 obyvateľov – bez vylučujúceho dôvodu (výzva je pre ARK obce všetkých veľkostí)"
+    ],
+    "dokumenty": [
+     {
+      "nazov": "Formulár ŽoNFP v ITMS21+",
+      "popis": "Elektronický formulár žiadosti vrátane ukazovateľov, harmonogramu, rozpočtu a čestných vyhlásení.",
+      "kto_pripravi": "Projektový manažér mesta / externá agentúra",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Presný zoznam príloh nebolo možné overiť – oficiálne dokumenty výzvy (text výzvy, príručka) sú v ITMS21+ verejná časť; ďalej uvedené prílohy sú odvodené z výzvy a predchádzajúcej výzvy PSK-UV-009-2024-DV-EFRR a treba ich porovnať s originálom."
+     },
+     {
+      "nazov": "Právoplatné stavebné povolenie (resp. iné rozhodnutie podľa stavebného zákona)",
+      "popis": "Povinné už pri podaní žiadosti. Na celý rozsah projektu, vrátane technickej vybavenosti.",
+      "kto_pripravi": "Projektant + stavebný úrad (pozor na konflikt záujmov – mesto je zároveň stavebník; overiť, ktorý stavebný úrad rozhoduje)",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 120,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Z profilu nevyplýva, že existuje PD a SP pre nájomné byty – overiť. Ak nie, je to hlavná brzda."
+     },
+     {
+      "nazov": "Projektová dokumentácia (DSP/DPS) a výkaz výmer",
+      "popis": "Projekt vrátane riešenia bezbariérovosti (15 % univerzálnych bytov).",
+      "kto_pripravi": "Externý projektant (obstaranie podľa ZVO)",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 90,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Podrobný rozpočet projektu a Hodnota za peniaze",
+      "popis": "Rozpočet podľa skupín výdavkov, kontrola limitov, výpočet HzP (merateľný ukazovateľ a COV).",
+      "kto_pripravi": "Rozpočtár/projektant + projektový manažér",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Doklady o vlastníctve (LV, kataster. mapa, prípadne zmluvy o nájme/kúpe pozemkov)",
+      "popis": "Preukázanie vlastníctva alebo iného práva k pozemkom a objektom, absencia záťaží.",
+      "kto_pripravi": "Referát majetku MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "áno",
+      "poznamka": "Overiť pozemky Za traťou a rozdelenie na MRK a nie-MRK lokality."
+     },
+     {
+      "nazov": "Uznesenie Mestského zastupiteľstva",
+      "popis": "Schválenie zámeru, podania žiadosti, zabezpečenia financovania neoprávnených výdavkov/predfinancovania a udržateľnosti.",
+      "kto_pripravi": "Primátor + prednosta MsÚ/ MsZ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 21,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Plánovať podľa kalendára zasadnutí MsZ."
+     },
+     {
+      "nazov": "Koncepcia/VZN prideľovania nájomných bytov a návrh nájomnej zmluvy",
+      "popis": "Kritériá prideľovania, kvóty (MRK, 15 % zdravotne znevýhodnení), regulované nájomné, fond opráv 0,5 %.",
+      "kto_pripravi": "Právnik MsÚ + sociálny referát",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 15,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Mesto už nájomné byty nižšieho štandardu Za traťou spravuje – využiť existujúce VZN."
+     },
+     {
+      "nazov": "Doklad o podiele a počte MRK v obci (Atlas 2019 / pomôcka ÚSVRK)",
+      "popis": "Určuje povinnú kvótu bytov pre MRK.",
+      "kto_pripravi": "Projektový manažér + komunitný/terénny pracovník",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 2,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Pomôcka k podielu a počtu MRK (XLSX) je na romovia.vlada.gov.sk."
+     },
+     {
+      "nazov": "Analýza potrieb a zdôvodnenie (sociálno-demografická analýza, súlad s PHRSR a komunitným plánom)",
+      "popis": "Opis cieľovej skupiny, potreby bývania, väzba na stratégie.",
+      "kto_pripravi": "Projektový manažér + sociálny referát",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 7,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Overiť platný PHRSR po roku 2023."
+     },
+     {
+      "nazov": "Plán asistencie bývania / spolupráca s komunitným centrom",
+      "popis": "Opis činností asistenta bývania a zabezpečenia udržateľnosti nájmov.",
+      "kto_pripravi": "Sociálny referát + komunitné centrum",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Verejné obstarávanie (zákazky na PD, stavebný dozor, stavbu) – doklady, ak sú relevantné v čase podania",
+      "popis": "V čase podania spravidla nie je povinné mať VO ukončené; plánovanie harmonogramu.",
+      "kto_pripravi": "Referent VO",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Čestné vyhlásenia a doklady o finančnej spôsobilosti (predfinancovanie)",
+      "popis": "Čestné vyhlásenia štatutára, vyjadrenie o zabezpečení predfinancovania a neoprávnených výdavkov, rozpočet 2027.",
+      "kto_pripravi": "Ekonomický referát",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "nie"
+     }
+    ],
+    "ulohy": [
+     {
+      "uloha": "Overiť na Úrade vlády/ÚSVRK, či bude ďalšie kolo alebo zásobník a či mesto podalo ŽoNFP v 1./2. kole",
+      "zodpovedny": "Primátor / projektový manažér",
+      "dni_pred_terminom": 180,
+      "poznamka": "Urobiť okamžite (týždeň po 11. 12. 2026). Overiť aj zaradenie Lipán v Atlase 2019."
+     },
+     {
+      "uloha": "Stiahnuť a preštudovať výzvu, prílohy, príručku a FAQ (ITMS21+ a romovia.vlada.gov.sk); sprísniť zoznam príloh",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 175
+     },
+     {
+      "uloha": "Určiť rozsah projektu (počet bytov, lokalita, rekonštrukcia vs. nová výstavba, vlastníctvo pozemkov) a odhad rozpočtu ≥ 100 000 €",
+      "zodpovedny": "Primátor, referát majetku, projektant",
+      "dni_pred_terminom": 165
+     },
+     {
+      "uloha": "Zistiť stav PD a stavebného povolenia; obstarať projektanta, ak PD chýba",
+      "zodpovedny": "Referát VO / referát výstavby",
+      "dni_pred_terminom": 160
+     },
+     {
+      "uloha": "Vypracovať DSP/DPS vrátane 15 % univerzálnych bytov a rozpočtu",
+      "zodpovedny": "Externý projektant",
+      "dni_pred_terminom": 150
+     },
+     {
+      "uloha": "Získať právoplatné stavebné povolenie",
+      "zodpovedny": "Projektant + príslušný stavebný úrad",
+      "dni_pred_terminom": 60,
+      "poznamka": "Povinné k termínu podania – kritická cesta."
+     },
+     {
+      "uloha": "Pripraviť VZN/koncepciu prideľovania, kvóty MRK a zdravotne znevýhodnení, fond opráv 0,5 %",
+      "zodpovedny": "Právnik MsÚ, sociálny referát",
+      "dni_pred_terminom": 60
+     },
+     {
+      "uloha": "Spracovať analýzu potrieb, súlad s PHRSR a plán asistencie bývania",
+      "zodpovedny": "Projektový manažér, sociálny referát",
+      "dni_pred_terminom": 40
+     },
+     {
+      "uloha": "Podrobný rozpočet, HzP a harmonogram",
+      "zodpovedny": "Rozpočtár + projektový manažér",
+      "dni_pred_terminom": 30
+     },
+     {
+      "uloha": "Schváliť zámer a spolufinancovanie/predfinancovanie v MsZ",
+      "zodpovedny": "Primátor, MsZ",
+      "dni_pred_terminom": 21
+     },
+     {
+      "uloha": "Vyplniť ŽoNFP v ITMS21+ a nahrať prílohy",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 10
+     },
+     {
+      "uloha": "Kontrola kompletnosti, autorizácia a podanie ŽoNFP",
+      "zodpovedny": "Primátor (štatutár)",
+      "dni_pred_terminom": 2,
+      "poznamka": "Rezerva pre technické problémy ITMS21+."
+     }
+    ],
+    "predpripravene": {
+     "nazov_projektu": "Dostupné nájomné bývanie a inklúzia v lokalite Za traťou, Mesto Lipany",
+     "popis_projektu": "Predmetom projektu je rozšírenie a obnova fondu dostupného nájomného bývania v meste Lipany (okres Sabinov, Prešovský kraj) so zameraním na lokalitu Za traťou, kde žije marginalizovaná rómska komunita. Mesto Lipany ako vlastník a prevádzkovateľ nájomných bytov zabezpečí [doplniť: výstavbu / rekonštrukciu / obstaranie] [doplniť počet] nájomných bytov štandardnej kvality vrátane technickej vybavenosti (prípojky, spevnené plochy, parkovanie, stojisko na kontajnery) a interiérového vybavenia. Min. 30 % bytov bude vyčlenených pre obyvateľov MRK a min. 15 % bude navrhnutých univerzálne pre osoby so zdravotným znevýhodnením; zvyšok bude k dispozícii mladým rodinám a seniorom podľa kritérií schválených mestom. Byty budú využívané ako sociálne nájomné s regulovaným nájomným najmenej 20 rokov, z nájomného bude tvorený fond prevádzky, údržby a opráv vo výške min. 0,5 % ročne z obstarávacej ceny bytu. Projekt doplní činnosť asistenta bývania v nadväznosti na komunitné centrum Za traťou. Realizácia: [doplniť] mesiacov (max. 24). Rozpočet: [doplniť] € s 0 % spolufinancovaním z oprávnených výdavkov (100 % NFP). Stavebné povolenie: [doplniť číslo a dátum právoplatnosti].",
+     "sulad_so_strategiami": "Program rozvoja mesta Lipany 2016–2023 [overiť nový PHRSR]; Plán rozvoja NRO Sabinov (2022, dodatok č. 1 2024); Program Slovensko 2021–2027 (RSO4.7 dostupné bývanie); Stratégia rovnosti, inklúzie a participácie Rómov do 2030 [overiť]; komunitný plán sociálnych služieb mesta [overiť].",
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Jozef Kanuščák, primátor mesta; kraj: Prešovský; okres: Sabinov (najmenej rozvinutý okres); počet obyvateľov 6 475 (31. 12. 2025).",
+     "zdovodnenie_potreby": "Okres Sabinov patrí medzi najmenej rozvinuté okresy (zákon č. 336/2015 Z. z.). V Lipanoch žije marginalizovaná rómska komunita sústredená v lokalite Za traťou (podľa Rómskej encyklopédie cca 660 obyvateľov – údaj overiť), kde mesto vlastní nájomné byty nižšieho štandardu a komunitné centrum. Existujúci fond je nedostatočný a nízkeho štandardu, čo sťažuje inklúziu, zdravie a prístup k vzdelaniu a zamestnaniu; dostupné bývanie chýba aj pre mladé rodiny a seniorov. Mesto má skúsenosti z predchádzajúcich projektov pre MRK (prístupová komunikácia ku komunitnému centru, projekty predplatenej vody a elektriny). Projekt rieši bytovú potrebu s kombináciou stavebnej investície a asistencie bývania, čím podporí udržateľnosť nájmov."
+    },
+    "napady_projektov": [
+     {
+      "nazov": "Nájomné byty Za traťou – rekonštrukcia existujúcich bytov nižšieho štandardu",
+      "popis": "Rekonštrukcia/nadstavba existujúcich nájomných bytov na štandardné byty vrátane technickej vybavenosti a asistenta bývania.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Nájomné byty nižšieho štandardu a komunitné centrum Za traťou sú priamo v profile mesta."
+     },
+     {
+      "nazov": "Zmiešané nájomné bývanie (MRK + mladé rodiny + seniori) v meste",
+      "popis": "Nový bytový dom s kvótami MRK 30 % a 15 % bezbariérových bytov na mestskom pozemku; podpora integrácie.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Zodpovedá oblasti „Projekty pre lokalitu Za traťou (bývanie, komunitné centrum, infraštruktúra)“; vhodné aj pre starších a zdravotne znevýhodnených."
+     },
+     {
+      "nazov": "Technická vybavenosť a prípojky pre byty Za traťou",
+      "popis": "Vodovod, kanalizačné prípojky, parkovanie a stojiská ako súčasť bytového projektu (nie samostatne).",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Nadväzuje na prístupovú komunikáciu ku komunitnému centru."
+     }
+    ],
+    "overit": [
+     "Je Lipany v zozname obcí Atlasu rómskych komunít 2019 a aký je tam podiel MRK (určuje kvótu 30 %/50 %)?",
+     "Bude vyhlásené ďalšie (3.) kolo alebo sa projekty budú vyberať zo zásobníka; ako funguje zásobník a či sa môže prihlásiť nový žiadateľ?",
+     "Podalo už mesto ŽoNFP v 1. alebo 2. kole (uzávierky 4. 9. a 30. 11. 2026)? Ak áno, aký je stav?",
+     "Presný a úplný zoznam povinných príloh, max. výška NFP, limity (na byt/m²) a hodnotiace kritériá – v texte výzvy v ITMS21+ a príručke (nedostupné vo vyhľadávaní)",
+     "Existuje PD a právoplatné stavebné povolenie na nájomné byty? Ktorý stavebný úrad rozhoduje (spoločný stavebný úrad mesta vs. konflikt záujmov)?",
+     "Vlastníctvo pozemkov a budov Za traťou, záťaže, vecné bremená, súlad s územným plánom",
+     "Platný PHRSR po roku 2023",
+     "Kapacita mesta na predfinancovanie a financovanie neoprávnených výdavkov; rozpočet 2027",
+     "Či mesto mala/má prístup do ITMS21+ a oprávnenie štatutára",
+     "Či bola uzavretá predchádzajúca výzva PSK-UV-009-2024-DV-EFRR a či mesto bolo v nej úspešné",
+     "Zmeny výzvy (merateľný ukazovateľ, doplnené FAQ z 9. 11. 2026) – overiť aktuálne znenie"
+    ],
+    "istota": "stredná",
+    "istota_dovod": "Základné parametre (vyhlasovateľ, oprávnený žiadateľ, uzávierky, alokácia, 100 % NFP, min. 100 000 €, kvóty, povinné SP) sú potvrdené oficiálnymi/sekundárnymi zdrojmi. Nepodarilo sa získať text výzvy ani príručku, preto je zoznam príloh odvodený a nízko istý; chýba aj potvrdenie zaradenia Lipán v Atlase 2019 a informácia o ďalšom kole po vyčerpaní alokácie.",
+    "zdroje": [
+     {
+      "nazov": "Mapa partnerstva – detail výzvy",
+      "url": "https://mapapartnerstva.gov.sk/?vyzvy=dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit"
+     },
+     {
+      "nazov": "ÚSVRK – Vyhlásenie výzvy (termíny kôl)",
+      "url": "https://romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/aktuality/vyhlasenie-vyzvy-s-nazvom-dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit/"
+     },
+     {
+      "nazov": "ÚSVRK – Oznam z 7. 12. 2026 (zásobník projektov)",
+      "url": "https://romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/aktuality/oznam-k-vyzve-dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit-1/"
+     },
+     {
+      "nazov": "ÚSVRK – FAQ k výzve",
+      "url": "https://romovia.vlada.gov.sk/casto-kladene-otazky/faq-k-vyzve-dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit/"
+     },
+     {
+      "nazov": "ÚSVRK – Výzvy/Vyzvania (prezentácia zo seminára, pomôcka k podielu MRK)",
+      "url": "https://romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/vyzvy-vyzvania/"
+     },
+     {
+      "nazov": "ÚSVRK – tlačová správa (kvóty, 35,3 mil. €)",
+      "url": "https://romovia.vlada.gov.sk/archiv-tlacovych-sprav/nove-najomne-byty-pre-vsetkych-urad-vlady-spustil-vyzvu-za-35-milionov-eur-podpori-romov-aj-majoritne-obyvatelstvo/"
+     },
+     {
+      "nazov": "Premier Consulting – prehľad výzvy (oprávnené výdavky, 100 % NFP)",
+      "url": "https://www.eurofondy.sk/vyzva/dostupne-byvanie-v-obciach-z-ark/"
+     },
+     {
+      "nazov": "Slovensko247/SITA – povinné stavebné povolenie pri podaní",
+      "url": "https://www.slovensko247.sk/161059-obce-z-atlasu-romskych-komunit-dostanu-podporu-na-dostupne-byvanie-pojde-30-milionov-eur/"
+     },
+     {
+      "nazov": "Predchádzajúca výzva (0 % spolufinancovanie, min. 100 000 €)",
+      "url": "https://www.truhlica.sk/vyzvy/vyzva-pre-zlepsenie-podmienok-byvania-v-obciach-z-atlasu-romskych-komunit"
+     },
+     {
+      "nazov": "Rómska encyklopédia – Lipany (MRK Za traťou)",
+      "url": "http://amariluma.romanokher.sk/encyclopedia/lipany/"
+     },
+     {
+      "nazov": "ITMS21+ verejná časť (text výzvy a prílohy)",
+      "url": "https://www.itms21.sk"
+     }
+    ],
+    "itms_api": null,
+    "profil_hash": "a00605dfc904"
+   },
+   "analyzovane": "2026-12-11T19:36+00:00",
+   "treba_analyzu": false
   },
   "miestne-obcianske-a-podporne-sluzby": {
    "data": {

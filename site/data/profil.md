@@ -8,7 +8,7 @@
 - Názov: Mesto Lipany
 - Sídlo: Mestský úrad, Krivianska 1, 082 71 Lipany
 - IČO: 00327379, DIČ: 2020711572
-- Štatutár: Ing. Vladimír Jánošík, primátor mesta
+- Štatutár: Jozef Kanuščák, primátor mesta
 - Kraj: Prešovský samosprávny kraj (PSK), okres Sabinov
 - Počet obyvateľov: 6 475 (k 31. 12. 2025, ŠÚ SR) – mesto **nad 1 000 obyvateľov** (výzvy pre obce do 1 000 obyvateľov nie sú pre mesto oprávnené)
 - Rozloha: cca 1 256 – 1 265 ha
@@ -81,7 +81,7 @@ Iní zriaďovatelia:
 - Podnikatelia v priemyselnom parku [doplniť]
 
 ## Priority a známe plány mesta
-- Primátor (2023): priority **cestovný ruch, doprava, úspora energií**
+- Priority z roku 2023 (predchádzajúce vedenie mesta): **cestovný ruch, doprava, úspora energií** [overiť, či platia aj pre nové vedenie]
 - Odstránenie dvojzmennej prevádzky ZŠ Komenského – nová budova, 6 tried
 - Nová materská škola s kuchyňou
 - Zateplenie materskej školy, energetická efektívnosť budovy MsÚ

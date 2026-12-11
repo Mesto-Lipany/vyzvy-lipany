@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-11T19:14+00:00",
+ "aktualizovane": "2026-12-11T19:36+00:00",
  "demo": false,
  "mesto": "Lipany",
  "kategorie": {
@@ -51,7 +51,7 @@
    "analyzovane": "2026-12-11T18:28+00:00",
    "analyza": {
     "zhrnutie": "Dopytová výzva MPSVR SR (Program Slovensko, EFRR, špecifický cieľ RSO4.1) na výstavbu, rekonštrukciu a obnovu zariadení starostlivosti o deti do 3 rokov (jasle). Vyhlásená 23. 11. 2026, otvorená do vyčerpania alokácie, územie vrátane PSK. Podľa harmonogramu ide o projekty „vybraných subjektov“ – okruh oprávnených žiadateľov treba potvrdiť v plnom znení výzvy. Lipany podľa profilu zatiaľ jasle nemajú (neoverené), takže ide o priamu príležitosť pre mesto. POZOR: plné znenie výzvy a príručku sa mi na webe nepodarilo nájsť, preto sú zoznam príloh, výška príspevku, spolufinancovanie a termíny nižšie len orientačné a vychádzajú z harmonogramu, zo sesterských výziev MPSVR a z predchádzajúcich projektov – všetko treba overiť.",
-    "kto_ma_podat": "Podáva Mesto Lipany (primátor Ing. Vladimír Jánošík) ako hlavný žiadateľ – vlastník/zriaďovateľ budúceho zariadenia starostlivosti o deti do 3 rokov; prevádzkovateľom môže byť mesto (rozpočtová organizácia) alebo partner/odporúčaná organizácia, ak to výzva dovolí.",
+    "kto_ma_podat": "Podáva Mesto Lipany (primátor Jozef Kanuščák) ako hlavný žiadateľ – vlastník/zriaďovateľ budúceho zariadenia starostlivosti o deti do 3 rokov; prevádzkovateľom môže byť mesto (rozpočtová organizácia) alebo partner/odporúčaná organizácia, ak to výzva dovolí.",
     "ziadatelia_v_lipanoch": [
      {
       "kategoria": "mesto",
@@ -351,7 +351,7 @@
      "popis_projektu": "Mesto Lipany plánuje vybudovať [rekonštrukciou existujúcej budovy / novostavbou – doplniť] zariadenie starostlivosti o deti do 3 rokov s kapacitou [15 – overiť podľa výzvy] detí na adrese [doplniť]. Projekt zahŕňa stavebné úpravy, bezbariérový prístup, hygienické zázemie, hernú a spálňovú časť, kuchynský výdaj, vybavenie interiéru a úpravu exteriéru vrátane detského ihriska. V prípade rekonštrukcie budú realizované aj opatrenia na zníženie energetickej náročnosti budovy. Zariadenie bude registrované v registri sociálnych služieb Prešovského samosprávneho kraja a jeho prevádzku zabezpečí [Mesto Lipany prostredníctvom rozpočtovej organizácie / partner – doplniť]. Cieľom je umožniť rodičom detí do 3 rokov, najmä matkám, skĺbiť rodinný a pracovný život a návrat na trh práce, a to v meste s 6 475 obyvateľmi, ktoré je centrom mikroregiónu Horná Torysa a leží v najmenej rozvinutom okrese Sabinov. Projekt bude dostupný aj pre rodiny z marginalizovanej rómskej komunity v lokalite Za traťou bez segregácie. Mesto zabezpečí spolufinancovanie z vlastného rozpočtu a udržateľnosť prevádzky po skončení projektu.",
      "zdovodnenie_potreby": "V Lipanoch podľa dostupného profilu mesta nie je potvrdené zariadenie pre deti do 3 rokov [overiť existenciu jaslí]. Rodičia, najmä matky, nemajú k dispozícii miestnu službu, čo obmedzuje ich návrat do zamestnania, a to v okrese s dlhodobo nepriaznivou sociálno-ekonomickou situáciou (najmenej rozvinutý okres Sabinov). Materské školy a základné školy v meste sú kapacitne vyťažené (ZŠ Komenského pracuje v dvojzmennej prevádzke). Súčasťou odôvodnenia bude analýza dopytu: počet detí do 3 rokov [doplniť z matriky], počet narodených detí za posledné roky [doplniť], výsledky ankety medzi rodičmi [doplniť] a údaje o zamestnanosti žien [doplniť z ÚPSVR].",
      "sulad_so_strategiami": "Program Slovensko 2021–2027, ŠC RSO4.1 (EFRR); Plán rozvoja NRO Sabinov (2022, dodatok 2024) – doplniť konkrétne opatrenie; PHRSR mesta Lipany – [overiť platnosť po roku 2023, prípadne doplniť dodatkom]; komunitný plán sociálnych služieb mesta [overiť, či existuje]; priority primátora (energetické úspory, obnova verejných budov).",
-     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Ing. Vladimír Jánošík, primátor mesta; kraj: Prešovský; okres: Sabinov."
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Jozef Kanuščák, primátor mesta; kraj: Prešovský; okres: Sabinov."
     },
     "overit": [
      "Plné znenie výzvy PSK-MPSVR-075-2026-DV-EFRR a prílohy (nenašiel som ich na webe) – hlavne oprávnení žiadatelia ('vybrané subjekty'), termín uzavretia a hodnotiace kolá.",
@@ -444,7 +444,7 @@
    "analyzovane": "2026-12-11T18:28+00:00",
    "analyza": {
     "zhrnutie": "Priebežná (otvorená) výzva z Programu Slovensko (RSO2.5, EFRR) cez integrované územné investície PSK, vyhlásená 20. 8. 2026, riadiaci orgán PSK – MIRRI SR. Podporuje vodozádržné opatrenia, výstavbu stokových sietí a ČOV v aglomeráciách do 2 000 EO a zabezpečenie prístupu k pitnej vode (vodovody, vodojemy) v obciach do 2 000 EO v dobiehajúcich regiónoch. Celková alokácia EFRR podľa harmonogramu a grantových portálov je 2 765 237 € (rozdelenie na PSK/jednotlivé územia nezistené). Lipany majú ČOV s kapacitou 9 957 EO, 98 % obyvateľov je napojených na kanalizáciu a vodu aj kanalizáciu prevádzkuje VVS a.s. Košice – mesto sa preto nemôže uchádzať o časť „stoková sieť/ČOV/vodovod v aglomeráciách a obciach do 2 000 EO“. Možná je len prípadná časť „vodozádržné opatrenia“, ak text výzvy nelimituje veľkosť obce – to som nedokázal overiť (plný text výzvy a príručka neboli na webe dostupné).",
-    "kto_ma_podat": "Mesto Lipany (primátor Ing. Vladimír Jánošík) by v tejto výzve podávalo len v prípade, že sa po overení textu výzvy potvrdí, že vodozádržné opatrenia sú oprávnené aj pre obce nad 2 000 obyvateľov a Lipany sú v oprávnenom území/zozname ITI – inak mesto žiadosť NEPODÁVA a výzvu odporúča len susedným obciam do 2 000 obyvateľov zásobovaným z lipianskeho vodojemu (Dubovica, Kamenica, Ďačov) alebo ZOHT.",
+    "kto_ma_podat": "Mesto Lipany (primátor Jozef Kanuščák) by v tejto výzve podávalo len v prípade, že sa po overení textu výzvy potvrdí, že vodozádržné opatrenia sú oprávnené aj pre obce nad 2 000 obyvateľov a Lipany sú v oprávnenom území/zozname ITI – inak mesto žiadosť NEPODÁVA a výzvu odporúča len susedným obciam do 2 000 obyvateľov zásobovaným z lipianskeho vodojemu (Dubovica, Kamenica, Ďačov) alebo ZOHT.",
     "ziadatelia_v_lipanoch": [
      {
       "kategoria": "mesto",
@@ -577,7 +577,7 @@
      },
      {
       "uloha": "Go/No-go rozhodnutie: ak mesto nie je oprávnené, nepodávať a len odporučiť výzvu susedným obciam (Dubovica, Kamenica, Ďačov) a ZOHT",
-      "zodpovedny": "Primátor Ing. Vladimír Jánošík",
+      "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 70,
       "poznamka": "Pravdepodobný výsledok: NO-GO pre mesto.",
       "termin": "2026-12-11",
@@ -643,10 +643,10 @@
     ],
     "predpripravene": {
      "nazov_projektu": "Vodozádržné opatrenia a posilnenie vodnej odolnosti územia mesta Lipany [PODMIENEČNE – len ak oprávnenosť mesta potvrdí text výzvy]",
-     "popis_projektu": "Projekt rieši zvýšenie vodnej odolnosti územia mesta Lipany voči extrémnym zrážkam a suchu prostredníctvom vodozádržných opatrení na verejných priestranstvách v zastavanom území mesta: zachytávanie a vsakovanie dažďovej vody z priľahlých spevnených plôch, zelených pásov, vsakovacích a retenčných prvkov, zelených striech a využitie zachytenej vody na polievanie verejnej zelene [doplniť konkrétne lokality, rozsah a kapacitu zadržanej vody v m3]. Mesto leží v údolí rieky Torysa a Lipianskeho potoka a už realizovalo protipovodňovú úpravu Lipianskeho potoka (km 0,300 – 1,400); navrhované opatrenia na ňu nadväzujú a zmierňujú odtok vody z povrchového odtoku do kanalizácie (jednotná kanalizácia tvorí cca 70 % siete). Žiadateľom je Mesto Lipany, IČO 00327379, štatutár Ing. Vladimír Jánošík. Projekt prispeje k adaptácii na zmenu klímy, zníženiu záťaže ČOV prevádzkovanej VVS a.s. pri prívalových zrážkach, zlepšeniu mikroklímy a kvality verejných priestranstiev v meste v najmenej rozvinutom okrese Sabinov. [doplniť: stav PD, stavebné povolenie, pozemky vo vlastníctve mesta, rozpočet, harmonogram]",
+     "popis_projektu": "Projekt rieši zvýšenie vodnej odolnosti územia mesta Lipany voči extrémnym zrážkam a suchu prostredníctvom vodozádržných opatrení na verejných priestranstvách v zastavanom území mesta: zachytávanie a vsakovanie dažďovej vody z priľahlých spevnených plôch, zelených pásov, vsakovacích a retenčných prvkov, zelených striech a využitie zachytenej vody na polievanie verejnej zelene [doplniť konkrétne lokality, rozsah a kapacitu zadržanej vody v m3]. Mesto leží v údolí rieky Torysa a Lipianskeho potoka a už realizovalo protipovodňovú úpravu Lipianskeho potoka (km 0,300 – 1,400); navrhované opatrenia na ňu nadväzujú a zmierňujú odtok vody z povrchového odtoku do kanalizácie (jednotná kanalizácia tvorí cca 70 % siete). Žiadateľom je Mesto Lipany, IČO 00327379, štatutár Jozef Kanuščák. Projekt prispeje k adaptácii na zmenu klímy, zníženiu záťaže ČOV prevádzkovanej VVS a.s. pri prívalových zrážkach, zlepšeniu mikroklímy a kvality verejných priestranstiev v meste v najmenej rozvinutom okrese Sabinov. [doplniť: stav PD, stavebné povolenie, pozemky vo vlastníctve mesta, rozpočet, harmonogram]",
      "zdovodnenie_potreby": "Okres Sabinov je najmenej rozvinutý okres s obmedzenou kapacitou na investície do adaptácie na klímu. Mesto s 6 475 obyvateľmi je odkanalizované cca na 98 %, kanalizácia je z 70 % jednotná (12,5 km) a ČOV (kapacita 9 957 EO) je pri intenzívnych zrážkach zaťažovaná povrchovými vodami. Okolie Torysy je ohrozované povodňami. Vodozádržné opatrenia znížia riziko lokálnych záplav, zlepšia mikroklímu a hospodárenie s dažďovou vodou. [doplniť dáta o udalostiach/záplavách z archívu mesta]",
      "sulad_so_strategiami": "Program Slovensko 2021–2027 (RSO2.5), Plán rozvoja NRO Sabinov (2022, dodatok 2024), Program rozvoja mesta Lipany 2016–2023 [overiť platný PHRSR], národná stratégia adaptácie na zmenu klímy [doplniť].",
-     "udaje_ziadatela": "Mesto Lipany, Krivianska 1, 082 71 Lipany, IČO 00327379, DIČ 2020711572, štatutár Ing. Vladimír Jánošík, primátor mesta; okres Sabinov, Prešovský kraj."
+     "udaje_ziadatela": "Mesto Lipany, Krivianska 1, 082 71 Lipany, IČO 00327379, DIČ 2020711572, štatutár Jozef Kanuščák, primátor mesta; okres Sabinov, Prešovský kraj."
     },
     "overit": [
      "Plné znenie výzvy PSK-MIRRI-030-2026-ITI-EFRR a príručka – tie som na webe nenašiel; všetky údaje o prílohách pochádzajú z fragmentov na elkadot.sk a z podobných výziev.",
@@ -958,7 +958,7 @@
      "popis_projektu": "Projekt rieši zlepšenie školskej infraštruktúry ZŠ Komenského 113 v Lipanoch, ktorej zriaďovateľom je Mesto Lipany. Škola je dlhodobo preťažená a funguje v dvojzmennej prevádzke, čo obmedzuje inkluzívne vzdelávanie a rovný prístup žiakov z marginalizovanej rómskej komunity (lokalita Za traťou) ku kvalitnej výučbe. Projekt zahŕňa stavebné úpravy a/alebo prístavbu školy na vytvorenie [doplniť: počet] kapacít učební, vrátane odborných a inkluzívnych učební, priestorov pre individuálnu a skupinovú prácu, debarierizáciu budovy, modernizáciu jedálne a vybavenia (nábytok, IKT). Cieľom je zníženie zmennosti, zlepšenie podmienok pre desegregáciu a zvýšenie úspešnosti žiakov z MRK. Realizácia bude v súlade s hospodárnosťou, bezbariérovosťou a energetickou efektívnosťou. Výsledky: [doplniť: počet podporených škôl, kapacita, počet učební, počet žiakov z MRK]. Projekt nadväzuje na plány mesta riešiť dvojzmennú prevádzku ZŠ a na doterajšie aktivity v lokalite Za traťou. [Poznámka: rozsah musí zodpovedať oprávneným aktivitám výzvy – nová samostatná budova nemusí byť oprávnená.]",
      "zdovodnenie_potreby": "Okres Sabinov je najmenej rozvinutý okres (zákon č. 336/2015 Z. z.; Plán rozvoja NRO Sabinov 2022). V Lipanoch žije marginalizovaná rómska komunita v lokalite Za traťou a ZŠ Komenského 113 pracuje v dvojzmennej prevádzke. Nedostatok kapacít a priestorov bráni individuálnemu prístupu, desegregácii a rovnakým príležitostiam žiakov z MRK. Počty žiakov z MRK a kapacity školy treba doplniť zo školských výkazov.",
      "sulad_so_strategiami": "Program Slovensko (priorita 4P2, RSO 4.2); Stratégia rovnosti, inklúzie a participácie Rómov do roku 2030; Plán rozvoja NRO Sabinov; Program rozvoja mesta Lipany – [overiť platný PHRSR po 2023].",
-     "udaje_ziadatela": "Mesto Lipany, Krivianska 1, 082 71 Lipany, IČO 00327379, DIČ 2020711572, štatutár Ing. Vladimír Jánošík, primátor. Zriaďovateľ ZŠ Komenského 113 a ZŠ Hviezdoslavova 1."
+     "udaje_ziadatela": "Mesto Lipany, Krivianska 1, 082 71 Lipany, IČO 00327379, DIČ 2020711572, štatutár Jozef Kanuščák, primátor. Zriaďovateľ ZŠ Komenského 113 a ZŠ Hviezdoslavova 1."
     },
     "napady_projektov": [
      {
@@ -1081,7 +1081,7 @@
    "analyzovane": "2026-12-11T19:04+00:00",
    "analyza": {
     "zhrnutie": "Envirofond (Environmentálny fond) poskytuje obciam a VÚC priebežne (otvorená špecifikácia, bez uzávierky) návratnú podporu formou úveru na environmentálne investície. Nejde o grant – mesto úver splácá. Podmienky (podľa špecifikácie z 2026): úroková sadzba 2 % p.a. vo väčšine oblastí (vrátane energetickej účinnosti verejných budov, odpadov, adaptácie), 0,5 % vody, 0,1 % pri úveroch na projektovú dokumentáciu; minimum 5 000 €, horný limit nie je; splatnosť 10–20 rokov podľa výšky a oblasti; bez poplatkov za poskytnutie a predčasné splatenie; čerpanie zvyčajne do 12 mesiacov od zmluvy. Podľa Envirofondu sa záväzky z úveru nezapočítavajú do dlhu obce. Úver je vhodný najmä ako predfinancovanie/spolufinancovanie k dotáciám (napr. Modernizačný fond – výzva MoF 6/2026 na energetickú hospodárnosť verejných budov, min. 50 % úspora primárnej energie) alebo na financovanie projektovej dokumentácie za 0,1 %. Pre Lipany je to doplnkový nástroj, nie náhrada grantu.",
-    "kto_ma_podat": "Mesto Lipany (štatutár Ing. Vladimír Jánošík, primátor) ako hlavný žiadateľ a dlžník – vrátane investícií do budov, ktoré mesto vlastní (MsÚ, MŠ, ZŠ, hokejová hala); školy bez právnej subjektivity aj ZŠ Hviezdoslavova sa riešia cez mesto ako vlastníka/zriaďovateľa. Úver je možný len pre obce a VÚC – OZ, farnosti a školy mimo mesta (Gymnázium – PSK) ho nemôžu čerpať.",
+    "kto_ma_podat": "Mesto Lipany (štatutár Jozef Kanuščák, primátor) ako hlavný žiadateľ a dlžník – vrátane investícií do budov, ktoré mesto vlastní (MsÚ, MŠ, ZŠ, hokejová hala); školy bez právnej subjektivity aj ZŠ Hviezdoslavova sa riešia cez mesto ako vlastníka/zriaďovateľa. Úver je možný len pre obce a VÚC – OZ, farnosti a školy mimo mesta (Gymnázium – PSK) ho nemôžu čerpať.",
     "ziadatelia_v_lipanoch": [
      {
       "kategoria": "mesto",
@@ -1363,7 +1363,7 @@
      "popis_projektu": "Mesto Lipany žiada o podporu formou úveru z Environmentálneho fondu na financovanie energetickej obnovy verejných budov vo vlastníctve mesta (predbežne budova Mestského úradu na Krivianskej 1, materská škola – kde sa plánuje zateplenie, a fotovoltika na budove ZŠ Hviezdoslavova), [doplniť vybranú budovu a rozsah]. Projekt zahŕňa zateplenie obvodového plášťa a strechy, výmenu otvorových výplní, modernizáciu vykurovania a inštaláciu fotovoltických panelov na vlastnú spotrebu energie – [upraviť podľa PD a energetického auditu]. Cieľom je dosiahnuť úsporu primárnej energie minimálne [__ %] a znížiť prevádzkové náklady mesta. Úver má slúžiť na [spolufinancovanie dotácie z Modernizačného fondu / predfinancovanie nákladov / úhradu projektovej dokumentácie]. Predpokladané celkové náklady: [__ €], požadovaná výška úveru: [__ €], splatnosť [__ rokov]. Mesto je vlastníkom nehnuteľností, stavba je určená na nehospodársku činnosť (verejné služby). Žiadateľ nie je v ozdravnom režime ani nútenej správe a dodržiava limity zadlženosti podľa zákona č. 583/2004 Z. z. Realizácia je plánovaná v rokoch [2027–2028].",
      "zdovodnenie_potreby": "Lipany (6 475 obyvateľov) sú v najmenej rozvinutom okrese Sabinov s obmedzenými vlastnými zdrojmi, pričom budovy mesta (MsÚ, školy, škôlky) vyžadujú obnovu a energetické úspory sú jednou z priorít primátora (cestovný ruch, doprava, úspora energií). Vysoké náklady na energie zaťažujú rozpočet cca 14 mil. € ročne. Dotácie z Modernizačného fondu vyžadujú spolufinancovanie a predfinancovanie, ktoré mesto bez úveru nezvládne bez obmedzenia iných investícií (napr. nová ZŠ Komenského a nová MŠ, odstránenie dvojzmennej prevádzky). Úver z Envirofondu je lacnejší a bez poplatkov oproti komerčným bankám.",
      "sulad_so_strategiami": "Súlad s Programom rozvoja mesta Lipany 2016–2023 (aktualizácia PHSR) – opatrenia na energetickú efektívnosť verejných budov [overiť platnosť a číslo opatrenia, resp. nový PHRSR po 2023]; Plán rozvoja NRO Sabinov (2022, dodatok č. 1/2024); Envirostratégia 2030 a národné ciele zvyšovania energetickej hospodárnosti budov; Program Slovensko – cieľ energetickej účinnosti.",
-     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379; DIČ 2020711572; štatutár: Ing. Vladimír Jánošík, primátor mesta; kraj Prešovský, okres Sabinov; počet obyvateľov 6 475 (k 31. 12. 2025). [Doplniť: bankové spojenie, IBAN, kontaktná osoba, hlavný kontrolór.]"
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379; DIČ 2020711572; štatutár: Jozef Kanuščák, primátor mesta; kraj Prešovský, okres Sabinov; počet obyvateľov 6 475 (k 31. 12. 2025). [Doplniť: bankové spojenie, IBAN, kontaktná osoba, hlavný kontrolór.]"
     },
     "napady_projektov": [
      {
@@ -1461,7 +1461,7 @@
    "analyzovane": "2026-12-11T19:14+00:00",
    "analyza": {
     "zhrnutie": "Priebežná (otvorená) výzva MŽP SR (SO pre Program Slovensko, priorita 2P2 Životné prostredie, opatrenie 2.4.1) vyhlásená 7. 8. 2024 v rámci integrovaných územných investícií (IÚI). Podporuje vodozádržné opatrenia v sídlach a krajine mimo vodných tokov: zelená a modrá infraštruktúra, prírode blízke opatrenia, prípadne ich kombinácia s technickými opatreniami (HAP 1 adaptácia na zmenu klímy, HAP 2 protipovodňový účinok). ŽoNFP možno podať iba na základe projektového zámeru (PZ) schváleného Radou partnerstva PSK (Lipany – SPR Šariš). Z dokumentov Rady partnerstva PSK vyplýva, že PZ vodozádržných opatrení so žiadateľom mesto Lipany už bol schválený (uznesenie z cca začiatku 2025). Kľúčové je preto overiť, či PZ ešte platí (niektoré uznesenia RP majú obmedzenú platnosť na 6 mesiacov na podanie ŽoNFP) a či ŽoNFP už nebola podaná. Mesto je teda oprávneným žiadateľom len ak PZ platí.",
-    "kto_ma_podat": "Mesto Lipany (IČO 00327379), v zastúpení primátorom Ing. Vladimírom Jánošíkom, ako hlavný žiadateľ – za vlastné verejné priestranstvá a budovy vo vlastníctve mesta, výlučne v rozsahu projektového zámeru schváleného Radou partnerstva PSK.",
+    "kto_ma_podat": "Mesto Lipany (IČO 00327379), v zastúpení primátorom Jozefom Kanuščákom, ako hlavný žiadateľ – za vlastné verejné priestranstvá a budovy vo vlastníctve mesta, výlučne v rozsahu projektového zámeru schváleného Radou partnerstva PSK.",
     "ziadatelia_v_lipanoch": [
      {
       "kategoria": "mesto",
@@ -1613,7 +1613,7 @@
      },
      {
       "nazov": "Doklad o štatutárnom orgáne a oprávnení konať (osvedčenie o zvolení primátora, splnomocnenie)",
-      "popis": "Podľa profilu mesta: štatutár Ing. Vladimír Jánošík, primátor mesta; údaje vždy overiť podľa aktuálneho zloženia vedenia.",
+      "popis": "Podľa profilu mesta: štatutár Jozef Kanuščák, primátor mesta; údaje vždy overiť podľa aktuálneho zloženia vedenia.",
       "kto_pripravi": "Matrika/sekretariát MsÚ",
       "narocnost": "nízka",
       "odhad_dni_pripravy": 2,
@@ -1735,7 +1735,7 @@
      },
      {
       "uloha": "Podpis štatutára kvalifikovaným elektronickým podpisom a podanie ŽoNFP cez ITMS21+",
-      "zodpovedny": "Primátor Ing. Vladimír Jánošík (podľa profilu mesta)",
+      "zodpovedny": "Primátor Jozef Kanuščák (podľa profilu mesta)",
       "dni_pred_terminom": 1,
       "termin": "2027-02-08",
       "po_termine": false
@@ -1745,7 +1745,7 @@
      "nazov_projektu": "Vodozádržné opatrenia v meste Lipany (názov zosúladiť s uznesením Rady partnerstva PSK)",
      "popis_projektu": "Projekt rieši zadržiavanie zrážkových vôd a zmiernenie dopadov sucha a prívalových dažďov v zastavanom území mesta Lipany. Opatrenia budú realizované mimo vodných tokov na pozemkoch vo vlastníctve mesta [doplniť lokality a parcely podľa schváleného PZ – napr. verejné priestranstvá, areály škôl a škôlok, odvodnenie komunikácií]. Navrhované sú prírode blízke riešenia a zelená infraštruktúra (vsakovacie pásy a dažďové záhrady, vegetačné plochy, zachytávanie a využitie dažďovej vody, retenčné prvky), v prípade potreby doplnené technickými opatreniami (záchytné priekopy, vsakovacie objekty) [doplniť podľa PD]. Cieľom je znížiť povrchový odtok do kanalizácie a Lipianskeho potoka, zvýšiť retenčnú a vsakovaciu schopnosť územia, znížiť riziko lokálnych záplav a prehrievanie sídla. Projekt dopĺňa už realizovanú protipovodňovú úpravu Lipianskeho potoka a podporuje priority mesta v oblasti životného prostredia. Merateľné výstupy: objem zadržanej vody [m³], plocha opatrení [m²], počet realizovaných prvkov [doplniť]. Realizácia: [doplniť harmonogram], celkové oprávnené výdavky [doplniť podľa PZ].",
      "sulad_so_strategiami": "Program Slovensko 2021–2027, priorita 2P2 Životné prostredie, špecifický cieľ RSO2.4, opatrenie 2.4.1; Integrovaná územná stratégia PSK 2021–2027 (SPR Šariš); Stratégia adaptácie SR na zmenu klímy; Plán rozvoja NRO Sabinov (2022, dodatok 2024); PHRSR mesta Lipany [overiť, či je platný dokument po roku 2023]; územný plán mesta Lipany.",
-     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379; DIČ 2020711572; štatutár: Ing. Vladimír Jánošík, primátor mesta (údaje z profilu mesta – pred podaním overiť).",
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379; DIČ 2020711572; štatutár: Jozef Kanuščák, primátor mesta (údaje z profilu mesta – pred podaním overiť).",
      "zdovodnenie_potreby": "Lipany ležia v údolí Torysy a v okrese Sabinov, ktorý je najmenej rozvinutým okresom; mesto sa dlhodobo potýka s rizikom povodní (potrebná protipovodňová úprava Lipianskeho potoka) a prívalových zrážok. Rozsiahle spevnené plochy a nedostatok vsakovacích prvkov zvyšujú odtok, zaťažujú kanalizáciu a zhoršujú mikroklímu mesta. Obmedzený rozpočet mesta a potreba investícií do iných verejných služieb bez podpory z EFRR nedovoľujú opatrenia realizovať. Vodozádržné opatrenia chránia obyvateľov a majetok, zlepšujú kvalitu verejných priestranstiev a podporujú prispôsobenie sa zmene klímy; prínosy pocítia aj obyvatelia lokality Za traťou [doplniť, ak sa opatrenia dotknú lokality]."
     },
     "napady_projektov": [
@@ -1866,7 +1866,361 @@
     "vylucujuci_dovod": null
    },
    "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "analyzovane": null
+   "analyzovane": "2026-12-11T19:36+00:00",
+   "analyza": {
+    "zhrnutie": "Dopytovo-orientovaná výzva Úradu vlády SR (Program Slovensko 2021–2027, EFRR) na výstavbu, nadstavbu, rekonštrukciu a obstaranie nájomných bytov v obciach z Atlasu rómskych komunít 2019. Alokácia je cca 35,3 mil. € (EFRR + štátny rozpočet), NFP je 100 % oprávnených výdavkov, minimálne celkové oprávnené výdavky 100 000 €. Byty musia mať regulované nájomné a sociálno-nájomný charakter minimálne 20 rokov; povinné kvóty: min. 30 % bytov pre MRK (obce s podielom MRK do 50 %) a 15 % univerzálne navrhnutých/bezbariérových bytov pre zdravotne znevýhodnených; z nájomného sa tvorí fond opráv min. 0,5 % ročne z obstarávacej ceny bytu. Novinka oproti 1. výzve: právoplatné stavebné povolenie je potrebné už pri podaní žiadosti. DÔLEŽITÉ: uzávierka 2. hodnotiaceho kola bola 30. 11. 2026 (už uplynula) a podľa oznamu z 7. 12. 2026 žiadané sumy prevyšujú alokáciu, takže sa uplatní zásobník projektov. Nový termín podania nie je známy – Lipany môžu realisticky počítať len s prípadným ďalším kolom/zmenou výzvy alebo s inou, nadväznou výzvou.",
+    "kto_ma_podat": "Mesto Lipany (štatutár: Jozef Kanuščák, primátor) ako hlavný žiadateľ a budúci vlastník/prevádzkovateľ nájomných bytov v lokalite Za traťou; škola, cirkev ani OZ nie sú oprávnení žiadatelia.",
+    "ziadatelia_v_lipanoch": [
+     {
+      "kategoria": "mesto",
+      "subjekt": "Mesto Lipany (Mestský úrad, Krivianska 1, 082 71 Lipany, IČO 00327379)",
+      "rola": "hlavný žiadateľ",
+      "preco": "Oprávnený žiadateľ je obec z Atlasu rómskych komunít (územná samospráva). Mesto vlastní nájomné byty a komunitné centrum Za traťou a má tam MRK (podľa Rómskej encyklopédie cca 660 obyvateľov – cca 10 % mesta, teda pásmo „MRK do 50 %“ → min. 30 % bytov pre MRK; údaj overiť v Atlase 2019/pomôcke ÚSVRK). Zaradenie Lipán v Atlase 2019 treba potvrdiť."
+     },
+     {
+      "kategoria": "ine",
+      "subjekt": "Technické služby Lipany, s.r.o. (ak je vlastníctvo mestom potvrdené)",
+      "rola": "partner",
+      "preco": "Môže zabezpečovať správu bytov, údržbu a fond opráv; nie je samostatný žiadateľ. Role nutné overiť."
+     },
+     {
+      "kategoria": "oz",
+      "subjekt": "Komunitné centrum Za traťou / terénni a komunitní pracovníci, prípadne miestne OZ [doplniť]",
+      "rola": "partner",
+      "preco": "Asistent bývania (oprávnený výdavok) a sprievodné služby – spolupráca pri prideľovaní bytov a udržateľnosti nájmov."
+     }
+    ],
+    "termin_podania": null,
+    "termin_poznamka": "Výzva je dopytovo-orientovaná s hodnotiacimi kolami. Uzávierka 1. kola: 4. 9. 2026, 2. kola: 30. 11. 2026 (obe uplynuli). Podľa Oznamu ÚSVRK z 7. 12. 2026 žiadaná suma po 2. kole prevyšuje alokáciu a uplatní sa zásobník projektov. Mapa partnerstva uvádza dátum ukončenia „null“; o ďalšom (3.) kole nie sú overené informácie. Odporúčanie: okamžite kontaktovať Úrad vlády/ÚSVRK (sekcia európskych programov) a overiť (a) či mesto podalo v 2. kole, (b) či a kedy bude ďalšie kolo, (c) pravidlá zásobníka. Dni v úlohách sú počítané voči budúcemu termínu podania (zatiaľ neznámemu).",
+    "uzavierky": [
+     {
+      "datum": "2026-09-04",
+      "popis": "Uzávierka 1. hodnotiaceho kola (uplynula)"
+     },
+     {
+      "datum": "2026-11-30",
+      "popis": "Uzávierka 2. hodnotiaceho kola (uplynula); po kole prevyšuje žiadaná suma alokáciu, uplatní sa zásobník projektov (oznam 7. 12. 2026)"
+     },
+     {
+      "datum": null,
+      "popis": "Ďalšie kolo – nie je zverejnené/overené"
+     }
+    ],
+    "alokacia": "Takmer 35,3 mil. € (EFRR + štátny rozpočet) podľa tlačovej správy ÚV SR; niektoré médiá uvádzajú 30 mil. € zo zdrojov EÚ. Menej rozvinuté regióny (všetky kraje okrem BA). Po 2. kole je alokácia prekročená dopytom.",
+    "vyska_prispevku": "Min. celkové oprávnené výdavky 100 000 € na projekt (údaj z predchádzajúcej a súčasnej výzvy podľa sekundárnych zdrojov). Maximálna výška nezistená – overiť vo výzve (limity na byt/m² a Hodnota za peniaze).",
+    "spolufinancovanie": "0 % – NFP vo výške 100 % oprávnených výdavkov (špecifické pravidlo pre obce z ARK; zdroj: Premier Consulting a predchádzajúca výzva; potvrdiť v texte výzvy). Mesto musí financovať neoprávnené výdavky a predfinancovanie/cash-flow (výzva umožňuje predfinancovanie, refundáciu aj zálohové platby). Dĺžka realizácie max. 24 mesiacov, oprávnenosť výdavkov 1. 1. 2021 – 31. 12. 2030.",
+    "sposob_podania": "Elektronicky cez ITMS21+ (portál https://www.itms21.sk, formulár ŽoNFP s prílohami); prístup a autorizácia štatutára mesta (primátora) – overiť aktuálne prístupy/elektronický podpis.",
+    "opravnene_aktivity": [
+     "Nová výstavba nájomného bytu v bytovom/rodinnom dome",
+     "Obstaranie nájomného bytu stavebnými úpravami (nadstavba, prístavba, stavebné úpravy budovy)",
+     "Rekonštrukcia nájomného bytu",
+     "Technická vybavenosť (vodovodná, kanalizačná prípojka, parkovanie, stojisko na kontajnery)",
+     "Interiérové vybavenie bytov",
+     "Prípravná a projektová dokumentácia, stavebný dozor",
+     "Nákup pozemkov do 10 % oprávnených výdavkov",
+     "Výdavky na činnosť asistenta bývania",
+     "Paušálna sadzba na nepriame výdavky do 7 %"
+    ],
+    "obmedzenia": [
+     "Obec musí byť v Atlase rómskych komunít 2019 – overiť Lipany",
+     "Právoplatné stavebné povolenie musí byť k termínu predloženia ŽoNFP (novinka oproti 1. výzve)",
+     "Min. 30 % bytov pre MRK (obce s podielom MRK do 50 %) / 50 % (nad 50 %)",
+     "Min. 15 % univerzálne navrhnutých (bezbariérových) bytov z celého bytového súboru vrátane rodinných domov",
+     "Sociálno-nájomný charakter a regulované nájomné min. 20 rokov",
+     "Povinný fond prevádzky, údržby a opráv z nájomného min. 0,5 % ročne z obstarávacej ceny bytu",
+     "Min. celkové oprávnené výdavky 100 000 €",
+     "Max. dĺžka realizácie 24 mesiacov",
+     "Nevyhnutné vlastníctvo/právny vzťah k pozemkom a budovám",
+     "Alokácia je vyčerpaná dopytom po 2. kole – hrozí, že nové kolo nebude alebo bude len zásobník",
+     "Mesto nad 1 000 obyvateľov – bez vylučujúceho dôvodu (výzva je pre ARK obce všetkých veľkostí)"
+    ],
+    "dokumenty": [
+     {
+      "nazov": "Formulár ŽoNFP v ITMS21+",
+      "popis": "Elektronický formulár žiadosti vrátane ukazovateľov, harmonogramu, rozpočtu a čestných vyhlásení.",
+      "kto_pripravi": "Projektový manažér mesta / externá agentúra",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Presný zoznam príloh nebolo možné overiť – oficiálne dokumenty výzvy (text výzvy, príručka) sú v ITMS21+ verejná časť; ďalej uvedené prílohy sú odvodené z výzvy a predchádzajúcej výzvy PSK-UV-009-2024-DV-EFRR a treba ich porovnať s originálom."
+     },
+     {
+      "nazov": "Právoplatné stavebné povolenie (resp. iné rozhodnutie podľa stavebného zákona)",
+      "popis": "Povinné už pri podaní žiadosti. Na celý rozsah projektu, vrátane technickej vybavenosti.",
+      "kto_pripravi": "Projektant + stavebný úrad (pozor na konflikt záujmov – mesto je zároveň stavebník; overiť, ktorý stavebný úrad rozhoduje)",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 120,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Z profilu nevyplýva, že existuje PD a SP pre nájomné byty – overiť. Ak nie, je to hlavná brzda."
+     },
+     {
+      "nazov": "Projektová dokumentácia (DSP/DPS) a výkaz výmer",
+      "popis": "Projekt vrátane riešenia bezbariérovosti (15 % univerzálnych bytov).",
+      "kto_pripravi": "Externý projektant (obstaranie podľa ZVO)",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 90,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Podrobný rozpočet projektu a Hodnota za peniaze",
+      "popis": "Rozpočet podľa skupín výdavkov, kontrola limitov, výpočet HzP (merateľný ukazovateľ a COV).",
+      "kto_pripravi": "Rozpočtár/projektant + projektový manažér",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Doklady o vlastníctve (LV, kataster. mapa, prípadne zmluvy o nájme/kúpe pozemkov)",
+      "popis": "Preukázanie vlastníctva alebo iného práva k pozemkom a objektom, absencia záťaží.",
+      "kto_pripravi": "Referát majetku MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "áno",
+      "poznamka": "Overiť pozemky Za traťou a rozdelenie na MRK a nie-MRK lokality."
+     },
+     {
+      "nazov": "Uznesenie Mestského zastupiteľstva",
+      "popis": "Schválenie zámeru, podania žiadosti, zabezpečenia financovania neoprávnených výdavkov/predfinancovania a udržateľnosti.",
+      "kto_pripravi": "Primátor + prednosta MsÚ/ MsZ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 21,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Plánovať podľa kalendára zasadnutí MsZ."
+     },
+     {
+      "nazov": "Koncepcia/VZN prideľovania nájomných bytov a návrh nájomnej zmluvy",
+      "popis": "Kritériá prideľovania, kvóty (MRK, 15 % zdravotne znevýhodnení), regulované nájomné, fond opráv 0,5 %.",
+      "kto_pripravi": "Právnik MsÚ + sociálny referát",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 15,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Mesto už nájomné byty nižšieho štandardu Za traťou spravuje – využiť existujúce VZN."
+     },
+     {
+      "nazov": "Doklad o podiele a počte MRK v obci (Atlas 2019 / pomôcka ÚSVRK)",
+      "popis": "Určuje povinnú kvótu bytov pre MRK.",
+      "kto_pripravi": "Projektový manažér + komunitný/terénny pracovník",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 2,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Pomôcka k podielu a počtu MRK (XLSX) je na romovia.vlada.gov.sk."
+     },
+     {
+      "nazov": "Analýza potrieb a zdôvodnenie (sociálno-demografická analýza, súlad s PHRSR a komunitným plánom)",
+      "popis": "Opis cieľovej skupiny, potreby bývania, väzba na stratégie.",
+      "kto_pripravi": "Projektový manažér + sociálny referát",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 7,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Overiť platný PHRSR po roku 2023."
+     },
+     {
+      "nazov": "Plán asistencie bývania / spolupráca s komunitným centrom",
+      "popis": "Opis činností asistenta bývania a zabezpečenia udržateľnosti nájmov.",
+      "kto_pripravi": "Sociálny referát + komunitné centrum",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Verejné obstarávanie (zákazky na PD, stavebný dozor, stavbu) – doklady, ak sú relevantné v čase podania",
+      "popis": "V čase podania spravidla nie je povinné mať VO ukončené; plánovanie harmonogramu.",
+      "kto_pripravi": "Referent VO",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Čestné vyhlásenia a doklady o finančnej spôsobilosti (predfinancovanie)",
+      "popis": "Čestné vyhlásenia štatutára, vyjadrenie o zabezpečení predfinancovania a neoprávnených výdavkov, rozpočet 2027.",
+      "kto_pripravi": "Ekonomický referát",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "nie"
+     }
+    ],
+    "ulohy": [
+     {
+      "uloha": "Overiť na Úrade vlády/ÚSVRK, či bude ďalšie kolo alebo zásobník a či mesto podalo ŽoNFP v 1./2. kole",
+      "zodpovedny": "Primátor / projektový manažér",
+      "dni_pred_terminom": 180,
+      "poznamka": "Urobiť okamžite (týždeň po 11. 12. 2026). Overiť aj zaradenie Lipán v Atlase 2019.",
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Stiahnuť a preštudovať výzvu, prílohy, príručku a FAQ (ITMS21+ a romovia.vlada.gov.sk); sprísniť zoznam príloh",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 175,
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Určiť rozsah projektu (počet bytov, lokalita, rekonštrukcia vs. nová výstavba, vlastníctvo pozemkov) a odhad rozpočtu ≥ 100 000 €",
+      "zodpovedny": "Primátor, referát majetku, projektant",
+      "dni_pred_terminom": 165,
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Zistiť stav PD a stavebného povolenia; obstarať projektanta, ak PD chýba",
+      "zodpovedny": "Referát VO / referát výstavby",
+      "dni_pred_terminom": 160,
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Vypracovať DSP/DPS vrátane 15 % univerzálnych bytov a rozpočtu",
+      "zodpovedny": "Externý projektant",
+      "dni_pred_terminom": 150,
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Získať právoplatné stavebné povolenie",
+      "zodpovedny": "Projektant + príslušný stavebný úrad",
+      "dni_pred_terminom": 60,
+      "poznamka": "Povinné k termínu podania – kritická cesta.",
+      "termin": "2026-12-11",
+      "po_termine": false
+     },
+     {
+      "uloha": "Pripraviť VZN/koncepciu prideľovania, kvóty MRK a zdravotne znevýhodnení, fond opráv 0,5 %",
+      "zodpovedny": "Právnik MsÚ, sociálny referát",
+      "dni_pred_terminom": 60,
+      "termin": "2026-12-11",
+      "po_termine": false
+     },
+     {
+      "uloha": "Spracovať analýzu potrieb, súlad s PHRSR a plán asistencie bývania",
+      "zodpovedny": "Projektový manažér, sociálny referát",
+      "dni_pred_terminom": 40,
+      "termin": "2026-12-31",
+      "po_termine": false
+     },
+     {
+      "uloha": "Podrobný rozpočet, HzP a harmonogram",
+      "zodpovedny": "Rozpočtár + projektový manažér",
+      "dni_pred_terminom": 30,
+      "termin": "2027-01-10",
+      "po_termine": false
+     },
+     {
+      "uloha": "Schváliť zámer a spolufinancovanie/predfinancovanie v MsZ",
+      "zodpovedny": "Primátor, MsZ",
+      "dni_pred_terminom": 21,
+      "termin": "2027-01-19",
+      "po_termine": false
+     },
+     {
+      "uloha": "Vyplniť ŽoNFP v ITMS21+ a nahrať prílohy",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 10,
+      "termin": "2027-01-30",
+      "po_termine": false
+     },
+     {
+      "uloha": "Kontrola kompletnosti, autorizácia a podanie ŽoNFP",
+      "zodpovedny": "Primátor (štatutár)",
+      "dni_pred_terminom": 2,
+      "poznamka": "Rezerva pre technické problémy ITMS21+.",
+      "termin": "2027-02-07",
+      "po_termine": false
+     }
+    ],
+    "predpripravene": {
+     "nazov_projektu": "Dostupné nájomné bývanie a inklúzia v lokalite Za traťou, Mesto Lipany",
+     "popis_projektu": "Predmetom projektu je rozšírenie a obnova fondu dostupného nájomného bývania v meste Lipany (okres Sabinov, Prešovský kraj) so zameraním na lokalitu Za traťou, kde žije marginalizovaná rómska komunita. Mesto Lipany ako vlastník a prevádzkovateľ nájomných bytov zabezpečí [doplniť: výstavbu / rekonštrukciu / obstaranie] [doplniť počet] nájomných bytov štandardnej kvality vrátane technickej vybavenosti (prípojky, spevnené plochy, parkovanie, stojisko na kontajnery) a interiérového vybavenia. Min. 30 % bytov bude vyčlenených pre obyvateľov MRK a min. 15 % bude navrhnutých univerzálne pre osoby so zdravotným znevýhodnením; zvyšok bude k dispozícii mladým rodinám a seniorom podľa kritérií schválených mestom. Byty budú využívané ako sociálne nájomné s regulovaným nájomným najmenej 20 rokov, z nájomného bude tvorený fond prevádzky, údržby a opráv vo výške min. 0,5 % ročne z obstarávacej ceny bytu. Projekt doplní činnosť asistenta bývania v nadväznosti na komunitné centrum Za traťou. Realizácia: [doplniť] mesiacov (max. 24). Rozpočet: [doplniť] € s 0 % spolufinancovaním z oprávnených výdavkov (100 % NFP). Stavebné povolenie: [doplniť číslo a dátum právoplatnosti].",
+     "sulad_so_strategiami": "Program rozvoja mesta Lipany 2016–2023 [overiť nový PHRSR]; Plán rozvoja NRO Sabinov (2022, dodatok č. 1 2024); Program Slovensko 2021–2027 (RSO4.7 dostupné bývanie); Stratégia rovnosti, inklúzie a participácie Rómov do 2030 [overiť]; komunitný plán sociálnych služieb mesta [overiť].",
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Jozef Kanuščák, primátor mesta; kraj: Prešovský; okres: Sabinov (najmenej rozvinutý okres); počet obyvateľov 6 475 (31. 12. 2025).",
+     "zdovodnenie_potreby": "Okres Sabinov patrí medzi najmenej rozvinuté okresy (zákon č. 336/2015 Z. z.). V Lipanoch žije marginalizovaná rómska komunita sústredená v lokalite Za traťou (podľa Rómskej encyklopédie cca 660 obyvateľov – údaj overiť), kde mesto vlastní nájomné byty nižšieho štandardu a komunitné centrum. Existujúci fond je nedostatočný a nízkeho štandardu, čo sťažuje inklúziu, zdravie a prístup k vzdelaniu a zamestnaniu; dostupné bývanie chýba aj pre mladé rodiny a seniorov. Mesto má skúsenosti z predchádzajúcich projektov pre MRK (prístupová komunikácia ku komunitnému centru, projekty predplatenej vody a elektriny). Projekt rieši bytovú potrebu s kombináciou stavebnej investície a asistencie bývania, čím podporí udržateľnosť nájmov."
+    },
+    "napady_projektov": [
+     {
+      "nazov": "Nájomné byty Za traťou – rekonštrukcia existujúcich bytov nižšieho štandardu",
+      "popis": "Rekonštrukcia/nadstavba existujúcich nájomných bytov na štandardné byty vrátane technickej vybavenosti a asistenta bývania.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Nájomné byty nižšieho štandardu a komunitné centrum Za traťou sú priamo v profile mesta."
+     },
+     {
+      "nazov": "Zmiešané nájomné bývanie (MRK + mladé rodiny + seniori) v meste",
+      "popis": "Nový bytový dom s kvótami MRK 30 % a 15 % bezbariérových bytov na mestskom pozemku; podpora integrácie.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Zodpovedá oblasti „Projekty pre lokalitu Za traťou (bývanie, komunitné centrum, infraštruktúra)“; vhodné aj pre starších a zdravotne znevýhodnených."
+     },
+     {
+      "nazov": "Technická vybavenosť a prípojky pre byty Za traťou",
+      "popis": "Vodovod, kanalizačné prípojky, parkovanie a stojiská ako súčasť bytového projektu (nie samostatne).",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Nadväzuje na prístupovú komunikáciu ku komunitnému centru."
+     }
+    ],
+    "overit": [
+     "Je Lipany v zozname obcí Atlasu rómskych komunít 2019 a aký je tam podiel MRK (určuje kvótu 30 %/50 %)?",
+     "Bude vyhlásené ďalšie (3.) kolo alebo sa projekty budú vyberať zo zásobníka; ako funguje zásobník a či sa môže prihlásiť nový žiadateľ?",
+     "Podalo už mesto ŽoNFP v 1. alebo 2. kole (uzávierky 4. 9. a 30. 11. 2026)? Ak áno, aký je stav?",
+     "Presný a úplný zoznam povinných príloh, max. výška NFP, limity (na byt/m²) a hodnotiace kritériá – v texte výzvy v ITMS21+ a príručke (nedostupné vo vyhľadávaní)",
+     "Existuje PD a právoplatné stavebné povolenie na nájomné byty? Ktorý stavebný úrad rozhoduje (spoločný stavebný úrad mesta vs. konflikt záujmov)?",
+     "Vlastníctvo pozemkov a budov Za traťou, záťaže, vecné bremená, súlad s územným plánom",
+     "Platný PHRSR po roku 2023",
+     "Kapacita mesta na predfinancovanie a financovanie neoprávnených výdavkov; rozpočet 2027",
+     "Či mesto mala/má prístup do ITMS21+ a oprávnenie štatutára",
+     "Či bola uzavretá predchádzajúca výzva PSK-UV-009-2024-DV-EFRR a či mesto bolo v nej úspešné",
+     "Zmeny výzvy (merateľný ukazovateľ, doplnené FAQ z 9. 11. 2026) – overiť aktuálne znenie"
+    ],
+    "istota": "stredná",
+    "istota_dovod": "Základné parametre (vyhlasovateľ, oprávnený žiadateľ, uzávierky, alokácia, 100 % NFP, min. 100 000 €, kvóty, povinné SP) sú potvrdené oficiálnymi/sekundárnymi zdrojmi. Nepodarilo sa získať text výzvy ani príručku, preto je zoznam príloh odvodený a nízko istý; chýba aj potvrdenie zaradenia Lipán v Atlase 2019 a informácia o ďalšom kole po vyčerpaní alokácie.",
+    "zdroje": [
+     {
+      "nazov": "Mapa partnerstva – detail výzvy",
+      "url": "https://mapapartnerstva.gov.sk/?vyzvy=dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit"
+     },
+     {
+      "nazov": "ÚSVRK – Vyhlásenie výzvy (termíny kôl)",
+      "url": "https://romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/aktuality/vyhlasenie-vyzvy-s-nazvom-dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit/"
+     },
+     {
+      "nazov": "ÚSVRK – Oznam z 7. 12. 2026 (zásobník projektov)",
+      "url": "https://romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/aktuality/oznam-k-vyzve-dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit-1/"
+     },
+     {
+      "nazov": "ÚSVRK – FAQ k výzve",
+      "url": "https://romovia.vlada.gov.sk/casto-kladene-otazky/faq-k-vyzve-dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit/"
+     },
+     {
+      "nazov": "ÚSVRK – Výzvy/Vyzvania (prezentácia zo seminára, pomôcka k podielu MRK)",
+      "url": "https://romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/vyzvy-vyzvania/"
+     },
+     {
+      "nazov": "ÚSVRK – tlačová správa (kvóty, 35,3 mil. €)",
+      "url": "https://romovia.vlada.gov.sk/archiv-tlacovych-sprav/nove-najomne-byty-pre-vsetkych-urad-vlady-spustil-vyzvu-za-35-milionov-eur-podpori-romov-aj-majoritne-obyvatelstvo/"
+     },
+     {
+      "nazov": "Premier Consulting – prehľad výzvy (oprávnené výdavky, 100 % NFP)",
+      "url": "https://www.eurofondy.sk/vyzva/dostupne-byvanie-v-obciach-z-ark/"
+     },
+     {
+      "nazov": "Slovensko247/SITA – povinné stavebné povolenie pri podaní",
+      "url": "https://www.slovensko247.sk/161059-obce-z-atlasu-romskych-komunit-dostanu-podporu-na-dostupne-byvanie-pojde-30-milionov-eur/"
+     },
+     {
+      "nazov": "Predchádzajúca výzva (0 % spolufinancovanie, min. 100 000 €)",
+      "url": "https://www.truhlica.sk/vyzvy/vyzva-pre-zlepsenie-podmienok-byvania-v-obciach-z-atlasu-romskych-komunit"
+     },
+     {
+      "nazov": "Rómska encyklopédia – Lipany (MRK Za traťou)",
+      "url": "http://amariluma.romanokher.sk/encyclopedia/lipany/"
+     },
+     {
+      "nazov": "ITMS21+ verejná časť (text výzvy a prílohy)",
+      "url": "https://www.itms21.sk"
+     }
+    ],
+    "itms_api": null,
+    "profil_hash": "a00605dfc904",
+    "planovaci_termin": "2027-02-09",
+    "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
+   }
   },
   {
    "slug": "integrovane-modely-zelenej-transformacie-vo-verejnych-instituciach-v-mestskom-prostredi",
@@ -1908,7 +2262,7 @@
    "analyzovane": "2026-12-11T18:28+00:00",
    "analyza": {
     "zhrnutie": "GRT01 NIE JE výzva z Programu Slovensko ani z ITMS21+. Ide o otvorenú výzvu programu Zelená transformácia z Nórskeho finančného mechanizmu 2021–2028 (spolufinancovanie zo štátneho rozpočtu SR). Správcom programu je MIRRI SR. Podporí pilotné projekty verejných inštitúcií v mestách: každý projekt vychádza z Plánu adaptácie a odolnosti (posúdenie klimatických rizík a zraniteľnosti inštitúcie), z neho sa odvodia opatrenia na budovách a pozemkoch (podľa sekundárnych zdrojov napr. zelené strechy, dažďové záhrady, OZE) a zmeny v bežnom fungovaní inštitúcie (zelené riadenie, práca s dátami a monitoring účinkov). Grant je 1,5 – 2,5 mil. € na projekt, celková alokácia cca 11,83 mil. €, trvanie projektu 36 – 42 mesiacov. Uzávierka je 6. 3. 2027. Pri alokácii 11,8 mil. € a minime 1,5 mil. € ide o cca 5 – 8 projektov na celé Slovensko, čiže silná konkurencia. Úplné znenie výzvy, zoznam príloh a príručku sa mi cez web nepodarilo nájsť – údaje o oprávnenosti, prílohách a spolufinancovaní sú preto neoverené a treba ich potvrdiť v texte výzvy na stránke programu (eeagrants.org/sk/slovakia/programmes/green-transition).",
-    "kto_ma_podat": "Mesto Lipany (štatutár: primátor Ing. Vladimír Jánošík) ako hlavný žiadateľ – za mesto ako vlastníka a zriaďovateľa verejných budov (MsÚ, MŠ, ZŠ, ďalšie budovy); ZŠ Hviezdoslavova 1 (vlastná právna subjektivita) a ďalšie verejné inštitúcie len ako partneri. Presné určenie, či môže žiadať priamo mesto alebo musí byť žiadateľom „inštitúcia“ (napr. škola), treba potvrdiť vo výzve.",
+    "kto_ma_podat": "Mesto Lipany (štatutár: primátor Jozef Kanuščák) ako hlavný žiadateľ – za mesto ako vlastníka a zriaďovateľa verejných budov (MsÚ, MŠ, ZŠ, ďalšie budovy); ZŠ Hviezdoslavova 1 (vlastná právna subjektivita) a ďalšie verejné inštitúcie len ako partneri. Presné určenie, či môže žiadať priamo mesto alebo musí byť žiadateľom „inštitúcia“ (napr. škola), treba potvrdiť vo výzve.",
     "ziadatelia_v_lipanoch": [
      {
       "kategoria": "mesto",
@@ -2248,7 +2602,7 @@
      "popis_projektu": "Mesto Lipany (6 475 obyvateľov, okres Sabinov – najmenej rozvinutý okres SR) navrhuje pilotný integrovaný model zelenej transformácie svojich verejných inštitúcií. Základom projektu bude Plán adaptácie a odolnosti vychádzajúci z posúdenia klimatických rizík a zraniteľnosti budov a areálov mesta (Mestský úrad, ZŠ Hviezdoslavova, materské školy [doplniť konkrétne budovy]). Na jeho základe zrealizujeme kombináciu prírode blízkych opatrení (zadržiavanie dažďovej vody, výsadba a tienenie, [zelené strechy – overiť]), využitia obnoviteľných zdrojov energie na budovách mesta a zmien v bežnom fungovaní inštitúcií (zelené obstarávanie, prevádzkové štandardy, správa dát o spotrebách a teplotách). Účinky opatrení budeme počas 36 – 42 mesiacov monitorovať a výsledky vyhodnotíme, aby sa model dal opakovať v ďalších mestách Hornej Torysy a PSK. Školy budú zároveň vzdelávacími laboratóriami pre žiakov. Projekt rozvíja existujúce priority mesta – úsporu energií a modernizáciu verejných budov – a jeho súčasťou môže byť aj zlepšenie prostredia v lokalite Za traťou [overiť]. Rozpočet: [doplniť], z toho grant [1,5 – 2,5 mil. €]. Realizačný tím: [doplniť].",
      "zdovodnenie_potreby": "Mesto Lipany leží v údolí Torysy, ktoré je vystavené povodniam (protipovodňová úprava Lipianskeho potoka bola potrebná) aj letným horúčavám; budovy mesta a škôl majú zastarané konštrukcie, bez adaptačných prvkov a s vysokou energetickou náročnosťou. Mesto nemá spracovaný plán adaptácie a odolnosti [overiť] a chýbajú mu dáta o dopadoch klímy na vlastné budovy. Okres Sabinov patrí medzi najmenej rozvinuté okresy a mestu chýbajú vlastné kapacity na takýto pilotný projekt – grant by umožnil vytvoriť model využiteľný aj pre okolité obce. Dvojzmenná prevádzka ZŠ a využitie škôl ako vzdelávacích priestorov posilňujú potrebu kvalitných a odolných školských areálov.",
      "sulad_so_strategiami": "Projekt nadväzuje na priority mesta: úspora energií, rozvoj verejných budov a fotovoltika. Súlad s platným PHRSR mesta [overiť – Program rozvoja 2016–2023 mohol vypršať], s Plánom rozvoja NRO Sabinov (2022, dodatok č. 1/2024), s ostatnými stratégiami v oblasti adaptácie na zmenu klímy (Stratégia adaptácie SR) a so zameraním programu Zelená transformácia Nórskeho finančného mechanizmu 2021 – 2028.",
-     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Ing. Vladimír Jánošík, primátor mesta; Prešovský samosprávny kraj, okres Sabinov; rozpočet cca 14 mil. € ročne (údaj z roku 2023)."
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Jozef Kanuščák, primátor mesta; Prešovský samosprávny kraj, okres Sabinov; rozpočet cca 14 mil. € ročne (údaj z roku 2023)."
     },
     "overit": [
      "Presné znenie výzvy GRT01 a príručky: oprávnení žiadatelia (mesto ako také? iba verejné inštitúcie ako školy, nemocnice? minimálna veľkosť 'mestského prostredia'?)",
@@ -2568,7 +2922,7 @@
      },
      {
       "kategoria": "mesto",
-      "subjekt": "Mesto Lipany (primátor Ing. Vladimír Jánošík)",
+      "subjekt": "Mesto Lipany (primátor Jozef Kanuščák)",
       "rola": "partner",
       "preco": "Zriaďovateľ škôl: schváli zámer, zabezpečí spolufinancovanie (20 %), priestory (kultúrny dom, hokejová hala, rozhľadňa, Archeopark ako námet/miesto uvedenia), propagáciu. Ako obec samotná nie je v dostupných zoznamoch právnych foriem pre FPU tanec uvedená [overiť pre 8.2]."
      }
@@ -2711,7 +3065,7 @@
     "ulohy": [
      {
       "uloha": "Rozhodnutie primátora, či mesto podporí podanie; oslovenie riaditeľov ZUŠ, ZŠ Hviezdoslavova, ZŠ Komenského, Tília a Gymnázia",
-      "zodpovedny": "Primátor Ing. Jánošík / projektový manažér",
+      "zodpovedny": "Primátor Ing. Kanuščák / projektový manažér",
       "dni_pred_terminom": 30,
       "poznamka": "Hneď – do 14. 12.",
       "termin": "2026-12-12",
@@ -2924,7 +3278,7 @@
    "analyzovane": "2026-12-11T19:04+00:00",
    "analyza": {
     "zhrnutie": "Podprogram 8.7 Fondu na podporu umenia (FPU) podporuje podujatia – prehliadky, súťaže a festivaly – ktoré prezentujú kultúrne aktivity detí a mládeže z oblastí divadlo, tanec, hudba, výtvarné umenie, literatúra a tradičná kultúra/folklór (podprogramy 8.1–8.6). Ide o výzvu č. 5/2027 s predbežnou alokáciou 400 000 € na 8.7 (celkovo 1,75 mil. € na 11 podprogramov). Dotácia je 10 000 – 100 000 € a vyžaduje spolufinancovanie 10 % (20 % pre organizácie v zriaďovateľskej pôsobnosti samosprávy alebo štátu). Žiadosť sa podáva elektronicky cez registračný systém FPU (podpora.fpu.sk) do 11. 1. 2027 do 15:00, nie cez ITMS21+. Nejde o eurofondy – ide o národnú dotáciu. Do uzávierky zostáva 31 dní vrátane sviatkov, takže je potrebné rozhodnúť sa okamžite.",
-    "kto_ma_podat": "Mesto Lipany (primátor Ing. Vladimír Jánošík) ako hlavný žiadateľ a organizátor detského kultúrneho podujatia (prehliadka/súťaž/festival) – za Mestskú knižnicu, Mestskú galériu a ZUŠ/školy, ak nemajú vlastnú právnu subjektivitu. Pre OZ (FS Šarišská Lipa, Tanečný klub Tília) a školy s právnou subjektivitou (ZŠ Hviezdoslavova) ide len o odporúčanie na samostatné podanie, ak sú sami organizátormi podujatia.",
+    "kto_ma_podat": "Mesto Lipany (primátor Jozef Kanuščák) ako hlavný žiadateľ a organizátor detského kultúrneho podujatia (prehliadka/súťaž/festival) – za Mestskú knižnicu, Mestskú galériu a ZUŠ/školy, ak nemajú vlastnú právnu subjektivitu. Pre OZ (FS Šarišská Lipa, Tanečný klub Tília) a školy s právnou subjektivitou (ZŠ Hviezdoslavova) ide len o odporúčanie na samostatné podanie, ak sú sami organizátormi podujatia.",
     "ziadatelia_v_lipanoch": [
      {
       "kategoria": "mesto",
@@ -3090,7 +3444,7 @@
     "ulohy": [
      {
       "uloha": "Rozhodnúť (primátor + vedenie MsÚ), či mesto žiadosť podá, a určiť zodpovednú osobu (projektový manažér) a podujatie, ktoré sa bude podporovať",
-      "zodpovedny": "Primátor Ing. Jánošík",
+      "zodpovedny": "Primátor Ing. Kanuščák",
       "dni_pred_terminom": 31,
       "poznamka": "Dnes 11. 12. 2026.",
       "termin": "2026-12-11",
@@ -3192,7 +3546,7 @@
      "popis_projektu": "Mesto Lipany pripravuje otvorenú prehliadku a súťaž detí a mládeže z Lipian a mikroregiónu Horná Torysa, ktorá predstaví výsledky umeleckej práce škôl, ZUŠ, folklórnych a tanečných kolektívov a literárnych a výtvarných krúžkov. Podujatie sa uskutoční v priebehu [mesiac 2027] na viacerých miestach mesta (kultúrne priestory, knižnica, galéria, ZŠ) a bude mať kategórie: spev a hudba, tanec a folklór, dramatický a literárny prednes, výtvarná tvorba. Deti vo veku [doplniť] rokov budú hodnotené nezávislou odbornou porotou. Súčasťou programu budú sprievodné workshopy, stretnutia s umelcami a výstava prác v Mestskej galérii. Garantom kvality je [doplniť meno garanta]. Podujatie je otvorené všetkým deťom bez rozdielu pôvodu; do prípravy sa zapoja aj deti z komunitného centra Za traťou. Predpokladáme účasť [doplniť] účinkujúcich a [doplniť] návštevníkov. Výsledky a ocenenia sa zverejnia na webe mesta, sociálnych sieťach a v regionálnych médiách. Rozpočet projektu je [doplniť] €, žiadaná dotácia [doplniť] €, vlastný vklad mesta [doplniť] € (20 %). Realizácia: [dátum] – [dátum] 2027 (po rozhodnutí FPU, predpoklad 21. 4. 2027).",
      "zdovodnenie_potreby": "Okres Sabinov patrí medzi najmenej rozvinuté okresy Slovenska a v regióne je obmedzený prístup detí k organizovaným kultúrnym a umeleckým príležitostiam mimo školy. V Lipanoch (6 475 obyvateľov) pôsobí ZUŠ, školy s CVČ, folklórny súbor, tanečný klub, knižnica a galéria, no chýba spoločná pravidelná platforma na prezentáciu a porovnávanie detskej tvorby. Prehliadka motivuje deti k tvorivej činnosti, posilňuje komunitu a kontakt so živým umením a nadväzuje na prioritu FPU „Umenie pre školy“. Zároveň vytvára priestor na stretnutie detí z majoritnej i marginalizovanej komunity na neutrálnej, tvorivej báze.",
      "sulad_so_strategiami": "Zosúladenie s Programom rozvoja mesta Lipany 2016 – 2023 a Plánom rozvoja NRO Sabinov (2022, dodatok 2024) – oblasť kultúra, mládež, sociálna súdržnosť. Treba overiť, či má mesto platný PHRSR po roku 2023; FPU ho však nevyžaduje. V súlade s prioritami FPU (Umenie pre školy, Podpora detí a mládeže) a prioritou MK SR – podpora podujatí regionálneho významu.",
-     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Ing. Vladimír Jánošík, primátor; okres Sabinov, Prešovský kraj; zriaďovateľ ZŠ Hviezdoslavova 1, ZŠ Komenského 113, MŠ a prevádzkovateľ Mestskej knižnice, Mestskej galérie a TIC. [Doplniť: IBAN, kontaktná osoba, e-mail, telefón, číslo účtu]"
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Jozef Kanuščák, primátor; okres Sabinov, Prešovský kraj; zriaďovateľ ZŠ Hviezdoslavova 1, ZŠ Komenského 113, MŠ a prevádzkovateľ Mestskej knižnice, Mestskej galérie a TIC. [Doplniť: IBAN, kontaktná osoba, e-mail, telefón, číslo účtu]"
     },
     "napady_projektov": [
      {
@@ -3301,7 +3655,7 @@
    "analyzovane": "2026-12-11T18:52+00:00",
    "analyza": {
     "zhrnutie": "Národná dotácia Ministerstva kultúry SR (program 2 Kultúra znevýhodnených skupín, podprogram 2.5 Fyzická debarierizácia) na odstraňovanie fyzických bariér v kultúrnej infraštruktúre a lokalitách kultúrneho dedičstva (bezbariérové vstupy, výťahy, bezbariérové WC, hmatové línie, Braillovo písmo). Na celý podprogram je len 85 000 €, max. 30 000 € na projekt a max. 2 žiadosti na žiadateľa, takže konkurencia celoslovensky je tvrdá. Oprávnenou žiadateľkou je priamo obec (Mesto Lipany). Uzávierka je 15. 12. 2026 vrátane, teda o 4 dni (z toho víkend 12.–13. 12.). Podanie ide výlučne cez IS DS (ds.culture.gov.sk) a následne cez elektronickú schránku na slovensko.sk s KEP primátora. Hlavné riziko je časové: povinný odborný posudok (nie starší ako 3 mesiace), projektová dokumentácia s vizualizáciou a doklad o stavebnom konaní sa nedajú pripraviť za 2 pracovné dni, ak ich mesto nemá hotové.",
-    "kto_ma_podat": "Mesto Lipany (IČO 00327379), v zastúpení primátorom Ing. Vladimírom Jánošíkom, ako vlastník/správca budovy kultúrneho zariadenia (napr. Mestská knižnica, Mestská galéria, kultúrny dom [overiť] alebo Archeopark Hradisko) – hlavný žiadateľ; žiadosť podáva z elektronickej schránky mesta a podpisuje ju KEP primátora. Rímskokatolícku farnosť sv. Martina (Kostol sv. Martina) mesto len odporúča – žiadosť by podávala farnosť zo svojej schránky.",
+    "kto_ma_podat": "Mesto Lipany (IČO 00327379), v zastúpení primátorom Jozefom Kanuščákom, ako vlastník/správca budovy kultúrneho zariadenia (napr. Mestská knižnica, Mestská galéria, kultúrny dom [overiť] alebo Archeopark Hradisko) – hlavný žiadateľ; žiadosť podáva z elektronickej schránky mesta a podpisuje ju KEP primátora. Rímskokatolícku farnosť sv. Martina (Kostol sv. Martina) mesto len odporúča – žiadosť by podávala farnosť zo svojej schránky.",
     "ziadatelia_v_lipanoch": [
      {
       "kategoria": "mesto",
@@ -3587,7 +3941,7 @@
      },
      {
       "uloha": "Zaregistrovať žiadosť v IS DS (nie koncept), stiahnuť PDF, podpísať KEP primátorom",
-      "zodpovedny": "Primátor Ing. Vladimír Jánošík / projektový manažér",
+      "zodpovedny": "Primátor Jozef Kanuščák / projektový manažér",
       "dni_pred_terminom": 1,
       "poznamka": "Dokument s vodotlačou 'koncept' sa vyradí.",
       "termin": "2026-12-14",
@@ -3663,7 +4017,7 @@
    "analyzovane": "2026-12-11T18:52+00:00",
    "analyza": {
     "zhrnutie": "Dotácia MK SR (národný zdroj, nie eurofondy) na odstraňovanie fyzických bariér v kultúrnej infraštruktúre a lokalitách kultúrneho dedičstva pre osoby so zdravotným postihnutím a iné znevýhodnené skupiny, s preferenciou samoobslužných riešení a univerzálneho dizajnu. Podprogram 2.5 má samostatnú uzávierku 15. 12. 2026 (vrátane). Ostatné podprogramy skončili 30. 11. 2026. Dodatok č. 1 (13. 11. 2026) mení iba b) 4: povinná je projektová dokumentácia s vizualizáciou a harmonogramom. Ak je zámerom len vytvorenie PD, prílohy b) 3 a b) 5 sa nevyžadujú. Pre Lipany je to realistická príležitosť pre mesto (zriaďovateľ/vlastník kultúrnych objektov), ale s extrémne krátkym časom (dnes piatok 11. 12., termín utorok 15. 12.) a malou alokáciou. Plné znenie výzvy na rok 2027 som cez vyhľadávanie nenašiel. Parametre (max. výška, 20 % spolufinancovanie, prílohy) vychádzajú z výziev 2021 a 2023 a treba ich overiť v PDF výzvy 2027.",
-    "kto_ma_podat": "Mesto Lipany (štatutár Ing. Vladimír Jánošík, primátor) podáva ako hlavný žiadateľ za svoj kultúrny objekt bez právnej subjektivity (napr. Mestská knižnica, Mestská galéria, TIC, komunitné centrum Za traťou, kultúrny dom – konkrétny objekt treba určiť ešte dnes). Farnosť a OZ môžu byť len odporúčané, a to po overení oprávnenosti.",
+    "kto_ma_podat": "Mesto Lipany (štatutár Jozef Kanuščák, primátor) podáva ako hlavný žiadateľ za svoj kultúrny objekt bez právnej subjektivity (napr. Mestská knižnica, Mestská galéria, TIC, komunitné centrum Za traťou, kultúrny dom – konkrétny objekt treba určiť ešte dnes). Farnosť a OZ môžu byť len odporúčané, a to po overení oprávnenosti.",
     "ziadatelia_v_lipanoch": [
      {
       "kategoria": "mesto",
@@ -3822,7 +4176,7 @@
     "ulohy": [
      {
       "uloha": "Rozhodnutie GO/NO-GO (primátor) a výber jedného objektu. Podmienka: existuje použiteľná PD alebo sa podá „len PD“.",
-      "zodpovedny": "Primátor Ing. Jánošík + vedúci stavebného referátu",
+      "zodpovedny": "Primátor Ing. Kanuščák + vedúci stavebného referátu",
       "dni_pred_terminom": 4,
       "poznamka": "Dnes (pi 11. 12.). Bez rozhodnutia dnes sa termín nestihne.",
       "termin": "2026-12-11",
@@ -3913,7 +4267,7 @@
      "popis_projektu": "Mesto Lipany predkladá projekt zameraný na odstránenie fyzických bariér v objekte [názov objektu, adresa], ktorý slúži na kultúrne a komunitné aktivity obyvateľov mesta a mikroregiónu Horná Torysa. Cieľom je zabezpečiť samostatný, bezpečný a dôstojný vstup a pohyb osôb so zdravotným postihnutím, seniorov, rodičov s kočíkmi a ďalších znevýhodnených skupín. Projekt rieši [doplniť podľa PD: bezbariérový vstup/rampu, úpravu dverí, vnútorné komunikácie, hygienické zariadenie, orientačné a kontrastné prvky]. Uprednostňujeme samoobslužné riešenia a princípy univerzálneho dizajnu, aby objekt bol pre všetkých použiteľný bez cudzej pomoci. Projektová dokumentácia obsahuje vizualizáciu cieľového stavu a harmonogram prác financovaných z dotácie. Realizácia: [doplniť obdobie v roku 2027]. Objekt je vo vlastníctve mesta (LV č. [doplniť]). Aktuálny stav je zdokumentovaný fotografiami a Dotazníkom prístupnosti objektu. Po úprave sa sprístupnia služby objektu (podujatia, výstavy, čitateľské a komunitné aktivity) aj osobám s obmedzenou mobilitou, zrakovým a sluchovým postihnutím. Mesto zabezpečí spolufinancovanie min. 20 % z rozpočtu, udržateľnosť a prevádzku min. [doplniť] rokov. [Alternatíva podľa dodatku č. 1: ak mesto nemá PD, predmetom je spracovanie PD debarierizácie s vizualizáciou a harmonogramom ako príprava na ďalšiu výzvu.]",
      "zdovodnenie_potreby": "Okres Sabinov je najmenej rozvinutý okres a možnosti znevýhodnených skupín na účasť v kultúre sú tu obmedzené. Lipany majú 6 475 obyvateľov a sú centrom mikroregiónu Horná Torysa. Mestské kultúrne objekty (knižnica, galéria, TIC, komunitné centrum) navštevujú aj obyvatelia okolitých obcí. [Doplniť: opis konkrétnych bariér v objekte a počet návštevníkov.] V meste žije marginalizovaná rómska komunita (lokalita Za traťou). Prístupná a otvorená infraštruktúra podporuje inklúziu a rovnosť príležitostí. Debarierizácia napĺňa aj záväzky z Dohovoru OSN o právach osôb so zdravotným postihnutím.",
      "sulad_so_strategiami": "Súlad s Programom rozvoja mesta Lipany 2016 – 2023 treba overiť (je potrebné zistiť, či existuje platný PHRSR po roku 2023). Ďalej s Plánom rozvoja NRO Sabinov (2022, dodatok 2024). Program MK SR vychádza z Dohovoru OSN o právach osôb so zdravotným postihnutím. Výzva požaduje súlad s cieľmi programu a nie nutne s PHRSR (overiť).",
-     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany. IČO 00327379, DIČ 2020711572. Štatutár: Ing. Vladimír Jánošík, primátor. Doplniť IBAN, kontaktnú osobu a údaje objektu (adresa, LV, parcela)."
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany. IČO 00327379, DIČ 2020711572. Štatutár: Jozef Kanuščák, primátor. Doplniť IBAN, kontaktnú osobu a údaje objektu (adresa, LV, parcela)."
     },
     "napady_projektov": [
      {
