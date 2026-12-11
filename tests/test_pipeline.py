@@ -126,3 +126,10 @@ def test_nazov_neprepise_generickym_h1():
     assert v.nazov == "Názov zo zoznamu výziev"
     v2 = mapa.parsuj_detail(html, mapa.Vyzva(slug="x"))
     assert v2.nazov == "Výstavba jaslí"
+
+
+def test_doplnenie_chybajucich_poli():
+    t = analyza.dopln_triedenie({"relevantne": False, "skore": "7", "kategorie": ["mesto", "xyz"]})
+    assert t["dovod"] == "" and t["skore"] == 7 and t["kategorie"] == ["mesto"]
+    a = analyza.dopln_analyzu({"ulohy": [{"uloha": "x"}], "dokumenty": [{"nazov": "d"}]})
+    assert a["ulohy"][0]["dni_pred_terminom"] == 0 and a["overit"] == [] and a["predpripravene"] == {}

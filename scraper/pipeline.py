@@ -152,9 +152,9 @@ def spusti(bez_ai: bool = False, limit: int | None = None):
             vd = {**v.to_dict(), "text_detail": v.text_detail}
             if zmena_detailu or not zaznam.get("triedenie"):
                 zaznam["triedenie"] = analyzator.zatried(vd)
-                print(f"    skóre {zaznam['triedenie']['skore']}: {zaznam['triedenie']['dovod'][:100]}")
+                print(f"    skóre {zaznam['triedenie'].get('skore')}: {str(zaznam['triedenie'].get('dovod', ''))[:100]}")
             t = zaznam["triedenie"]
-            treba = t["relevantne"] and t["skore"] >= cfg.get("prah_relevancie", 55)
+            treba = t.get("relevantne") and t.get("skore", 0) >= cfg.get("prah_relevancie", 55)
             if treba and (zmena_detailu or not zaznam.get("analyza")) and pocet_analyz < max_analyz:
                 itms_json, itms_url, bloky = None, None, []
                 data, itms_url = itms.nacitaj_detail(v.oficialny_odkaz, cfg["itms_api_base"],

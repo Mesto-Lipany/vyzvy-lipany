@@ -139,6 +139,48 @@ def _vynut_nastroj(client, model: str, system, messages, tool, extra_tools=None,
     raise RuntimeError("Model nevrátil štruktúrovaný výsledok.")
 
 
+def dopln_triedenie(t: dict) -> dict:
+    """Model občas vynechá pole – doplníme bezpečné predvolené hodnoty."""
+    t = dict(t or {})
+    try:
+        t["skore"] = max(0, min(100, int(t.get("skore", 0))))
+    except (TypeError, ValueError):
+        t["skore"] = 0
+    t["relevantne"] = bool(t.get("relevantne", t["skore"] >= 50))
+    t["kategorie"] = [k for k in (t.get("kategorie") or []) if k in KATEGORIE]
+    t.setdefault("hlavny_ziadatel", "")
+    t["dovod"] = t.get("dovod") or t.get("vylucujuci_dovod") or ""
+    t.setdefault("vylucujuci_dovod", None)
+    return t
+
+
+def dopln_analyzu(a: dict) -> dict:
+    a = dict(a or {})
+    for k in ("ziadatelia_v_lipanoch", "uzavierky", "opravnene_aktivity", "obmedzenia",
+              "napady_projektov", "dokumenty", "ulohy", "overit", "zdroje"):
+        if not isinstance(a.get(k), list):
+            a[k] = []
+    for k in ("zhrnutie", "kto_ma_podat", "termin_poznamka", "alokacia", "vyska_prispevku",
+              "spolufinancovanie", "sposob_podania", "istota_dovod"):
+        a.setdefault(k, "")
+    a.setdefault("termin_podania", None)
+    a.setdefault("istota", "nízka")
+    if not isinstance(a.get("predpripravene"), dict):
+        a["predpripravene"] = {}
+    for u in a["ulohy"]:
+        u.setdefault("uloha", "")
+        u.setdefault("zodpovedny", "")
+        try:
+            u["dni_pred_terminom"] = int(u.get("dni_pred_terminom", 0))
+        except (TypeError, ValueError):
+            u["dni_pred_terminom"] = 0
+    for d in a["dokumenty"]:
+        for k in ("nazov", "popis", "kto_pripravi", "narocnost"):
+            d.setdefault(k, "")
+        d.setdefault("odhad_dni_pripravy", 0)
+    return a
+
+
 class Analyzator:
     def __init__(self, config: dict, profil: str):
         self.c = config
@@ -151,8 +193,9 @@ class Analyzator:
     def zatried(self, v: dict) -> dict:
         msg = (f"Dnes je {date.today().isoformat()}. Posúď túto výzvu z Mapy partnerstva:\n"
                f"{_metadata(v)}\n\nText z detailu výzvy:\n{v.get('text_detail', '')[:6000]}")
-        return _vynut_nastroj(self.client, self.c["model_triedenie"], self.system,
-                              [{"role": "user", "content": msg}], TRIEDENIE_TOOL, max_tokens=1500)
+        out = _vynut_nastroj(self.client, self.c["model_triedenie"], self.system,
+                             [{"role": "user", "content": msg}], TRIEDENIE_TOOL, max_tokens=1500)
+        return dopln_triedenie(out)
 
     def analyzuj(self, v: dict, triedenie: dict, itms_json: str | None,
                  dokumenty: list[dict]) -> dict:
@@ -174,5 +217,6 @@ class Analyzator:
             extra = [{"type": self.c.get("web_search_tool_type", "web_search_20250305"),
                       "name": "web_search", "max_uses": 5}]
         obsah.append({"type": "text", "text": pokyn})
-        return _vynut_nastroj(self.client, self.c["model_analyza"], self.system,
-                              [{"role": "user", "content": obsah}], ANALYZA_TOOL, extra_tools=extra)
+        out = _vynut_nastroj(self.client, self.c["model_analyza"], self.system,
+                             [{"role": "user", "content": obsah}], ANALYZA_TOOL, extra_tools=extra)
+        return dopln_analyzu(out)
