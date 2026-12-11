@@ -115,11 +115,24 @@ def analyzuj_vyzvu(cfg: dict, analyzator, d: dict, z: dict) -> dict:
     return a
 
 
+def oprav_texty(data, opravy: list[dict]):
+    """Opraví zastarané údaje (napr. meno bývalého primátora) v hotových analýzach."""
+    import re
+    if not opravy:
+        return data
+    txt = json.dumps(data, ensure_ascii=False)
+    for o in opravy:
+        txt = re.sub(o["hladat"], o["nahradit"], txt)
+    return json.loads(txt)
+
+
 # ---------- hlavný beh ----------
 
 def spusti(bez_ai: bool = False, limit: int | None = None):
     cfg = nacitaj_json(CONFIG, {})
     profil = PROFIL.read_text("utf-8")
+    import hashlib
+    profil_hash = hashlib.sha256(profil.encode()).hexdigest()[:12]
     stav = nacitaj_json(STAV, {"vyzvy": {}})
     dnes = date.today()
     teraz = datetime.now(timezone.utc).isoformat(timespec="minutes")
@@ -202,18 +215,23 @@ def spusti(bez_ai: bool = False, limit: int | None = None):
             t = z.get("triedenie") or {}
             if not (z.get("data") and t.get("relevantne") and t.get("skore", 0) >= prah):
                 continue
-            if z.get("analyza") and not z.get("treba_analyzu"):
+            stary_profil = (cfg.get("znova_analyzovat_pri_zmene_profilu", True) and z.get("analyza")
+                            and z["analyza"].get("profil_hash") != profil_hash)
+            if z.get("analyza") and not z.get("treba_analyzu") and not stary_profil:
                 continue
             if not je_aktivna(z["data"], dnes):
                 continue
             fronta.append(z)
-        fronta.sort(key=lambda z: (z["data"].get("datum_ukoncenia") or "9999-12-31", -z["triedenie"].get("skore", 0)))
+        # najprv výzvy úplne bez analýzy, potom tie so starým profilom; v rámci skupiny podľa termínu
+        fronta.sort(key=lambda z: (1 if z.get("analyza") else 0,
+                                   z["data"].get("datum_ukoncenia") or "9999-12-31", -z["triedenie"].get("skore", 0)))
         print(f"Na podrobnú analýzu čaká {len(fronta)} výziev, v tomto behu max. {max_analyz}.")
         for z in fronta[:max_analyz]:
             d = z["data"]
             try:
                 print(f"- analýza: {d.get('nazov', '')[:80]} (termín {d.get('datum_ukoncenia') or 'priebežná'})")
                 z["analyza"] = analyzuj_vyzvu(cfg, analyzator, d, z)
+                z["analyza"]["profil_hash"] = profil_hash
                 z["analyzovane"] = teraz
                 z["treba_analyzu"] = False
                 pocet_analyz += 1
@@ -238,7 +256,7 @@ def spusti(bez_ai: bool = False, limit: int | None = None):
                    "analyzovane": z.get("analyzovane")}
         if t.get("relevantne") and t.get("skore", 0) >= cfg.get("prah_relevancie", 55):
             if z.get("analyza"):
-                polozka["analyza"] = naplanuj_ulohy(json.loads(json.dumps(z["analyza"])), d, dnes)
+                polozka["analyza"] = naplanuj_ulohy(oprav_texty(z["analyza"], cfg.get("opravy_textu")), d, dnes)
             vystup.append(polozka)
         elif t:
             vyradene.append({k: polozka.get(k) for k in ("slug", "nazov", "url", "datum_ukoncenia",

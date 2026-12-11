@@ -133,3 +133,13 @@ def test_doplnenie_chybajucich_poli():
     assert t["dovod"] == "" and t["skore"] == 7 and t["kategorie"] == ["mesto"]
     a = analyza.dopln_analyzu({"ulohy": [{"uloha": "x"}], "dokumenty": [{"nazov": "d"}]})
     assert a["ulohy"][0]["dni_pred_terminom"] == 0 and a["overit"] == [] and a["predpripravene"] == {}
+
+
+def test_oprava_mena_primatora():
+    import json as _j
+    c = _j.load(open("config/config.json"))
+    a = {"kto_ma_podat": "Mesto Lipany v zastúpení primátorom Ing. Vladimírom Jánošíkom",
+         "predpripravene": {"udaje_ziadatela": "štatutár Ing. Vladimír Jánošík, primátor; podpis Jánošíka"}}
+    o = pipeline.oprav_texty(a, c["opravy_textu"])
+    assert o["kto_ma_podat"].endswith("primátorom Jozefom Kanuščákom")
+    assert o["predpripravene"]["udaje_ziadatela"] == "štatutár Jozef Kanuščák, primátor; podpis Kanuščáka"
