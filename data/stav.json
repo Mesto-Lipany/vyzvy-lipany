@@ -5562,7 +5562,346 @@
     "hlavny_ziadatel": "Mesto Lipany ako zriaďovateľ ZŠ/ZUŠ (ak by mesto malo vlastný tanečný projekt s deťmi); alebo ZŠ Hviezdoslavova 1 / ZŠ Komenského 113 / ZUŠ, resp. OZ Tanečný klub Tília – odporúčanie pre tieto subjekty, mesto ako iniciátor",
     "vylucujuci_dovod": null,
     "dovod": "Výzva je relevantná pre detské a mládežnícke tanečné zoskupenia (dotácia 1 000 – 15 000 €, spolufinancovanie 10 % alebo 20 % pri zriaďovateľskej pôsobnosti). Mesto ako obec nie je typický žiadateľ, ale školy (ZŠ, ZUŠ) a OZ Tília sú oprávnení. Termín je veľmi krátky (do 11. 1. 2027, cca mesiac), takže treba rýchlo overiť, či je tanečný projekt pripravený (dramaturgická explikácia, inscenačný zámer, vysporiadané autorské práva, čestné vyhlásenie poštou v origináli)."
-   }
+   },
+   "analyza": {
+    "zhrnutie": "Fond na podporu umenia (FPU) vyhlásil 7. 12. 2026 piatu výzvu na rok 2027 (1,75 mil. € v 11 podprogramoch). Podprogram 8.2 podporuje tvorbu detských a mládežníckych tanečných zoskupení pri organizáciách, ktoré systematicky pracujú s deťmi (ZŠ, SŠ, ZUŠ, konzervatóriá); účel: vytvorenie a verejné uvedenie tanečného predstavenia. Alokácia na 8.2 je 150 000 €, žiadosti hodnotí 5-členná odborná komisia. Ide o národnú dotáciu cez vlastný registračný systém FPU (nie ITMS21+). Termín je veľmi krátky – 11. 1. 2027 – a prekrýva sa s vianočnými prázdninami, preto treba začať ihneď. Mesto Lipany nie je typický žiadateľ; je to výzva na odporúčanie školám/ZUŠ a OZ, mesto zabezpečí spolufinancovanie a koordináciu. Text samotného podprogramu 8.2 (str. 152–154 ZPPČ 2027) nebol v dodanom podklade ani na webe v plnom znení dostupný – presné prílohy a limity treba overiť.",
+    "kto_ma_podat": "Hlavným žiadateľom má byť škola/ZUŠ s vlastným tanečným zoskupením detí – prednostne ZUŠ v Lipanoch (ak má tanečný odbor) alebo ZŠ Hviezdoslavova 1 (IČO 37876813, vlastná právna subjektivita, zriaďovateľ Mesto Lipany); Mesto Lipany nepodáva samo, ale ako zriaďovateľ projekt iniciuje, schváli a zabezpečí 20 % spolufinancovanie. Ostatným (ZŠ Komenského 113, Gymnázium PSK, OZ Tília) len odporúčame.",
+    "ziadatelia_v_lipanoch": [
+     {
+      "kategoria": "skoly",
+      "subjekt": "Základná umelecká škola Lipany (ZUŠ) – ak má tanečný odbor",
+      "rola": "hlavný žiadateľ",
+      "preco": "ZUŠ je výslovne uvedená medzi oprávnenými typmi organizácií v programe 8; tanečný odbor je prirodzený nositeľ projektu. [overiť právnu subjektivitu a existenciu tanečného odboru]"
+     },
+     {
+      "kategoria": "skoly",
+      "subjekt": "Základná škola, Hviezdoslavova 1 (IČO 37876813) – rozpočtová organizácia mesta",
+      "rola": "hlavný žiadateľ",
+      "preco": "ZŠ je oprávnený typ organizácie, má vlastnú právnu subjektivitu a CVČ; zriaďovateľ mesto → povinné spolufinancovanie 20 %. Pozor: čisto voľnočasové aktivity (krúžok) FPU nepodporuje – musí ísť o umelecké predstavenie."
+     },
+     {
+      "kategoria": "skoly",
+      "subjekt": "Základná škola, Komenského 113 (s CVČ)",
+      "rola": "odporučiť",
+      "preco": "Oprávnený typ školy; [overiť, či má vlastnú právnu subjektivitu – ak nie, treba s FPU overiť, kto môže podať]. Dvojzmenná prevádzka môže sťažiť skúšky."
+     },
+     {
+      "kategoria": "oz",
+      "subjekt": "Tanečný klub Tília (OZ)",
+      "rola": "odporučiť",
+      "preco": "Detské tanečné zoskupenie; rozhodujúce je zistiť, či nejde o tanečný šport (ten je z FPU vylúčený) a či OZ spĺňa definíciu oprávnenej organizácie v 8.2 (text hovorí o organizáciách ako ZŠ, SŠ, ZUŠ, konzervatóriá). Alternatíva: partner školy. [overiť u FPU]"
+     },
+     {
+      "kategoria": "oz",
+      "subjekt": "Folklórny súbor Šarišská Lipa (detská zložka)",
+      "rola": "odporučiť",
+      "preco": "Folklórne detské zoskupenia patria skôr do podprogramu 8.6 (tá istá výzva 5/2027, dotácia 1 000 – 15 000 €); podanie do 8.6 je vhodnejšie než do 8.2."
+     },
+     {
+      "kategoria": "vuc",
+      "subjekt": "Gymnázium, Komenského 13 (zriaďovateľ PSK)",
+      "rola": "odporučiť",
+      "preco": "Stredná škola – oprávnený typ organizácie; žiadateľom je škola/PSK, mesto môže iniciovať spoluprácu (mládežnícky tanečný súbor, spolupráca so ZUŠ)."
+     },
+     {
+      "kategoria": "mesto",
+      "subjekt": "Mesto Lipany (primátor Ing. Vladimír Jánošík)",
+      "rola": "partner",
+      "preco": "Zriaďovateľ škôl: schváli zámer, zabezpečí spolufinancovanie (20 %), priestory (kultúrny dom, hokejová hala, rozhľadňa, Archeopark ako námet/miesto uvedenia), propagáciu. Ako obec samotná nie je v dostupných zoznamoch právnych foriem pre FPU tanec uvedená [overiť pre 8.2]."
+     }
+    ],
+    "termin_podania": "2027-01-11",
+    "termin_poznamka": "Jednorazová uzávierka 11. 1. 2027 (pri minulej výzve 5/2026 do 15:00 SEČ v posledný deň – [overiť čas pre 5/2027]). Žiadosť sa podáva elektronicky v registračnom systéme FPU. Nejde o priebežnú výzvu ani hodnotiace kolá; v rámci programu 8 sú podľa ZPPČ 2027 dve výzvy ročne (čerpanie od 1. 1. 2027 do 31. 12. 2027 pre prvú výzvu, od 1. 7. 2027 do 29. 2. 2028 pre druhú) – táto výzva 5/2027 je s najväčšou pravdepodobnosťou tá s čerpaním od 1. 1. 2027 [overiť]. Termín rozhodnutia a podpisu zmluvy nie je v podkladoch – overiť. Medzi 23. 12. a 6. 1. sú školy zatvorené, reálne treba mať všetko hotové do 22. 12. 2026.",
+    "vyska_prispevku": "1 000 – 15 000 € na projekt (podľa predbežného posúdenia a informácií o programe 8; [overiť presne pre 8.2 v ZPPČ 2027 str. 154 a v texte výzvy]). Alokácia podprogramu 150 000 €. Pri de minimis max. 300 000 € za tri roky na žiadateľa. Komisia môže žiadanú sumu znížiť.",
+    "spolufinancovanie": "Povinné 10 % z rozpočtu projektu pre ostatných žiadateľov (OZ), 20 % z rozpočtu projektu pre organizácie v zriaďovateľskej pôsobnosti samosprávy alebo štátu (ZŠ, ZUŠ mesta; gymnázium PSK). Príklad: dotácia 15 000 € = rozpočet 18 750 € → vlastný podiel 3 750 € (20 %); pri OZ 10 % → rozpočet cca 16 667 €, vlastný podiel cca 1 667 €. Vlastné zdroje musia byť doložené vo vyúčtovaní. Mesto by malo zapracovať spolufinancovanie do rozpočtu 2027 (návrh je v pripomienkovaní od 25. 11. 2026) alebo rozpočtovým opatrením. [doplniť limit mesta]",
+    "sposob_podania": "Elektronicky cez registračný systém Fondu na podporu umenia (fpu.sk) – NIE cez ITMS21+ ani Mapu partnerstva. Prílohy výlučne elektronicky. Žiadateľ musí mať registráciu v systéme FPU. Čestné vyhlásenie/dokumenty v origináli poštou – [overiť, či to platí pre 5/2027 a v akej lehote].",
+    "uzavierky": [
+     {
+      "datum": "2027-01-11",
+      "popis": "Posledný deň podávania žiadostí v registračnom systéme FPU (pri minulej výzve do 15:00 SEČ – overiť)"
+     },
+     {
+      "datum": "2027-01-01",
+      "popis": "Najskorší začiatok realizácie projektu (prvá výzva programu 8, podľa ZPPČ 2027 – overiť)"
+     },
+     {
+      "datum": "2027-12-31",
+      "popis": "Koniec realizácie projektu + obdobie do termínu predloženia vyúčtovania (overiť)"
+     },
+     {
+      "datum": null,
+      "popis": "Termín rozhodnutia o podpore a podpisu zmluvy – v podkladoch nie je, overiť u FPU"
+     }
+    ],
+    "opravnene_aktivity": [
+     "Vytvorenie a verejné uvedenie tanečného predstavenia detského/mládežníckeho tanečného zoskupenia (účel podľa ZPPČ 2027)",
+     "Tvorba detských a mládežníckych tanečných zoskupení vrátane klasických foriem tanca (definícia podprogramu 8.2)",
+     "Oprávnené výdavky v tanečných podprogramoch (vzor 1.2): autorské honoráre, personálne náklady, prenájom interiérov/exteriérov/techniky, propagácia a publicita, materiál nevyhnutný pre projekt, práce a služby na faktúru, preprava techniky, správa audítora – [overiť zoznam pre 8.2 v časti Oprávnené výdavky ZPPČ]"
+    ],
+    "obmedzenia": [
+     "Program 8 je určený výhradne pre organizácie systematicky pracujúce s deťmi a mládežou (ZŠ, SŠ, ZUŠ, konzervatóriá).",
+     "Nepodporuje sa: voľnočasové aktivity a športové podujatia vrátane tanečného športu; aktivity národnostných menšín prioritne určené menšinám; podujatia družobnej spolupráce; školské práce; učebnice a metodické pomôcky; cestovný ruch a gastronómia.",
+     "Generatívna AI nesmie nahradiť tvorivú činnosť (choreografia, pohybový materiál, hudba, text, vizuály) – žiadateľ k tomu podpisuje čestné vyhlásenie.",
+     "Rozpočtové/príspevkové organizácie obce nemôžu žiadať prostredníctvom tretej osoby, ak ide o ich hlavnú činnosť.",
+     "Pomoc de minimis: max. 300 000 € na žiadateľa za tri roky vrátane iných poskytovateľov.",
+     "Povinné vyúčtovanie a zdokladovanie spolufinancovania; žiadateľ musí uviesť predpokladané výnosy projektu (alebo vysvetliť, že nevzniknú) a zoznam dohodnutých/oslovených účinkujúcich – nepravdivý údaj môže viesť k vyradeniu (podmienky Programu 1; overiť, či platia aj pre program 8).",
+     "Pri viacerých žiadostiach/rovnakom diele v tanečných podprogramoch platí len prvá doručená – overiť limit počtu žiadostí v 8.2."
+    ],
+    "dokumenty": [
+     {
+      "nazov": "Registrácia žiadateľa a prístup do registračného systému FPU",
+      "popis": "Registrácia organizácie (školy/ZUŠ/OZ) a štatutára, údaje o žiadateľovi, bankový účet.",
+      "kto_pripravi": "Riaditeľ/ka školy alebo ZUŠ + ekonómka školy",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 2,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Ak škola v systéme FPU nikdy nepodávala, urobiť okamžite."
+     },
+     {
+      "nazov": "Žiadosť (elektronický formulár) – popis projektu, harmonogram, cieľová skupina, výnosy, zoznam účinkujúcich",
+      "popis": "Vecná časť: názov, anotácia, ciele, počet detí, vedúci/choreograf, termíny skúšok a premiéry, miesto uvedenia, publikum, propagácia, predpokladané výnosy.",
+      "kto_pripravi": "Projektový manažér mesta + vedúci tanečného zoskupenia + riaditeľ školy",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 4,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Predpripravený text je nižšie."
+     },
+     {
+      "nazov": "Rozpočet projektu a komentár k rozpočtu",
+      "popis": "Rozpočet po oprávnených položkách (honoráre choreografa/lektorov, kostýmy a materiál, prenájom priestoru/techniky, propagácia), zdroje: dotácia FPU + 20 % (resp. 10 %) vlastné.",
+      "kto_pripravi": "Ekonómka školy/ZUŠ + ekonomický odbor MsÚ",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Dramaturgická explikácia (zámer tanečného predstavenia)",
+      "popis": "Ako tvorca vníma tému a východisko, výber témy a zámeru, interpretácia v kontexte detských interpretov. Zdroj: ZPPČ 2027 uvádza pri 8.2 dramaturgickú explikáciu medzi povinnými prílohami [overiť presnú formuláciu a či nie je potrebný aj inscenačný zámer].",
+      "kto_pripravi": "Choreograf/umelecký vedúci tanečného zoskupenia (autorsky – nie cez generatívnu AI)",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Najdôležitejšia príloha pre hodnotenie komisie."
+     },
+     {
+      "nazov": "Inscenačný zámer / choreografický koncept (ak ho výzva vyžaduje)",
+      "popis": "Konkrétna pohybová, hudobná, kostýmová a priestorová predstava predstavenia a spôsob uvedenia.",
+      "kto_pripravi": "Choreograf",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "[overiť, či je v 8.2 povinný – v 1.2.1 a 1.1.1 je dramaturgický a inscenačný zámer vyžadovaný]"
+     },
+     {
+      "nazov": "Doklad o vysporiadaní autorských práv k použitej hudbe/dielam",
+      "popis": "Licencia/zmluva s autorom alebo potvrdenie o použití hudby (v 1.2.1 sa pri použití hudobného diela vyžaduje doklad o vysporiadaní autorského práva).",
+      "kto_pripravi": "Školský/ZUŠ ekonóm + choreograf",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "[overiť, či sa pri 8.2 dokladá už pri žiadosti alebo až k zmluve]"
+     },
+     {
+      "nazov": "Čestné vyhlásenia (nepoužitie generatívnej AI, de minimis/iná pomoc, pravdivosť údajov a pod.)",
+      "popis": "Čestné vyhlásenie, že generatívna AI nenahradila tvorivú činnosť; vyhlásenia o minimálnej pomoci.",
+      "kto_pripravi": "Štatutár žiadateľa (riaditeľ školy/ZUŠ/OZ)",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Predbežné posúdenie spomína čestné vyhlásenie v origináli poštou – overiť formu a lehotu doručenia."
+     },
+     {
+      "nazov": "Doklady o právnej subjektivite a štatutárovi (zriaďovacia listina školy / stanovy a registrácia OZ)",
+      "popis": "Preukázanie právnej formy a oprávnenia na činnosť, ktorú projekt realizuje.",
+      "kto_pripravi": "Sekretariát školy/ZUŠ, OZ; MsÚ (školský úrad)",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "áno",
+      "poznamka": "[overiť, ktoré doklady FPU vyžaduje]"
+     },
+     {
+      "nazov": "Potvrdenie spolufinancovania (uznesenie MsZ / rozpočtové opatrenie alebo písomné potvrdenie primátora)",
+      "popis": "Zabezpečenie vlastného podielu 20 % (ZŠ/ZUŠ) alebo 10 % (OZ) zo zdrojov mesta, školy, sponzorov.",
+      "kto_pripravi": "Primátor, ekonomický odbor MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Rozpočet 2027 je v procese schvaľovania – zapracovať položku."
+     },
+     {
+      "nazov": "Zoznam účinkujúcich a vedúcich + súhlasy zákonných zástupcov/GDPR (odporúčané)",
+      "popis": "Mená/počet detí, vedúci, choreograf; súhlasy s fotografovaním a záznamom detí. Pri Programe 1 FPU vyžaduje uviesť dohodnutých/oslovených účinkujúcich, inak hrozí vyradenie.",
+      "kto_pripravi": "Vedúci zoskupenia, triedni učitelia",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Nepovinné prílohy: portfólio/fotodokumentácia dosiaľ realizovaných vystúpení, posudok garanta",
+      "popis": "Posilňujú hodnotenie – referencie z vystúpení, FS/ZUŠ ocenenia, súťaže.",
+      "kto_pripravi": "Vedúci zoskupenia",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 2,
+      "pravdepodobne_mame": "áno"
+     }
+    ],
+    "ulohy": [
+     {
+      "uloha": "Rozhodnutie primátora, či mesto podporí podanie; oslovenie riaditeľov ZUŠ, ZŠ Hviezdoslavova, ZŠ Komenského, Tília a Gymnázia",
+      "zodpovedny": "Primátor Ing. Jánošík / projektový manažér",
+      "dni_pred_terminom": 30,
+      "poznamka": "Hneď – do 14. 12."
+     },
+     {
+      "uloha": "Overiť plné znenie 8.2 (ZPPČ 2027 str. 154, text výzvy 5/2027, odporúčania pre podanie žiadosti na fpu.sk), telefonicky/e-mailom FPU: povinné prílohy, výška dotácie, oprávnenosť OZ, čestné vyhlásenie poštou, čas uzávierky",
+      "zodpovedný": "Projektový manažér mesta",
+      "dni_pred_terminom": 29,
+      "zodpovedny": ""
+     },
+     {
+      "uloha": "Výber hlavného žiadateľa (ZUŠ / ZŠ Hviezdoslavova), potvrdenie, že má stabilné tanečné zoskupenie detí a umelecký (nie voľnočasový) charakter",
+      "zodpovedny": "Primátor + riaditelia škôl",
+      "dni_pred_terminom": 27
+     },
+     {
+      "uloha": "Registrácia/aktualizácia žiadateľa v registračnom systéme FPU, kontrola de minimis (čerpanie za 3 roky)",
+      "zodpovedny": "Ekonómka školy/ZUŠ",
+      "dni_pred_terminom": 26
+     },
+     {
+      "uloha": "Určiť choreografa/umeleckého vedúceho, tému, počet detí, termíny skúšok a premiéry, miesto uvedenia (napr. kultúrny dom)",
+      "zodpovedny": "Riaditeľ ZUŠ/školy + vedúci súboru",
+      "dni_pred_terminom": 25
+     },
+     {
+      "uloha": "Zistiť a vysporiadať hudbu a autorské práva (výber skladieb, SOZA/licencie)",
+      "zodpovedny": "Choreograf + ekonómka",
+      "dni_pred_terminom": 23
+     },
+     {
+      "uloha": "Návrh rozpočtu a výnosov; potvrdenie spolufinancovania (rozpočtové opatrenie/uznesenie, písomný záväzok primátora)",
+      "zodpovedny": "Ekonomický odbor MsÚ + ekonómka školy",
+      "dni_pred_terminom": 21,
+      "poznamka": "Dokončiť do 22. 12. pred sviatkami."
+     },
+     {
+      "uloha": "Napísanie dramaturgickej explikácie a inscenačného zámeru (autorsky choreografom, bez generatívnej AI)",
+      "zodpovedny": "Choreograf",
+      "dni_pred_terminom": 19,
+      "poznamka": "Hotové pred 23. 12."
+     },
+     {
+      "uloha": "Zbierka súhlasov zákonných zástupcov, zoznam účinkujúcich, fotodokumentácia/portfólio",
+      "zodpovedny": "Vedúci zoskupenia",
+      "dni_pred_terminom": 19
+     },
+     {
+      "uloha": "Vyplnenie formulára žiadosti v registračnom systéme a nahratie príloh",
+      "zodpovedny": "Projektový manažér mesta + riaditeľ školy",
+      "dni_pred_terminom": 10,
+      "poznamka": "Prvé týždne januára – po 7. 1. školy znova otvorené."
+     },
+     {
+      "uloha": "Interná kontrola (súlad rozpočtu, spolufinancovanie, vylučujúce podmienky, AI vyhlásenie); podpis štatutára; ak treba, odoslanie čestného vyhlásenia poštou v origináli",
+      "zodpovedny": "Primátor/riaditeľ + projektový manažér",
+      "dni_pred_terminom": 6,
+      "poznamka": "Pošta: odoslať doporučene hneď po podpise."
+     },
+     {
+      "uloha": "Podanie žiadosti v registračnom systéme FPU",
+      "zodpovedny": "Štatutár/poverená osoba žiadateľa",
+      "dni_pred_terminom": 3,
+      "poznamka": "Nepodávať v posledný deň (11. 1. do 15:00 – overiť)."
+     },
+     {
+      "uloha": "Rezerva a overenie, že žiadosť je v stave „podaná“",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 0
+     }
+    ],
+    "predpripravene": {
+     "nazov_projektu": "Lipianske deti tancujú – detské tanečné predstavenie [pracovný názov, doplniť podľa témy]",
+     "popis_projektu": "Projekt podporí vznik a verejné uvedenie nového tanečného predstavenia detského tanečného zoskupenia [ZUŠ Lipany / ZŠ Hviezdoslavova 1] v Lipanoch. Predstavenie vytvorí [meno choreografa] v spolupráci so [vedúcimi súboru] s [počet] deťmi vo veku [doplniť] z tanečného odboru/zoskupenia, ktoré systematicky pracuje od [rok]. Téma [doplniť – napr. lokálna história a príbehy Lipán, príroda doliny Torysy, tradície Šariša] sa spracuje súčasným pohybovým jazykom s prvkami klasických/ľudových foriem tanca. Skúšobný proces prebehne od [dátum] do [dátum], premiéra sa uskutoční [dátum] v [miesto – kultúrny dom/sála] v Lipanoch a repríza [dátum] pre školy z regiónu Hornej Torysy. Projekt zapojí aj deti zo sociálne znevýhodneného prostredia [overiť, či sa počíta so zapojením detí z lokality Za traťou a komunitného centra] a vytvorí im prístup k umeleckému vzdelávaniu. Výstupom je tanečné predstavenie so záznamom a fotodokumentáciou, publikované na webe mesta a školy. Autorské práva k hudbe budú vysporiadané [licencia/SOZA]. Pri tvorbe choreografie, hudby ani kostýmovej a scénickej zložky nebude použitá generatívna umelá inteligencia. Spolufinancovanie [20 %] zabezpečí [Mesto Lipany ako zriaďovateľ / škola z vlastných zdrojov].",
+     "zdovodnenie_potreby": "Lipany sú centrom mikroregiónu Horná Torysa v okrese Sabinov, ktorý je najmenej rozvinutým okresom Slovenska; ponuka profesionálne vedeného umeleckého vzdelávania a verejných prezentácií pre deti je tu obmedzená. Ide o mesto so 6 475 obyvateľmi, kde pôsobia ZŠ, ZUŠ, CVČ, FS Šarišská Lipa a Tanečný klub Tília, no chýbajú stabilné zdroje na honoráre odborných choreografov, kostýmy a technické zabezpečenie premiéry. Projekt posilní kultúrnu identitu detí, ich osobnostný rast a komunitu mesta, a naplní prioritu FPU 'Umenie pre školy'. Zapojenie detí z marginalizovanej komunity zo lokality Za traťou prispeje k inklúzii [overiť reálnu možnosť zapojenia]. Spolufinancovanie projektu je zabezpečené z rozpočtu mesta/školy.",
+     "sulad_so_strategiami": "Podprogram 8.2 FPU (rozvoj tvorivého potenciálu detí a mládeže); priorita rady FPU 'Umenie pre školy'; Program rozvoja mesta Lipany 2016–2023 [overiť, či je schválený PHRSR po roku 2023 – súlad s kultúrou/voľným časom detí] a Plán rozvoja NRO Sabinov (2022, dodatok 2024) – rozvoj ľudských zdrojov a inklúzia [overiť konkrétne opatrenia]. Dotácia FPU súlad s PHRSR zvyčajne nevyžaduje, no je vhodné ho uviesť.",
+     "udaje_ziadatela": "Žiadateľ: [ZUŠ Lipany – doplniť názov, adresu, IČO] alebo Základná škola, Hviezdoslavova 1, Lipany, IČO 37876813 (rozpočtová organizácia, zriaďovateľ Mesto Lipany, Krivianska 1, 082 71 Lipany, IČO 00327379). Štatutár: [doplniť riaditeľ/ka]. Kontaktná osoba projektu: [projektový manažér mesta]. Spolufinancovanie 20 % (zriaďovateľská pôsobnosť obce)."
+    },
+    "napady_projektov": [
+     {
+      "nazov": "Lipianske deti tancujú – predstavenie ZUŠ/ZŠ",
+      "popis": "Nové tanečné predstavenie detského zoskupenia s premiérou v Lipanoch a reprízou pre školy z Hornej Torysy; téma zo života/histórie mesta (napr. Hradisko, údolie Torysy).",
+      "ziadatel": "ZUŠ Lipany alebo ZŠ Hviezdoslavova 1",
+      "vazba_na_profil": "Mesto ako zriaďovateľ; kultúra a voľný čas detí; Archeopark Hradisko, rozhľadňa a Torysa ako inšpirácia"
+     },
+     {
+      "nazov": "Tanec bez bariér – inkluzívne predstavenie s deťmi z lokality Za traťou",
+      "popis": "Spoločné predstavenie detí zo ZŠ a komunitného centra Za traťou vedené skúseným choreografom; rómska hudobná a pohybová tradícia ako súčasť tvorby (bez znevýhodnenia zámeru AI).",
+      "ziadatel": "ZŠ Komenského 113 / ZUŠ s partnerstvom komunitného centra [overiť právnu subjektivitu]",
+      "vazba_na_profil": "Marginalizovaná rómska komunita Za traťou, komunitné centrum, NRO Sabinov"
+     },
+     {
+      "nazov": "Detská zložka FS Šarišská Lipa – nové folklórne vystúpenie (podprogram 8.6)",
+      "popis": "V tej istej výzve 5/2027 možno podať do 8.6 (tradičná ľudová kultúra a folklór, 1 000 – 15 000 €) – vhodnejšie pre folklórny tanec.",
+      "ziadatel": "FS Šarišská Lipa (OZ) alebo škola, kde detský súbor pôsobí [overiť oprávnenosť OZ]",
+      "vazba_na_profil": "FS Šarišská Lipa, tradície Šariša"
+     },
+     {
+      "nazov": "Mládežnícky tanečný projekt Gymnázia",
+      "popis": "Tanečné predstavenie študentov gymnázia v spolupráci so ZUŠ/Tília; premiéra v kultúrnom dome.",
+      "ziadatel": "Gymnázium, Komenského 13 (PSK)",
+      "vazba_na_profil": "Škola PSK v Lipanoch – mesto iniciuje, PSK podáva"
+     }
+    ],
+    "overit": [
+     "Presné znenie podprogramu 8.2 v ZPPČ 2027 (str. 152–154) a v oficiálnom texte výzvy 5/2027 – v dodanom texte chýba (končí pri 1.3): povinné prílohy, výška dotácie (1 000 – 15 000 € je z predbežného posúdenia), definícia oprávnených osôb a právnych foriem",
+     "Či je OZ (Tanečný klub Tília, FS Šarišská Lipa) priamo oprávneným žiadateľom v 8.2/8.6, alebo len školy/ZUŠ/konzervatóriá",
+     "Či Tília nepatrí pod tanečný šport (vylúčené z FPU)",
+     "Či v Lipanoch existuje ZUŠ s tanečným odborom, jej adresa a právna subjektivita",
+     "Právna subjektivita ZŠ Komenského 113 a kto je pri škole bez subjektivity oprávneným žiadateľom",
+     "Presný čas uzávierky 11. 1. 2027 (pri 5/2026 bolo do 15:00 SEČ) a či sa čestné vyhlásenia posielajú poštou v origináli (a do kedy)",
+     "Obdobie realizácie a oprávnenosť výdavkov (podľa ZPPČ 1. výzva programu 8: 1. 1. – 31. 12. 2027) a termín rozhodnutia o dotácii",
+     "Limit počtu žiadostí od jedného žiadateľa v 8.2 a možnosť podať paralelne do 8.2 a 8.6",
+     "Dostupnosť spolufinancovania 20 % v rozpočte mesta 2027 a čerpanie de minimis škôl",
+     "Možnosť zapojenia detí z lokality Za traťou (súhlasy, dochádzka, partnerstvo komunitného centra)",
+     "Či je schválený nový PHRSR mesta po roku 2023"
+    ],
+    "istota": "stredná",
+    "istota_dovod": "Termín (11. 1. 2027), vyhlasovateľ, alokácia 150 000 €, spôsob podania a výška spolufinancovania (10 % / 20 %) sú overené z oficiálnych informácií FPU a TASR. Presné znenie 8.2 (povinné prílohy, oprávnené právne formy, výška dotácie) sa nepodarilo nájsť v plnom znení – dodaný text končí pri podprograme 1.3; výška 1 000 – 15 000 € a prílohy sú čiastočne odvodené z predbežného posúdenia a zo snippetov ZPPČ.",
+    "zdroje": [
+     {
+      "nazov": "Výzva č. 5/2027 – 8.2 Podpora detí a mládeže – tanec (FPU)",
+      "url": "https://www.fpu.sk/sk/podpora/8-2-tanec/"
+     },
+     {
+      "nazov": "Zásady a priority podpornej činnosti FPU na rok 2027 (definitívne znenie)",
+      "url": "https://www.fpu.sk/wp-content/uploads/zppc-2027-definitivne-znenie.pdf"
+     },
+     {
+      "nazov": "Výzvy FPU na rok 2027",
+      "url": "https://www.fpu.sk/sk/vyzvy/"
+     },
+     {
+      "nazov": "TASR/teraz.sk: FPU vyhlásil piatu výzvu na rok 2027",
+      "url": "https://www.teraz.sk/slovensko/fond-na-podporu-umenia-vyhlasil-piatu-v/1014088-clanok.html"
+     },
+     {
+      "nazov": "Zahori.sk: Výška dotácie 1 000 – 15 000 € pre deti a mládež, 5. výzva 2027",
+      "url": "https://zahori.sk/110068/fond-na-podporu-umenia-vyclenil-dalsich-175-miliona-eur-podpori-aj-detske-folklorne-subory/"
+     },
+     {
+      "nazov": "Podprogram 8.2 Tanec (popis FPU)",
+      "url": "https://www.fpu.sk/sk/podprogramy/8-2-tanec/"
+     },
+     {
+      "nazov": "Predchádzajúca výzva 5/2026 (porovnanie: čas uzávierky, alokácia)",
+      "url": "https://www.fpu.sk/sk/oznamenia/vyzva-c-5-2026/"
+     }
+    ],
+    "alokacia": "",
+    "itms_api": null
+   },
+   "analyzovane": "2026-12-11T18:52+00:00",
+   "treba_analyzu": false
   },
   "ext-9ea4c8ee5fc1": {
    "data": {
@@ -5804,7 +6143,311 @@
     "hlavny_ziadatel": "Mesto Lipany (ako vlastník/správca budovy alebo priestoru kultúry, napr. kultúrny dom alebo knižnica); pri cirkevných objektoch farnosť Rímskokatolícka farnosť sv. Martina",
     "dovod": "Podprogram na fyzickú debarierizáciu kultúrnych zariadení pre znevýhodnené skupiny je tematicky vhodný pre mesto (kultúrne zariadenia, knižnica, galéria). Oprávnený žiadateľ, územie a podmienky však nie sú v zdroji uvedené a termín je veľmi krátky – do 15. 12. 2026, teda 4 dni od dneška.",
     "vylucujuci_dovod": null
-   }
+   },
+   "analyza": {
+    "zhrnutie": "Národná dotácia Ministerstva kultúry SR (program 2 Kultúra znevýhodnených skupín, podprogram 2.5 Fyzická debarierizácia) na odstraňovanie fyzických bariér v kultúrnej infraštruktúre a lokalitách kultúrneho dedičstva (bezbariérové vstupy, výťahy, bezbariérové WC, hmatové línie, Braillovo písmo). Na celý podprogram je len 85 000 €, max. 30 000 € na projekt a max. 2 žiadosti na žiadateľa, takže konkurencia celoslovensky je tvrdá. Oprávnenou žiadateľkou je priamo obec (Mesto Lipany). Uzávierka je 15. 12. 2026 vrátane, teda o 4 dni (z toho víkend 12.–13. 12.). Podanie ide výlučne cez IS DS (ds.culture.gov.sk) a následne cez elektronickú schránku na slovensko.sk s KEP primátora. Hlavné riziko je časové: povinný odborný posudok (nie starší ako 3 mesiace), projektová dokumentácia s vizualizáciou a doklad o stavebnom konaní sa nedajú pripraviť za 2 pracovné dni, ak ich mesto nemá hotové.",
+    "kto_ma_podat": "Mesto Lipany (IČO 00327379), v zastúpení primátorom Ing. Vladimírom Jánošíkom, ako vlastník/správca budovy kultúrneho zariadenia (napr. Mestská knižnica, Mestská galéria, kultúrny dom [overiť] alebo Archeopark Hradisko) – hlavný žiadateľ; žiadosť podáva z elektronickej schránky mesta a podpisuje ju KEP primátora. Rímskokatolícku farnosť sv. Martina (Kostol sv. Martina) mesto len odporúča – žiadosť by podávala farnosť zo svojej schránky.",
+    "ziadatelia_v_lipanoch": [
+     {
+      "kategoria": "mesto",
+      "subjekt": "Mesto Lipany (za Mestskú knižnicu, Mestskú galériu, TIC, kultúrny dom [overiť], Archeopark Hradisko – organizácie bez právnej subjektivity)",
+      "rola": "hlavný žiadateľ",
+      "preco": "Obec je výslovne oprávnená (bod 3 a) výzvy). Mesto je vlastník/správca budov a má kultúrnu infraštruktúru, kde je debarierizácia relevantná. Musí vedieť doložiť vlastníctvo/správu nehnuteľnosti."
+     },
+     {
+      "kategoria": "cirkev",
+      "subjekt": "Rímskokatolícka farnosť sv. Martina, Komenského 116/20 (IČO 31998585) – Kostol sv. Martina (NKP [overiť])",
+      "rola": "odporučiť",
+      "preco": "Registrovaná cirkev a právnické osoby odvodené od cirkvi sú oprávnené (bod 3 c). Bezbariérový prístup do pamiatky z 14. storočia sa hodí na 'lokality kultúrneho dedičstva'. Vyžaduje súhlas pamiatkového úradu a vlastnú schránku a KEP – za 4 dni sotva stihnuteľné, odporúčame ako ďalší krok."
+     },
+     {
+      "kategoria": "cirkev",
+      "subjekt": "Gréckokatolícka farnosť Lipany – Chrám sv. Cyrila a Metoda",
+      "rola": "odporučiť",
+      "preco": "Oprávnená ako registrovaná cirkev, ak má chrám bariéry a pripravenú dokumentáciu [overiť]."
+     },
+     {
+      "kategoria": "vuc",
+      "subjekt": "Prešovský samosprávny kraj / Gymnázium, Komenského 13",
+      "rola": "odporučiť",
+      "preco": "VÚC a jeho príspevkové/rozpočtové organizácie sú oprávnené, no gymnázium nie je kultúrne zariadenie, takže tematická väzba je slabá (výzva je zameraná na kultúru a umenie). Len ak by išlo o priestor využívaný na kultúrne podujatia [overiť]."
+     },
+     {
+      "kategoria": "oz",
+      "subjekt": "OZ a spolky (FS Šarišská Lipa, Tanečný klub Tília, Modrá Torysa a i.) a Technické služby, s.r.o.",
+      "rola": "odporučiť",
+      "preco": "NIE sú oprávnení žiadatelia v tomto podprograme (len VÚC, obec, ich rozpočtové/príspevkové organizácie, cirkvi). Môžu byť len užívateľmi/partnermi pri hodnotení 'lokálnych partnerstiev'."
+     }
+    ],
+    "vyska_prispevku": "Max. 30 000 € dotácie na jeden projekt; max. 2 žiadosti na žiadateľa v podprograme (každá samostatným podaním). Celý podprogram má alokáciu 85 000 € (celoslovensky), t. j. reálne cca 3 podporené projekty. Merateľný ukazovateľ: podporiť aspoň 1 projekt bezbariérového vstupu.",
+    "spolufinancovanie": "Min. 20 % z celkového rozpočtu projektu (v zmluve sa upraví na 20 % z oprávnených nákladov). Pri maxime dotácie 30 000 € má projekt celkovo min. 37 500 € a vlastný vklad mesta je min. 7 500 €. Spolufinancovanie nesmie byť kryté neoprávnenými výdavkami (stavebný dozor, náklady na verejné obstarávanie, audit prístupnosti, poistenie, právne a poradenské služby atď. sa nedajú uplatniť ani ako spolufinancovanie). Dotácia je kapitálový transfer, čerpanie 2027–2030; do 31. 12. 2030 musí byť použitá. Pred zmluvou vynaložené výdavky sa uznajú len z roku 2027. Dotácia ide cez schému štátnej pomoci (pred poskytnutím treba vyhlásenie pre účely štátnej pomoci). Suma spolufinancovania musí byť zahrnutá v rozpočte mesta na rok 2027 (návrh je v pripomienkovaní od 25. 11. 2026) [overiť].",
+    "sposob_podania": "1) Registrácia/prihlásenie do IS DS ministerstva (https://ds.culture.gov.sk), vyplnenie elektronického formulára v programe 2 – podprogram 2.5 a stlačenie 'Zaregistrovať žiadosť' (nie koncept). 2) Stiahnutie PDF, podpis KEP štatutára (primátora). 3) Odoslanie z elektronickej schránky Mesta Lipany do schránky Ministerstva kultúry SR cez www.slovensko.sk (všeobecná agenda), v predmete uviesť 'PROGRAM 2 – podprogram 2.5'; každý projekt ako samostatné podanie. Doklad o účte a dotazník prístupnosti sa vkladajú aj do IS DS (časť Prílohy) a/alebo prikladajú k podaniu. Papierové podanie ani podanie z cudzej schránky sa nepripúšťa. Povinnosť nemožno splniť dodatočne po uplynutí lehoty.",
+    "termin_podania": "2026-12-15",
+    "termin_poznamka": "Jednorazová uzávierka 15. 12. 2026 vrátane (utorok); bez hodnotiacich kôl a bez priebežného podávania. Dnes je 11. 12. (piatok) – zostávajú 2 pracovné dni (po 14. 12., ut 15. 12.). Odporúčame odoslať najneskôr v pondelok 14. 12. (rezerva na chyby v slovensko.sk/KEP). Ministerstvo môže výzvu zrušiť pri úprave limitov verejných výdavkov. Orientačný postup: kontrola a komisia do 30. 4. 2027, rozhodnutie ministerky do 30. 5. 2027, zverejnenie do 3 týždňov od rozhodnutia. Termíny sú orientačné.",
+    "uzavierky": [
+     {
+      "datum": "2026-12-15",
+      "popis": "Uzávierka predkladania žiadostí (vrátane), podanie z e-schránky cez slovensko.sk"
+     },
+     {
+      "datum": "2027-04-30",
+      "popis": "Najneskôr: posúdenie úplnosti a správnosti, zasadnutie komisie, návrh zoznamu pre ministerku (orientačne)"
+     },
+     {
+      "datum": "2027-05-30",
+      "popis": "Najneskôr: rozhodnutie ministerky o poskytnutí/neposkytnutí dotácie (orientačne)"
+     },
+     {
+      "datum": null,
+      "popis": "Do 3 týždňov od rozhodnutia: zverejnenie rozhodnutia na webe ministerstva"
+     },
+     {
+      "datum": null,
+      "popis": "20 kalendárnych dní od sprístupnenia návrhu zmluvy v IS DS: podpis Akceptačného formulára KEP a odoslanie cez slovensko.sk (inak návrh zaniká)"
+     },
+     {
+      "datum": "2027-09-30",
+      "popis": "Najneskôr žiadosť o zmenu podmienok použitia dotácie (bez zmeny zmluvy/obsahu)"
+     },
+     {
+      "datum": "2027-12-15",
+      "popis": "Vrátenie dotácie, ak sa projekt v 2027 nezačne realizovať"
+     },
+     {
+      "datum": "2028-01-20",
+      "popis": "Vyúčtovanie za časť realizovanú do 31. 12. 2027 (ďalšie: 22. 1. 2029, 21. 1. 2030, 20. 1. 2031)"
+     },
+     {
+      "datum": "2030-12-31",
+      "popis": "Posledný termín použitia dotácie"
+     }
+    ],
+    "opravnene_aktivity": [
+     "Bezbariérové vstupy (rampy, plošiny, úprava vstupov)",
+     "Výťahy a schodiskové/zdvíhacie plošiny",
+     "Bezbariérové hygienické zariadenia",
+     "Vodiace hmatové línie a orientačné nápisy v Braillovom písme",
+     "Projektová a prípravná dokumentácia, stavebno-technické posudky (statika, vlhkosť, geodézia) – aj ako samostatný zámer len na vytvorenie PD",
+     "Stavebné práce (materiál + realizácia, samostatná príloha s rozpisom)",
+     "Obstaranie hmotného majetku nad 1 700 € s funkciou viac ako 1 rok (každá položka na samostatnom riadku, ks a cena/ks)",
+     "Prenájom stavebnej, montážnej a manipulačnej techniky",
+     "Služby a materiál nevyhnutné na realizáciu; osobné náklady len na dohody/zmluvy o diele"
+    ],
+    "obmedzenia": [
+     "Oprávnení: VÚC, obec, ich rozpočtové a príspevkové organizácie, registrované cirkvi a od nich odvodené právnické osoby – OZ, spolky a s.r.o. nie sú oprávnení",
+     "Max. 2 žiadosti na žiadateľa, max. 30 000 € dotácie na projekt; každá žiadosť samostatné podanie",
+     "Celková alokácia podprogramu len 85 000 € (celoslovensky); hodnotenie min. 50 bodov zo 100",
+     "Projekt musí súvisieť s kultúrou/umením (kultúrne zariadenie alebo lokalita kultúrneho dedičstva) – debarierizácia bežnej budovy (škola, MsÚ, hokejová hala) sem nepatrí",
+     "Žiadateľ musí byť vlastníkom alebo správcom nehnuteľnosti",
+     "Neoprávnené (ani ako spolufinancovanie): stavebný dozor, inžinierska činnosť, náklady na verejné obstarávanie, audit prístupnosti, poistenie, právne/poradenské/administratívne služby, režijné náklady, PHM, mzdy, prípojky, výzdoba, propagácia a pod.",
+     "Po zmluve nemožno meniť názov, zámer, miesto, rozpočet ani výstup; dotáciu nemožno navýšiť",
+     "Žiadosť sa vyradí pri podaní po lehote, z cudzej schránky, bez dokončenej registrácie v IS DS, ako koncept alebo bez aktualizovaných údajov v Registri právnických osôb (RPO)",
+     "Žiadosť sa neposudzuje, ak má žiadateľ nedoplatky (dane, sociálna/zdravotná poisťovňa) alebo nevysporiadané vzťahy so štátnym rozpočtom",
+     "Pri verejnom obstarávaní povinnosť zákona č. 343/2015; pri zákazkách pod limit prieskum trhu min. 3 subjektov",
+     "Dotácia je schéma štátnej pomoci – vyhlásenie pre účely štátnej pomoci pred poskytnutím",
+     "Na dotáciu nie je právny nárok; rozpočet ministerstva môže byť krátený/výzva zrušená"
+    ],
+    "dokumenty": [
+     {
+      "nazov": "Žiadosť o dotáciu (formulár v IS DS: žiadosť, popis projektu, celkový rozpočet, čestné vyhlásenia) – PDF podpísané KEP",
+      "popis": "Elektronický formulár vyplnený a zaregistrovaný v IS DS (tlačidlo 'Zaregistrovať žiadosť'), stiahnutý ako PDF a podpísaný KEP štatutára. Kontaktná osoba: platný e-mail a telefón. Rozpočet: všetky náklady vrátane neoprávnených a výnosov, položky nad 1 700 € samostatne s ks a cenou/ks.",
+      "kto_pripravi": "Projektový manažér/referent MsÚ (podklady z odboru výstavby/investícií a ekonomického odboru), podpis primátor",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Ak mesto už žiadalo cez IS DS ministerstva, stačí prihlásenie. Ak nie, je potrebná nová registrácia."
+     },
+     {
+      "nazov": "Doklad o zriadení/existencii bežného účtu (IBAN)",
+      "popis": "Sken/kópia dokladu o účte mesta; pri zmluve s bankou kompletná zmluva (všetky strany), výpis z účtu nestačí. Samostatný účet nie je podmienkou. Vložiť do IS DS (Prílohy) alebo priložiť k podaniu.",
+      "kto_pripravi": "Ekonomické oddelenie MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "áno",
+      "poznamka": "Mesto má účet; treba nájsť potvrdenie z banky alebo kompletnú zmluvu."
+     },
+     {
+      "nazov": "Charakteristika žiadateľa a zoznam kultúrnych aktivít za posledných 12 mesiacov",
+      "popis": "Súčasť formulára v IS DS. Zoznam kultúrnych činností mesta/organizácií (podujatia, knižnica, galéria, TIC, archeopark, podpora FS Šarišská Lipa a pod.). Bodované v kritériu 3 (10 b).",
+      "kto_pripravi": "Referent kultúry / vedúca Mestskej knižnice a galérie",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "áno",
+      "poznamka": "Podklady z výročnej správy a plánu kultúrnych podujatí [overiť]."
+     },
+     {
+      "nazov": "Údaje alebo doklad o vzťahu žiadateľa k nehnuteľnosti (LV, doklad o správe alebo vyhlásenie)",
+      "popis": "Zoznam údajov na overenie vlastníctva/správy v katastri (parcela, LV, katastrálne územie) alebo výpis z LV; v odôvodnených prípadoch vyhlásenie o vlastníctve/správe.",
+      "kto_pripravi": "Referent majetku MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "áno",
+      "poznamka": "Overiť, že vybraná budova je na LV vo vlastníctve mesta a bez nezrovnalostí v zápise."
+     },
+     {
+      "nazov": "Doklad povoľujúci stavbu alebo žiadosť o začatie konania (ak sa povolenie vyžaduje)",
+      "popis": "Stavebné povolenie/ohlásenie alebo žiadosť o vydanie dokladu. Doklad sa dopredkladá do 30 dní od získania povolenia, najneskôr k vyúčtovaniu.",
+      "kto_pripravi": "Projektant + Spoločný stavebný úrad Lipany / odd. výstavby",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Overiť, či pre zvolenú úpravu treba povolenie alebo stačí ohlásenie/bez povolenia; pri pamiatkovo chránenom objekte súhlas KPÚ Prešov. Ak nič nie je podané, ide o hlavné riziko termínu."
+     },
+     {
+      "nazov": "Projektová dokumentácia vrátane vizualizácie cieľového stavu a harmonogramu prác",
+      "popis": "PD (aspoň zjednodušená/pre stavebné povolenie) s vizualizáciou, ako bude bariéra odstránená, a vecným a časovým harmonogramom prác financovaných z dotácie. Nevyžaduje sa pri zámere výhradne na vytvorenie PD.",
+      "kto_pripravi": "Externý projektant (autorizovaný architekt/inžinier) v spolupráci s odd. výstavby",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Ak mesto nemá PD hotovú, v 2 pracovných dňoch nestihne. Alternatíva: podať dnes žiadosť na vytvorenie PD (zámer len PD) – potom odpadá PD, fotodokumentácia aj harmonogram sú zjednodušené."
+     },
+     {
+      "nazov": "Odborný posudok (nie starší ako 3 mesiace)",
+      "popis": "Nezávislý posudok odborníka, ktorý hodnotí celkový zámer, relevantnosť rozpočtu a odbornú spôsobilosť žiadateľa. Nesmie ho vypracovať priamy realizátor ani odborný garant projektu. Vyžaduje sa pri projekte s realizáciou.",
+      "kto_pripravi": "Externý nezávislý odborník (architekt/špecialista na univerzálny dizajn a bezbariérovosť; môže pomôcť Slovenská komora architektov alebo Národná rada občanov so zdravotným postihnutím) – objedná mesto",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Posudok je nutné získať v priebehu 2 pracovných dní; ak sa nedá, podanie nemá zmysel. Ide o povinnú prílohu; jej cena sa nedá uplatniť ako oprávnený výdavok, ak ide o poradenský/konzultačný výdavok [overiť]."
+     },
+     {
+      "nazov": "Fotodokumentácia aktuálneho stavu (min. 4 fotografie)",
+      "popis": "Celkový stav nehnuteľnosti a časti, kde sa debarierizácia bude robiť, na posúdenie komplexnosti riešenia.",
+      "kto_pripravi": "Technický pracovník MsÚ/správca budovy",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Odfotiť zajtra/dnes; ideálne vstup, schodisko, WC, okolie."
+     },
+     {
+      "nazov": "Audit prístupnosti objektu alebo dotazník prístupnosti objektu",
+      "popis": "Dotazník sa vypĺňa online na https://dotaznik.culture.gov.sk/limesurvey/index.php/438571?lang=sk, vyhodnotený PDF sa nahrá do IS DS (Prílohy) alebo priloží k podaniu. Dotazník sa nepodpisuje. Audit prístupnosti je neoprávnený výdavok, preto odporúčame dotazník.",
+      "kto_pripravi": "Technik odd. výstavby + referent kultúry",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Povinná príloha."
+     },
+     {
+      "nazov": "Položkový rozpočet stavebných prác (samostatná príloha k podaniu)",
+      "popis": "Celkové stavebné náklady špecifikované v samostatnej prílohe a priložené k žiadosti predkladanej cez schránku. Položky nad 1 700 € (napr. výťah, bezbariérové WC) osobitne s počtom kusov a cenou za kus.",
+      "kto_pripravi": "Rozpočtár/projektant + ekonomické oddelenie",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 2,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Ceny musia zodpovedať trhovým cenám v mieste a čase. Rozpočet nesmie obsahovať stavebný dozor ani náklady na VO v dotácii ani v spolufinancovaní, tieto uhradiť mimo projektu."
+     },
+     {
+      "nazov": "Splnomocnenie na podpis (len ak primátor nemôže podpísať)",
+      "popis": "Originál splnomocnenia s KEP štatutára alebo zaručene konvertovaná overená kópia. Podanie aj tak musí ísť zo schránky mesta.",
+      "kto_pripravi": "Primátor / kancelária primátora",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Podmienečné; odporúčame, aby podpísal primátor osobne."
+     },
+     {
+      "nazov": "Vyhlásenie pre účely štátnej pomoci (až po schválení)",
+      "popis": "Predkladá sa pred poskytnutím dotácie podľa schémy štátnej pomoci (formulár na webe ministerstva).",
+      "kto_pripravi": "Ekonomické oddelenie",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Nie je podmienkou na podanie, ale vyžiada si ho ministerstvo po rozhodnutí."
+     }
+    ],
+    "ulohy": [
+     {
+      "uloha": "Rozhodnutie GO/NO-GO: potvrdiť, či má mesto hotovú PD (vrátane vizualizácie a harmonogramu) pre bezbariérový vstup do kultúrneho zariadenia a či stihne získať odborný posudok do 14. 12.; vybrať objekt (knižnica/galéria/kultúrny dom/Archeopark)",
+      "zodpovedny": "Primátor + prednosta/vedúci odd. výstavby",
+      "dni_pred_terminom": 4,
+      "poznamka": "Dnes (piatok 11. 12.). Ak PD ani posudok nie sú, zvážiť podanie zámeru len na vytvorenie PD (odpadajú prílohy PD/vizualizácia a fotodokumentácia) alebo presun na ďalšie kolo výzvy v 2027."
+     },
+     {
+      "uloha": "Overiť prístup do IS DS (ds.culture.gov.sk) – prihlásenie/registrácia mesta, aktualizovať údaje v profile podľa RPO (názov, štatutár, e-mail, IBAN); overiť platný KEP primátora a funkčnú elektronickú schránku mesta na slovensko.sk",
+      "zodpovedny": "Projektový manažér / IT / podateľňa MsÚ",
+      "dni_pred_terminom": 4,
+      "poznamka": "Neaktuálne údaje v RPO sú dôvod vyradenia. Registráciu spraviť ihneď."
+     },
+     {
+      "uloha": "Objednať odborný posudok (nezávislý odborník, max. 3 mesiace starý) a oslovenie projektanta o dodanie PD/vizualizácie/harmonogramu a položkového rozpočtu",
+      "zodpovedny": "Vedúci odd. výstavby / projektový manažér",
+      "dni_pred_terminom": 4,
+      "poznamka": "Posudok nesmie robiť realizátor ani odborný garant projektu."
+     },
+     {
+      "uloha": "Overiť na spoločnom stavebnom úrade, či sa pre zvolenú úpravu vyžaduje povolenie/ohlásenie; ak áno, podať žiadosť o konanie (alebo pri NKP získať vyjadrenie KPÚ Prešov)",
+      "zodpovedny": "Spoločný stavebný úrad / odd. výstavby",
+      "dni_pred_terminom": 4,
+      "poznamka": "Žiadosť o konanie postačuje, samotný doklad sa dopredkladá do 30 dní od vydania."
+     },
+     {
+      "uloha": "Výpis z LV a údaje o parcelách/stavbe, doklad o IBAN účte (kompletná zmluva s bankou alebo potvrdenie)",
+      "zodpovedny": "Referent majetku + ekonomické odd.",
+      "dni_pred_terminom": 3,
+      "poznamka": "Pozor: výpis z účtu nestačí."
+     },
+     {
+      "uloha": "Fotodokumentácia (min. 4 fotky) a vyplnenie online dotazníka prístupnosti, stiahnuť PDF",
+      "zodpovedny": "Technik MsÚ + referent kultúry",
+      "dni_pred_terminom": 3,
+      "poznamka": "Dotazník sa nepodpisuje; PDF nahrať v IS DS do Príloh."
+     },
+     {
+      "uloha": "Dokončiť položkový rozpočet (celkový rozpočet min. 37 500 € pri 30 000 € dotácie; 20 % vlastné zdroje) a súpis stavebných prác ako samostatnú prílohu",
+      "zodpovedny": "Projektant/rozpočtár + ekonomické odd.",
+      "dni_pred_terminom": 3,
+      "poznamka": "Nezahrnúť neoprávnené položky; položky nad 1 700 € na samostatný riadok; DPH – overiť nárok na odpočet."
+     },
+     {
+      "uloha": "Vyplniť formulár v IS DS: popis projektu, rozpočet, čestné vyhlásenia, charakteristika žiadateľa a kultúrne aktivity za 12 mesiacov (použiť predpripravené texty), nahrať prílohy",
+      "zodpovedny": "Projektový manažér + referent kultúry",
+      "dni_pred_terminom": 2,
+      "poznamka": "Pondelok 14. 12. dopoludnia ukončiť."
+     },
+     {
+      "uloha": "Interná kontrola kompletnosti podľa zoznamu príloh a rozpočtu; potvrdenie vlastného vkladu mesta (min. 7 500 € pri maximálnom projekte)",
+      "zodpovedny": "Prednosta MsÚ + ekonomické odd.",
+      "dni_pred_terminom": 2,
+      "poznamka": "Overiť zahrnutie vkladu do návrhu rozpočtu 2027 (v pripomienkovaní)."
+     },
+     {
+      "uloha": "Zaregistrovať žiadosť v IS DS (nie koncept), stiahnuť PDF, podpísať KEP primátorom",
+      "zodpovedny": "Primátor Ing. Vladimír Jánošík / projektový manažér",
+      "dni_pred_terminom": 1,
+      "poznamka": "Dokument s vodotlačou 'koncept' sa vyradí."
+     },
+     {
+      "uloha": "Odoslať žiadosť z elektronickej schránky mesta do schránky Ministerstva kultúry SR cez slovensko.sk (všeobecná agenda), predmet 'PROGRAM 2 – podprogram 2.5', jedna žiadosť = jedno podanie; uchovať doručenku",
+      "zodpovedny": "Podateľňa/IT MsÚ",
+      "dni_pred_terminom": 1,
+      "poznamka": "Cieľ pondelok 14. 12.; rezerva do utorka 15. 12. (uzávierka vrátane). Termín nemožno splniť dodatočne."
+     },
+     {
+      "uloha": "Po podaní: sledovať e-mail kontaktnej osoby (výzva na doplnenie nedostatkov v stanovenej lehote), pripraviť vyhlásenie o štátnej pomoci, pri schválení do 20 dní podpísať Akceptačný formulár KEP",
+      "zodpovedny": "Projektový manažér mesta",
+      "dni_pred_terminom": 0,
+      "poznamka": "Rozhodnutie najneskôr do 30. 5. 2027."
+     },
+     {
+      "uloha": "Mimo termínu: oslovenie Rímskokatolíckej farnosti sv. Martina a Gréckokatolíckej farnosti na prípravu vlastných žiadostí (PD, súhlas KPÚ, posudok) na budúce výzvy",
+      "zodpovedny": "Primátor / referent kultúry",
+      "dni_pred_terminom": 0,
+      "poznamka": "Na tento ročník je to časovo nereálne."
+     }
+    ],
+    "napady_projektov": [],
+    "overit": [],
+    "zdroje": [],
+    "alokacia": "",
+    "istota_dovod": "",
+    "istota": "nízka",
+    "predpripravene": {},
+    "itms_api": null
+   },
+   "analyzovane": "2026-12-11T18:52+00:00",
+   "treba_analyzu": false
   },
   "ext-6137479f4f16": {
    "data": {
@@ -5840,7 +6483,326 @@
     "hlavny_ziadatel": "Mesto Lipany (ako vlastník/správca budovy a zriaďovateľ kultúrnych zariadení, napr. Mestská knižnica, Mestská galéria, KD, komunitné centrum Za traťou) – overiť oprávnenosť mesta; alternatívne Rímskokatolícka farnosť sv. Martina alebo OZ (napr. FS Šarišská Lipa) ako odporúčanie",
     "vylucujuci_dovod": null,
     "dovod": "Podprogram 2.5 Fyzická debarierizácia z programu Kultúra znevýhodnených skupín môže pokryť bezbariérový prístup ku kultúrnym zariadeniam mesta, čo súvisí s profilom mesta. Termín je však veľmi krátky (do 15. 12. 2026, t. j. 4 dni od dneška), zdroj neuvádza územie, typ žiadateľa ani oprávnené výdavky, preto je potrebné okamžite overiť celý dokument výzvy na oficiálnom odkaze."
-   }
+   },
+   "analyza": {
+    "zhrnutie": "Dotácia MK SR (národný zdroj, nie eurofondy) na odstraňovanie fyzických bariér v kultúrnej infraštruktúre a lokalitách kultúrneho dedičstva pre osoby so zdravotným postihnutím a iné znevýhodnené skupiny, s preferenciou samoobslužných riešení a univerzálneho dizajnu. Podprogram 2.5 má samostatnú uzávierku 15. 12. 2026 (vrátane). Ostatné podprogramy skončili 30. 11. 2026. Dodatok č. 1 (13. 11. 2026) mení iba b) 4: povinná je projektová dokumentácia s vizualizáciou a harmonogramom. Ak je zámerom len vytvorenie PD, prílohy b) 3 a b) 5 sa nevyžadujú. Pre Lipany je to realistická príležitosť pre mesto (zriaďovateľ/vlastník kultúrnych objektov), ale s extrémne krátkym časom (dnes piatok 11. 12., termín utorok 15. 12.) a malou alokáciou. Plné znenie výzvy na rok 2027 som cez vyhľadávanie nenašiel. Parametre (max. výška, 20 % spolufinancovanie, prílohy) vychádzajú z výziev 2021 a 2023 a treba ich overiť v PDF výzvy 2027.",
+    "kto_ma_podat": "Mesto Lipany (štatutár Ing. Vladimír Jánošík, primátor) podáva ako hlavný žiadateľ za svoj kultúrny objekt bez právnej subjektivity (napr. Mestská knižnica, Mestská galéria, TIC, komunitné centrum Za traťou, kultúrny dom – konkrétny objekt treba určiť ešte dnes). Farnosť a OZ môžu byť len odporúčané, a to po overení oprávnenosti.",
+    "ziadatelia_v_lipanoch": [
+     {
+      "kategoria": "mesto",
+      "subjekt": "Mesto Lipany (MsÚ, Krivianska 1) – za Mestskú knižnicu, Mestskú galériu, TIC, kultúrny dom alebo komunitné centrum Za traťou",
+      "rola": "hlavný žiadateľ",
+      "preco": "Obce sú v podprograme 2.5 oprávnenými žiadateľmi (výzvy 2021 a 2023, overiť pre 2027). Mesto je vlastníkom a správcom objektov. Max. 2 žiadosti na žiadateľa."
+     },
+     {
+      "kategoria": "mesto",
+      "subjekt": "Technické služby Lipany, s.r.o.",
+      "rola": "odporučiť",
+      "preco": "Obchodná spoločnosť mesta. Oprávnenosť je nepravdepodobná (výzva menuje obce, VÚC a ich rozpočtové a príspevkové organizácie). Overiť, inak podáva mesto."
+     },
+     {
+      "kategoria": "cirkev",
+      "subjekt": "Rímskokatolícka farnosť sv. Martina",
+      "rola": "odporučiť",
+      "preco": "Oprávnenosť cirkvi v 2.5 je v zdrojoch nejasná (písm. c) výzvy sa mi nepodarilo zistiť). Dotáciu 2.5 sa nedá použiť na obnovu národnej kultúrnej pamiatky (výzva 2021). Pre kostol je správny program Obnovme si svoj dom, ktorého uzávierka bola 30. 11. 2026 a už skončila."
+     },
+     {
+      "kategoria": "oz",
+      "subjekt": "OZ (FS Šarišská Lipa, Komunitná nadácia Modrá Torysa a i.)",
+      "rola": "odporučiť",
+      "preco": "Overiť, či výzva 2027 umožňuje podanie OZ v 2.5. Inak ide o partnerstvo s mestom ako vlastníkom objektu."
+     },
+     {
+      "kategoria": "vuc",
+      "subjekt": "Prešovský samosprávny kraj (Gymnázium Komenského 13)",
+      "rola": "odporučiť",
+      "preco": "Žiadateľom môže byť PSK, ale podprogram sa týka kultúrnej infraštruktúry. Gymnázium je školský objekt, takže sa pravdepodobne nehodí."
+     }
+    ],
+    "termin_podania": "2026-12-15",
+    "termin_poznamka": "Jedna uzávierka, 15. 12. 2026 (vrátane), bez hodnotiacich kôl. Ide o dotáciu zo štátneho rozpočtu, ktorú posudzuje odborná komisia MK SR. Termín je iba 3 pracovné dni od dnes (pi 11. 12., po 14. 12., ut 15. 12.). Ostatné podprogramy programu 2 a Obnovme si svoj dom skončili 30. 11. 2026. Rozhodnutie o dotácii a termíny realizácie nie sú v nájdených zdrojoch. Avíza na vrátenie prostriedkov sú do 15. 12. 2027, takže realizácia prebehne pravdepodobne v roku 2027 (overiť).",
+    "alokacia": "Program Kultúra znevýhodnených skupín 2027: 980 000 € bežné a 85 000 € kapitálové výdavky. Fyzická debarierizácia je pravdepodobne financovaná z kapitálových 85 000 €, no zdroj to výslovne nepotvrdzuje (overiť). Pri maxime 30 000 € na projekt ide o 2 – 3 podporené projekty celoslovensky, takže súťaž je tvrdá.",
+    "vyska_prispevku": "Výzva 2023 a 2021: max. 30 000 € na projekt a max. 2 žiadosti na žiadateľa. Pre rok 2027 overiť v PDF výzvy. Dotácia je kapitálový výdavok.",
+    "spolufinancovanie": "Výzvy 2021 a 2023: min. 20 % z celkového rozpočtu projektu pri podaní a 20 % v zmluve. Pri dotácii 30 000 € to je celkový rozpočet cca 37 500 € a vlastný vklad cca 7 500 € (orientačný výpočet). Pre 2027 overiť. Krytie v rozpočte mesta 2027 treba potvrdiť (návrh rozpočtu je v pripomienkovaní od 25. 11. 2026).",
+    "sposob_podania": "Elektronická registrácia žiadosti v systéme dotácií MK SR (Formulár na elektronickú registráciu a Návod na stránke https://www.culture.gov.sk/sk/dotacie-2027). Formuláre žiadosti, popisu projektu, rozpočtu a čestných vyhlásení podpisuje štatutár. Spôsob podpisu (KEP alebo zaručená konverzia) a prípadné papierové doručenie overiť v Návode. Nepodáva sa cez ITMS21+.",
+    "opravnene_aktivity": [
+     "Odstraňovanie fyzických bariér (rampy, výťahy a plošiny, úprava vstupov, WC, orientačné prvky) v kultúrnej infraštruktúre a lokalitách kultúrneho dedičstva",
+     "Preferované sú samoobslužné riešenia a univerzálny dizajn",
+     "Podľa dodatku č. 1: aj samostatné vytvorenie projektovej dokumentácie (PD s vizualizáciou a harmonogramom)",
+     "Projekt musí byť komplexným riešením objektu a posudzuje sa cez Dotazník prístupnosti objektu a Rukoväť debarierizácie kultúrnej infraštruktúry (overiť)"
+    ],
+    "obmedzenia": [
+     "Max. 2 žiadosti na žiadateľa a max. 30 000 € na projekt (podľa 2021 a 2023, overiť)",
+     "Nemožno použiť na obnovu národnej kultúrnej pamiatky (výzva 2021, overiť)",
+     "Žiadosť musí byť podaná pred začatím realizácie projektu (schéma štátnej pomoci MK)",
+     "Projekt sa realizuje na území SR",
+     "Škola, hokejová hala a MsÚ ako objekty bez väzby na kultúru pravdepodobne nie sú oprávnené (overiť v definícii kultúrnej infraštruktúry)",
+     "Na dotáciu nie je právny nárok"
+    ],
+    "dokumenty": [
+     {
+      "nazov": "Žiadosť o poskytnutie dotácie (formulár elektronickej registrácie)",
+      "popis": "Vygeneruje sa v systéme po vyplnení údajov. Podpisuje štatutár.",
+      "kto_pripravi": "Projektový manažér/referent MsÚ + podpis primátora",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Popis projektu (formulár elektronickej registrácie)",
+      "popis": "Štruktúra podľa prílohy č. 2 opatrenia MK. Kultúrny prínos, cieľová skupina, realizačný plán.",
+      "kto_pripravi": "Projektový manažér + vedúci kultúry/knižnice",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Využiť predpripravený text nižšie."
+     },
+     {
+      "nazov": "Celkový rozpočet projektu (formulár elektronickej registrácie)",
+      "popis": "Rozpočet podľa prílohy č. 3 opatrenia MK, s vlastným vkladom min. 20 %.",
+      "kto_pripravi": "Ekonomický referát + stavebný referát/projektant",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Dotazník prístupnosti objektu (online, treba stiahnuť a priložiť)",
+      "popis": "Povinný pre podprogram 2.5. Vypĺňa sa v systéme a výsledok sa prikladá ako príloha.",
+      "kto_pripravi": "Stavebný referát/správca objektu",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Projektová dokumentácia vrátane vizualizácie cieľového stavu a harmonogramu prác (b) 4, znenie podľa dodatku č. 1)",
+      "popis": "PD debarierizácie objektu, vizualizácia, harmonogram prác financovaných z dotácie. Pri projekte iba na PD sa prílohy b) 3 a b) 5 nevyžadujú.",
+      "kto_pripravi": "Externý projektant (autorizovaný architekt/staviteľ) cez stavebný referát",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 20,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Nová PD sa do 15. 12. nestihne. Použiť existujúcu PD objektu alebo podať variant „len tvorba PD“ (overiť, čo sa pri ňom prikladá)."
+     },
+     {
+      "nazov": "Prílohy b) 3 a b) 5 podľa výzvy 2027",
+      "popis": "Presný obsah sa mi nepodarilo zistiť (pravdepodobne doklady k realizácii, napr. rozpočet stavby, povolenie alebo ohlásenie, vlastnícky vzťah). Overiť v PDF výzvy.",
+      "kto_pripravi": "Stavebný referát/spoločný stavebný úrad + MsÚ",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Fotodokumentácia aktuálneho celkového stavu objektu a dotknutej časti",
+      "popis": "Min. 4 fotografie 9×13 cm (výzva 2023, opatrenie MK). Z nej sa posudzuje komplexnosť riešenia.",
+      "kto_pripravi": "Zamestnanec MsÚ/správca objektu",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie",
+      "poznamka": "Spraviť fotky ešte dnes."
+     },
+     {
+      "nazov": "Doklad o vlastníctve/správe objektu (list vlastníctva)",
+      "popis": "Preukázanie právneho vzťahu k nehnuteľnosti, ak ho výzva 2027 požaduje.",
+      "kto_pripravi": "Referát majetku MsÚ (výpis z katastra online)",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "áno"
+     },
+     {
+      "nazov": "Charakteristika žiadateľa a zoznam činností v oblasti kultúry za posledných 12 mesiacov",
+      "popis": "Opatrenie MK 14/2020 ju uvádza pri debarierizácii. Overiť, či ju žiada výzva 2027.",
+      "kto_pripravi": "Referát kultúry/knižnica/galéria/TIC",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Čestné vyhlásenia a dotazník pre účel štátnej/minimálnej pomoci",
+      "popis": "Súčasť elektronickej registrácie.",
+      "kto_pripravi": "Projektový manažér + štatutár",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 1,
+      "pravdepodobne_mame": "nie"
+     },
+     {
+      "nazov": "Doklad o zabezpečení spolufinancovania (rozpočet/uznesenie MZ) – ak ho výzva vyžaduje",
+      "popis": "Dokladuje krytie min. 20 %.",
+      "kto_pripravi": "Ekonomický referát",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 2,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Overiť, či sa pri podaní vyžaduje. Rozpočet 2027 ešte nie je schválený."
+     },
+     {
+      "nazov": "Stanovisko Krajského pamiatkového úradu – podmienečne",
+      "popis": "Len ak je objekt v pamiatkovom území alebo je pamiatkou.",
+      "kto_pripravi": "Stavebný referát",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 15,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Zvoliť radšej objekt mimo pamiatkovej zóny."
+     }
+    ],
+    "ulohy": [
+     {
+      "uloha": "Rozhodnutie GO/NO-GO (primátor) a výber jedného objektu. Podmienka: existuje použiteľná PD alebo sa podá „len PD“.",
+      "zodpovedny": "Primátor Ing. Jánošík + vedúci stavebného referátu",
+      "dni_pred_terminom": 4,
+      "poznamka": "Dnes (pi 11. 12.). Bez rozhodnutia dnes sa termín nestihne."
+     },
+     {
+      "uloha": "Stiahnuť plné znenie výzvy 2027 a dodatok. Overiť: oprávnených žiadateľov, presné prílohy b) 1 – 5, max. výšku dotácie, spolufinancovanie a spôsob podpisu a podania.",
+      "zodpovedny": "Projektový manažér (alebo externá agentúra)",
+      "dni_pred_terminom": 4,
+      "poznamka": "https://www.culture.gov.sk/sk/dotacie-2027 a PDF výzvy"
+     },
+     {
+      "uloha": "Založiť žiadosť v systéme elektronickej registrácie MK SR a poskytnúť prístup štatutárovi.",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 4
+     },
+     {
+      "uloha": "Nafotiť objekt (min. 4 fotografie) a vytiahnuť list vlastníctva.",
+      "zodpovedny": "Referát majetku + pracovník MsÚ",
+      "dni_pred_terminom": 3
+     },
+     {
+      "uloha": "Vyhľadať existujúcu PD/vizualizáciu a harmonogram. Ak PD nie je, dohodnúť s projektantom rozsah „len PD“, cenovú ponuku a harmonogram.",
+      "zodpovedny": "Stavebný referát + externý projektant",
+      "dni_pred_terminom": 3
+     },
+     {
+      "uloha": "Vyplniť Dotazník prístupnosti objektu a stiahnuť ho ako prílohu.",
+      "zodpovedny": "Stavebný referát/správca objektu",
+      "dni_pred_terminom": 3
+     },
+     {
+      "uloha": "Pripraviť rozpočet (min. 20 % vlastný vklad) a potvrdiť krytie spolufinancovania.",
+      "zodpovedny": "Ekonomický referát",
+      "dni_pred_terminom": 2
+     },
+     {
+      "uloha": "Spísať popis projektu (využiť predpripravený text) a charakteristiku žiadateľa.",
+      "zodpovedny": "Projektový manažér + vedúci kultúry",
+      "dni_pred_terminom": 2
+     },
+     {
+      "uloha": "Zostaviť zvyšné prílohy b) 3 a b) 5 (ak sú pre zvolený variant potrebné).",
+      "zodpovedny": "Stavebný referát + projektový manažér",
+      "dni_pred_terminom": 2
+     },
+     {
+      "uloha": "Čestné vyhlásenia, dotazník štátnej pomoci. Vnútorná kontrola úplnosti podľa kontrolného zoznamu výzvy.",
+      "zodpovedny": "Projektový manažér + prednosta/ekonóm",
+      "dni_pred_terminom": 1
+     },
+     {
+      "uloha": "Podpis štatutára (KEP/zaručená konverzia) a odoslanie žiadosti v systéme MK SR s potvrdením o registrácii.",
+      "zodpovedny": "Primátor + projektový manažér",
+      "dni_pred_terminom": 1,
+      "poznamka": "Podať 14. 12. Posledný deň (15. 12.) ponechať ako rezervu na technické problémy."
+     },
+     {
+      "uloha": "Informovať farnosť a OZ o možnostiach (Obnovme si svoj dom: uzávierka už skončila). Do budúcna mapovať objekty pre debarierizáciu.",
+      "zodpovedny": "Referent pre rozvoj mesta",
+      "dni_pred_terminom": 0
+     }
+    ],
+    "predpripravene": {
+     "nazov_projektu": "Bezbariérový prístup do kultúrnej infraštruktúry mesta Lipany – [doplniť objekt: Mestská knižnica / Mestská galéria / TIC / kultúrny dom / komunitné centrum Za traťou]",
+     "popis_projektu": "Mesto Lipany predkladá projekt zameraný na odstránenie fyzických bariér v objekte [názov objektu, adresa], ktorý slúži na kultúrne a komunitné aktivity obyvateľov mesta a mikroregiónu Horná Torysa. Cieľom je zabezpečiť samostatný, bezpečný a dôstojný vstup a pohyb osôb so zdravotným postihnutím, seniorov, rodičov s kočíkmi a ďalších znevýhodnených skupín. Projekt rieši [doplniť podľa PD: bezbariérový vstup/rampu, úpravu dverí, vnútorné komunikácie, hygienické zariadenie, orientačné a kontrastné prvky]. Uprednostňujeme samoobslužné riešenia a princípy univerzálneho dizajnu, aby objekt bol pre všetkých použiteľný bez cudzej pomoci. Projektová dokumentácia obsahuje vizualizáciu cieľového stavu a harmonogram prác financovaných z dotácie. Realizácia: [doplniť obdobie v roku 2027]. Objekt je vo vlastníctve mesta (LV č. [doplniť]). Aktuálny stav je zdokumentovaný fotografiami a Dotazníkom prístupnosti objektu. Po úprave sa sprístupnia služby objektu (podujatia, výstavy, čitateľské a komunitné aktivity) aj osobám s obmedzenou mobilitou, zrakovým a sluchovým postihnutím. Mesto zabezpečí spolufinancovanie min. 20 % z rozpočtu, udržateľnosť a prevádzku min. [doplniť] rokov. [Alternatíva podľa dodatku č. 1: ak mesto nemá PD, predmetom je spracovanie PD debarierizácie s vizualizáciou a harmonogramom ako príprava na ďalšiu výzvu.]",
+     "zdovodnenie_potreby": "Okres Sabinov je najmenej rozvinutý okres a možnosti znevýhodnených skupín na účasť v kultúre sú tu obmedzené. Lipany majú 6 475 obyvateľov a sú centrom mikroregiónu Horná Torysa. Mestské kultúrne objekty (knižnica, galéria, TIC, komunitné centrum) navštevujú aj obyvatelia okolitých obcí. [Doplniť: opis konkrétnych bariér v objekte a počet návštevníkov.] V meste žije marginalizovaná rómska komunita (lokalita Za traťou). Prístupná a otvorená infraštruktúra podporuje inklúziu a rovnosť príležitostí. Debarierizácia napĺňa aj záväzky z Dohovoru OSN o právach osôb so zdravotným postihnutím.",
+     "sulad_so_strategiami": "Súlad s Programom rozvoja mesta Lipany 2016 – 2023 treba overiť (je potrebné zistiť, či existuje platný PHRSR po roku 2023). Ďalej s Plánom rozvoja NRO Sabinov (2022, dodatok 2024). Program MK SR vychádza z Dohovoru OSN o právach osôb so zdravotným postihnutím. Výzva požaduje súlad s cieľmi programu a nie nutne s PHRSR (overiť).",
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany. IČO 00327379, DIČ 2020711572. Štatutár: Ing. Vladimír Jánošík, primátor. Doplniť IBAN, kontaktnú osobu a údaje objektu (adresa, LV, parcela)."
+    },
+    "napady_projektov": [
+     {
+      "nazov": "Bezbariérový vstup a WC v Mestskej knižnici / Mestskej galérii / TIC",
+      "popis": "Rampa alebo plošina, úprava vstupných dverí, bezbariérové WC, kontrastné a orientačné prvky. Konkrétny objekt a jeho bariéry treba overiť.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Mestská knižnica, galéria a TIC sú v zozname objektov mesta a spadajú do kultúrnej infraštruktúry."
+     },
+     {
+      "nazov": "Spracovanie projektovej dokumentácie debarierizácie kultúrneho domu / priestorov pre kultúru",
+      "popis": "Projekt iba na PD (dodatok č. 1). Nízky rozpočet a rýchlejšia príprava, vhodný ako príprava na ďalšie výzvy. Súčasťou má byť vizualizácia a harmonogram.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Záujem mesta o rekonštrukciu kultúrneho domu (objekt a stav overiť)."
+     },
+     {
+      "nazov": "Debarierizácia komunitného centra Za traťou",
+      "popis": "Prístupnosť komunitného centra pre OZP a znevýhodnené skupiny vrátane MRK. Prepojenie s inklúziou a so známou prístupovou komunikáciou. Oprávnenosť objektu ako kultúrnej infraštruktúry overiť.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Komunitné centrum a lokalita Za traťou (MRK)."
+     },
+     {
+      "nazov": "Prístupnosť Archeoparku Hradisko / rozhľadne Balažka",
+      "popis": "Upravené cesty, informačné tabule vo veľkom písme a v Braillovom písme (tyflo prvky). Ide o lokalitu kultúrneho dedičstva, no pri pamiatkových prvkoch treba overiť pamiatkový režim.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Archeopark Hradisko a Zverinec, cestovný ruch ako priorita primátora."
+     }
+    ],
+    "overit": [
+     "Plné znenie výzvy 2027 (PDF zo stránky culture.gov.sk/sk/dotacie-2027). Nenašiel som ho a prílohy a parametre čerpám z rokov 2021 a 2023.",
+     "Presný zoznam príloh b) 1 – 5 a obsah príloh b) 3 a b) 5, ktoré dodatok pri variante „len PD“ vypúšťa.",
+     "Oprávnený okruh žiadateľov v 2.5 pre rok 2027 (písm. c): farnosť, OZ, s.r.o.?",
+     "Max. výška dotácie (30 000 €), max. počet žiadostí (2) a % spolufinancovania (20 %) pre 2027.",
+     "Či je 85 000 € kapitálových výdavkov celá alokácia pre 2.5.",
+     "Spôsob podpisu a podania (KEP, zaručená konverzia, papier) podľa Návodu na elektronickú registráciu.",
+     "Ktorý objekt mesta má existujúcu PD a stav (kultúrny dom?, knižnica, galéria, TIC). Na tom závisí, či sa termín dá stihnúť.",
+     "Či je objekt v pamiatkovej zóne alebo je pamiatkou (obmedzenia, stanovisko KPÚ).",
+     "Či výzva 2027 vyžaduje doklad o spolufinancovaní (uznesenie MZ/rozpočet) už pri podaní.",
+     "Platný PHRSR mesta po roku 2023.",
+     "Či podprogram 2.5 uznáva ako oprávnený výdavok aj tvorbu PD (kapitál/bežný výdavok)."
+    ],
+    "istota": "stredná",
+    "istota_dovod": "Overené: uzávierka 15. 12. 2026, alokácia 85 000 € kapitál pre program, text dodatku č. 1. Neoverené: plné znenie výzvy 2027 (prílohy b) 1 – 5, oprávnení žiadatelia, max. dotácia a % spolufinancovania). Tie som prevzal z výziev 2021 a 2023.",
+    "zdroje": [
+     {
+      "nazov": "MK SR – Dotácie 2027 (termíny, formulár registrácie, Návod, Rukoväť debarierizácie)",
+      "url": "https://www.culture.gov.sk/sk/dotacie-2027"
+     },
+     {
+      "nazov": "Dodatok č. 1 k výzve podprogram 2.5 (zadané PDF)",
+      "url": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf"
+     },
+     {
+      "nazov": "TASR – MK vyhlásilo dotačné výzvy na rok 2027 (alokácia)",
+      "url": "https://www.teraz.sk/slovensko/mk-vyhlasilo-dotacne-vyzvy-na-rok-20/1005171-clanok.html"
+     },
+     {
+      "nazov": "Výzva Program 2 na rok 2023 (referenčné znenie: 30 000 €, 20 %, prílohy)",
+      "url": "https://www.culture.gov.sk/storage/2022/11/Vy%CC%81zva-program-c%CC%8C.-2-na%CC%81vrh-na-rok-2023-1.pdf"
+     },
+     {
+      "nazov": "MK SR – Úplná žiadosť a osobitné náležitosti, program 2 (rok 2023)",
+      "url": "https://www.culture.gov.sk/ministerstvo/dotacie-mk-sr/dotacny-system-ministerstva-kultury-slovenskej-republiky-na-rok-2023/uplna-ziadost-a-osobitne-nalezitosti-ziadosti-o-dotaciu-program-kultura-znevyhodnenych-skupin-rok-2023/"
+     },
+     {
+      "nazov": "ZMOS – výzva 2.5 (oprávnení žiadatelia: VÚC a obce, 20 %)",
+      "url": "https://www.zmos.sk/md0/11232/mid/536720/nova-dotacna-vyzva-v-programe-kultura-znevyhodnenych-skupin-oznam.html"
+     },
+     {
+      "nazov": "Opatrenie MK SR 14/2020 (prílohy k žiadosti)",
+      "url": "https://slov-lex.sk/chronologicky-register-opatreni/SK/OP/2020/14"
+     }
+    ],
+    "uzavierky": [
+     {
+      "datum": "2026-11-30",
+      "popis": "Uzávierka ostatných podprogramov programu 2 a programu Obnovme si svoj dom (už skončila)"
+     },
+     {
+      "datum": "2026-12-15",
+      "popis": "Uzávierka podprogramu 2.5 Fyzická debarierizácia (vrátane)"
+     },
+     {
+      "datum": "2027-12-15",
+      "popis": "Avízo na vrátenie nevyčerpaných finančných prostriedkov (orientačne, overiť význam)"
+     }
+    ],
+    "itms_api": null
+   },
+   "analyzovane": "2026-12-11T18:52+00:00",
+   "treba_analyzu": false
   }
  },
  "zdroje": {
@@ -6275,7 +7237,7 @@
    ]
   },
   "https://www.romovia.vlada.gov.sk/": {
-   "odtlacok": "673975562ee99099",
+   "odtlacok": "4ca79b0bbacafd6c",
    "vyzvy": []
   },
   "https://www.fnps.sk/moznosti-podpory/sportova-infrastruktura": {
