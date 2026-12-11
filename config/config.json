@@ -1,0 +1,77 @@
+{
+  "mesto": "Lipany",
+  "kraj_skratka": "PSK",
+  "mapa_url": "https://mapapartnerstva.gov.sk/",
+  "itms_api_base": "https://api.itms21.sk/public/v1",
+  "itms_detail_cesty": [
+    "vyzva/{id}",
+    "vyhlasenavyzva/{id}",
+    "vyzva/vyhlasena/{id}"
+  ],
+  "model_triedenie": "claude-haiku-5-5",
+  "model_analyza": "claude-sonnet-5-5",
+  "prah_relevancie": 55,
+  "max_novych_analyz_za_beh": 15,
+  "max_dokumentov_na_vyzvu": 4,
+  "max_znakov_textu": 150000,
+  "pouzit_web_search": true,
+  "web_search_tool_type": "web_search_20250305",
+  "kategorie_ziadatelov": {
+    "mesto": "Mesto Lipany priamo",
+    "skoly": "Školy a škôlky",
+    "cirkev": "Cirkev",
+    "oz": "Občianske združenia",
+    "vuc": "PSK (VÚC)",
+    "ine": "Iné"
+  },
+  "dalsie_zdroje": [
+    {
+      "nazov": "Informačná poradenská linka MIRRI SR (prehľad všetkých výziev)",
+      "typ": "ipl",
+      "url": "https://eurofondy.gov.sk/regionalne-centra/informacna-poradenska-linka-ipl/archiv-ipl/",
+      "pocet_pdf": 2
+    },
+    {
+      "nazov": "Envirofond – dotácie",
+      "typ": "stranka",
+      "url": "https://envirofond.sk/dotacie/",
+      "vyhlasovatel": "Environmentálny fond"
+    },
+    {
+      "nazov": "Envirofond – aktuálne výzvy a špecifikácie",
+      "typ": "stranka",
+      "url": "https://envirofond.sk/aktualne-vyzva-a-specifikacie/",
+      "vyhlasovatel": "Environmentálny fond"
+    },
+    {
+      "nazov": "Modernizačný fond",
+      "typ": "stranka",
+      "url": "https://envirofond.sk/modernizacny-fond-2/",
+      "vyhlasovatel": "Environmentálny fond"
+    },
+    {
+      "nazov": "Fond na podporu umenia",
+      "typ": "stranka",
+      "url": "https://www.fpu.sk/sk/vyzvy/",
+      "vyhlasovatel": "Fond na podporu umenia"
+    },
+    {
+      "nazov": "Ministerstvo kultúry SR – dotácie 2027",
+      "typ": "stranka",
+      "url": "https://www.culture.gov.sk/sk/dotacie-2027",
+      "vyhlasovatel": "Ministerstvo kultúry SR"
+    },
+    {
+      "nazov": "Úrad splnomocnenca vlády pre rómske komunity",
+      "typ": "stranka",
+      "url": "https://www.romovia.vlada.gov.sk/",
+      "vyhlasovatel": "Úrad vlády SR – ÚSVRK"
+    },
+    {
+      "nazov": "Fond na podporu športu – športová infraštruktúra",
+      "typ": "stranka",
+      "url": "https://www.fnps.sk/moznosti-podpory/sportova-infrastruktura",
+      "vyhlasovatel": "Fond na podporu športu"
+    }
+  ]
+}

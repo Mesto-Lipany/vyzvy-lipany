@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Výzvy pre Lipany</title>
+<link rel="alternate" type="application/rss+xml" title="Výzvy pre Lipany" href="data/feed.xml">
+<style>
+:root{
+  --bg:#f6f5f1; --panel:#ffffff; --ink:#1d2321; --muted:#5f6a66; --line:#e2e0d8;
+  --green:#1f5c4a; --green-2:#2e7d64; --green-soft:#e4efe9;
+  --amber:#a35d00; --amber-soft:#fdf1dc; --red:#a3271f; --red-soft:#fbe6e3;
+  --blue:#24527a; --blue-soft:#e3edf6; --radius:10px;
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--font)}
+a{color:var(--green-2)}
+header.top{background:var(--green);color:#fff;padding:22px 28px 18px}
+.top h1{margin:0;font-size:24px;letter-spacing:.2px}
+.top .sub{opacity:.85;font-size:13.5px;margin-top:4px}
+.top nav{margin-top:10px;display:flex;gap:16px;font-size:13.5px}
+.top nav a{color:#fff;opacity:.9}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 24px 60px}
+.banner{background:var(--amber-soft);border:1px solid #f0d7a8;color:#6b3f00;padding:10px 14px;border-radius:var(--radius);margin-bottom:16px;font-size:14px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;min-width:150px}
+.stat b{display:block;font-size:22px;color:var(--green)}
+.stat span{font-size:12.5px;color:var(--muted)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:13.5px;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.chip .n{opacity:.7;margin-left:4px}
+input[type=search],select{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+input[type=search]{flex:1;min-width:200px}
+label.tog{font-size:13.5px;display:flex;gap:6px;align-items:center;color:var(--muted)}
+.list{display:grid;gap:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:6px 16px;transition:border-color .15s}
+.card:hover,.card:focus{border-color:var(--green-2);outline:none}
+.card h3{margin:0;font-size:16px;line-height:1.35}
+.card .who{font-size:13.5px;color:var(--green);font-weight:600}
+.card .why{font-size:13.5px;color:var(--muted);grid-column:1/-1}
+.card .right{text-align:right;font-size:13px;white-space:nowrap}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.badge{font-size:11.5px;padding:2px 8px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-weight:600}
+.badge.new{background:var(--amber-soft);color:var(--amber)}
+.badge.mesto{background:var(--green-soft);color:var(--green)}
+.badge.wait{background:#eee;color:#666}
+.badge.src{background:#efe7f6;color:#5b3a7a}
+.dl{font-weight:700}
+.dl.soon{color:var(--red)} .dl.mid{color:var(--amber)} .dl.ok{color:var(--green)}
+.score{display:inline-block;margin-top:4px;font-size:12px;color:var(--muted)}
+.empty{padding:30px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius)}
+details.rej{margin-top:26px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:10px 16px}
+details.rej summary{cursor:pointer;font-weight:600;color:var(--muted)}
+details.rej li{margin:6px 0;font-size:13.5px}
+/* detail */
+.detail{display:none}
+body.show-detail .detail{display:block} body.show-detail .overview{display:none}
+.back{font:inherit;background:none;border:none;color:var(--green-2);cursor:pointer;padding:0;margin-bottom:10px;font-size:14px}
+.dhead{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:14px}
+.dhead h2{margin:0 0 6px;font-size:21px;line-height:1.3}
+.whobox{background:var(--green-soft);border-left:4px solid var(--green);padding:10px 14px;border-radius:6px;margin:12px 0 4px;font-size:15px}
+.whobox b{color:var(--green)}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:12px}
+.fact{background:var(--bg);border-radius:8px;padding:8px 12px}
+.fact span{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+.fact b{font-size:14px;font-weight:600}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.btn{font:inherit;font-size:13.5px;padding:7px 12px;border-radius:8px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--green)}
+.cols{display:grid;grid-template-columns:3fr 2fr;gap:14px}
+@media (max-width:900px){.cols{grid-template-columns:1fr}}
+section.box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:14px}
+section.box h3{margin:0 0 10px;font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.progress{height:6px;background:var(--bg);border-radius:4px;overflow:hidden;margin-bottom:10px}
+.progress i{display:block;height:100%;background:var(--green-2)}
+.task{display:grid;grid-template-columns:22px 1fr auto;gap:8px;padding:8px 0;border-top:1px solid var(--line);align-items:start}
+.task:first-of-type{border-top:none}
+.task input{margin-top:3px;width:16px;height:16px;accent-color:var(--green)}
+.task.done .t{text-decoration:line-through;color:var(--muted)}
+.task .meta{font-size:12.5px;color:var(--muted)}
+.task .date{font-size:13px;font-weight:600;white-space:nowrap}
+.task .late{color:var(--red)}
+.tag{font-size:11px;padding:1px 6px;border-radius:4px;background:var(--bg);color:var(--muted);margin-left:4px}
+.tag.hi{background:var(--red-soft);color:var(--red)} .tag.mid{background:var(--amber-soft);color:var(--amber)}
+.txt{position:relative;background:var(--bg);border-radius:8px;padding:10px 12px;margin-bottom:10px;font-size:14px;white-space:pre-wrap}
+.txt h4{margin:0 0 4px;font-size:12.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--muted)}
+.txt .copy{position:absolute;top:8px;right:8px;font-size:12px;padding:3px 8px}
+ul.plain{margin:0;padding-left:18px} ul.plain li{margin:3px 0}
+.warn li{color:#6b3f00}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600;border-top:none}
+.note{font-size:12.5px;color:var(--muted)}
+.profile{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 24px}
+.profile h1{font-size:20px} .profile h2{font-size:16px;margin-top:22px;color:var(--green)} .profile h3{font-size:14.5px}
+.profile li{margin:3px 0}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 16px;border-radius:8px;font-size:13.5px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media print{header.top nav,.controls,.actions,.back,.copy,details.rej{display:none!important}body{background:#fff}.card,section.box,.dhead{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Výzvy pre Lipany</h1>
+  <div class="sub" id="sub">Načítavam…</div>
+  <nav><a href="#">Prehľad výziev</a><a href="#profil">Profil mesta</a><a href="data/feed.xml">RSS odber</a></nav>
+</header>
+<main class="wrap">
+  <div id="demo" class="banner" hidden>Toto sú <b>ukážkové dáta</b> na predvedenie vzhľadu. Skutočné výzvy a analýzy sa zobrazia po prvom spustení denného behu.</div>
+
+  <div class="overview">
+    <div class="stats" id="stats"></div>
+    <div class="controls">
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Hľadať v názve, vyhlasovateľovi, žiadateľovi…">
+      <select id="src" aria-label="Zdroj"><option value="">Všetky zdroje</option></select>
+      <select id="sort" aria-label="Zoradenie">
+        <option value="termin">Najbližší termín</option>
+        <option value="skore">Najvyššia relevancia</option>
+        <option value="nove">Najnovšie</option>
+      </select>
+      <label class="tog"><input type="checkbox" id="onlyNew"> len nové od mojej poslednej návštevy</label>
+    </div>
+    <div class="list" id="list"></div>
+    <details class="rej" id="rej"><summary>Výzvy, ktoré AI vyradila</summary><ul id="rejList"></ul></details>
+  </div>
+
+  <div class="detail" id="detail"></div>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem("lipvyz:"+k); return v===null? d : JSON.parse(v);}catch(e){return d;} },
+  set(k, v){ try{ localStorage.setItem("lipvyz:"+k, JSON.stringify(v)); }catch(e){} }
+};
+const TODAY = new Date(); TODAY.setHours(0,0,0,0);
+const fmt = iso => { if(!iso) return "—"; const [y,m,d] = iso.slice(0,10).split("-"); return `${+d}. ${+m}. ${y}`; };
+const days = iso => iso ? Math.round((new Date(iso+"T00:00:00") - TODAY)/864e5) : null;
+function toast(t){ const el=$("#toast"); el.textContent=t; el.classList.add("on"); setTimeout(()=>el.classList.remove("on"),1800); }
+function copy(text){ (navigator.clipboard? navigator.clipboard.writeText(text): Promise.reject()).then(()=>toast("Skopírované")).catch(()=>{ const ta=document.createElement("textarea"); ta.value=text; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy"); toast("Skopírované");}catch(e){} ta.remove(); }); }
+
+let DATA = null, PROFIL = "", filter = "all";
+const lastVisit = store.get("lastVisit", null);
+
+async function load(){
+  if (window.__DATA__) DATA = window.__DATA__;
+  else { const r = await fetch("data/vyzvy.json", {cache:"no-store"}); DATA = await r.json(); }
+  if (window.__PROFIL__) PROFIL = window.__PROFIL__;
+  else { try{ PROFIL = await (await fetch("data/profil.md",{cache:"no-store"})).text(); }catch(e){} }
+  store.set("lastVisit", new Date().toISOString());
+  init(); route();
+}
+
+function termin(v){ return (v.analyza && v.analyza.planovaci_termin) || v.datum_ukoncenia || null; }
+function terminText(v){
+  const a = v.analyza || {};
+  const t = a.termin_podania || v.datum_ukoncenia;
+  if (t) { const d = days(t); return {t:fmt(t), d, cls: d<=21?"soon":d<=45?"mid":"ok"}; }
+  return {t:"priebežná", d:null, cls:"ok"};
+}
+function isNew(v){ return lastVisit && v.prvykrat_videne > lastVisit; }
+function kats(v){ return (v.triedenie && v.triedenie.kategorie) || []; }
+
+function init(){
+  $("#sub").textContent = `Mesto ${DATA.mesto} · okres Sabinov · aktualizované ${fmt(DATA.aktualizovane)} o ${(DATA.aktualizovane||"").slice(11,16)} UTC · zdroje: Mapa partnerstva${(((DATA.statistika||{}).zdroje||[]).length>1)?" + "+(DATA.statistika.zdroje.length-1)+" ďalších":""}`;
+  $("#sub").title = ((DATA.statistika||{}).zdroje||[]).join("\n");
+  $("#demo").hidden = !DATA.demo;
+  const V = DATA.vyzvy;
+  const st = DATA.statistika || {};
+  const najblizsi = V.map(v=>v.analyza && v.analyza.termin_podania || v.datum_ukoncenia).filter(Boolean).filter(t=>days(t)>=0).sort()[0];
+  $("#stats").innerHTML = [
+    [V.length, "relevantných výziev"],
+    [V.filter(v=>kats(v).includes("mesto")).length, "pre Mesto Lipany priamo"],
+    [V.filter(isNew).length, "nových od poslednej návštevy"],
+    [najblizsi? fmt(najblizsi) : "—", "najbližší termín podania"],
+    [st.aktivne_psk ?? "—", "aktívnych výziev preverených"]
+  ].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  const K = DATA.kategorie;
+  const chips = [["all","Všetky",V.length], ...Object.entries(K).map(([k,n])=>[k,n,V.filter(v=>kats(v).includes(k)).length]).filter(c=>c[2]>0)];
+  $("#chips").innerHTML = chips.map(([k,n,c])=>`<button class="chip" data-k="${k}" aria-pressed="${k===filter}">${esc(n)}<span class="n">${c}</span></button>`).join("");
+  $("#chips").onclick = e => { const b=e.target.closest(".chip"); if(!b) return; filter=b.dataset.k; document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed", c.dataset.k===filter)); renderList(); };
+  const zdroje=[...new Set(V.map(v=>v.zdroj||"Mapa partnerstva"))].sort();
+  $("#src").innerHTML='<option value="">Všetky zdroje</option>'+zdroje.map(z=>`<option>${esc(z)}</option>`).join("");
+  $("#src").onchange = renderList; $("#src").hidden = zdroje.length<2;
+  $("#q").oninput = renderList; $("#sort").onchange = renderList; $("#onlyNew").onchange = renderList;
+  $("#rejList").innerHTML = (DATA.vyradene||[]).map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.nazov)}</a> — <span class="note">${esc((r.triedenie||{}).vylucujuci_dovod || (r.triedenie||{}).dovod || "")}</span></li>`).join("") || "<li class='note'>Žiadne.</li>";
+  $("#rej").querySelector("summary").textContent = `Výzvy, ktoré AI vyradila (${(DATA.vyradene||[]).length}) – na kontrolu`;
+  renderList();
+}
+
+function renderList(){
+  const q = $("#q").value.trim().toLowerCase();
+  let V = DATA.vyzvy.filter(v => filter==="all" || kats(v).includes(filter));
+  if ($("#onlyNew").checked) V = V.filter(isNew);
+  const src=$("#src").value; if (src) V = V.filter(v=>(v.zdroj||"Mapa partnerstva")===src);
+  if (q) V = V.filter(v => [v.nazov, v.vyhlasovatel, v.program, v.kod, v.triedenie.hlavny_ziadatel, v.analyza && v.analyza.kto_ma_podat].join(" ").toLowerCase().includes(q));
+  const s = $("#sort").value;
+  V.sort((a,b)=>{
+    if (s==="skore") return b.triedenie.skore - a.triedenie.skore;
+    if (s==="nove") return (b.prvykrat_videne||"").localeCompare(a.prvykrat_videne||"");
+    const ta = termin(a) || "9999", tb = termin(b) || "9999";
+    const ma = kats(a).includes("mesto")?0:1, mb = kats(b).includes("mesto")?0:1;
+    return ta.localeCompare(tb) || ma-mb;
+  });
+  $("#list").innerHTML = V.length ? V.map(v=>{
+    const t = terminText(v), a = v.analyza;
+    const done = a ? (store.get("tasks:"+v.slug, [])).length : 0;
+    return `<div class="card" tabindex="0" data-slug="${esc(v.slug)}">
+      <div><h3>${esc(v.nazov)}</h3>
+        <div class="who">${esc(a ? a.kto_ma_podat : v.triedenie.hlavny_ziadatel)}</div>
+        <div class="badges">${isNew(v)?'<span class="badge new">NOVÁ</span>':""}${kats(v).map(k=>`<span class="badge ${k==="mesto"?"mesto":""}">${esc(DATA.kategorie[k]||k)}</span>`).join("")}${v.zdroj&&v.zdroj!=="Mapa partnerstva"?`<span class="badge src">${esc(v.zdroj.split(" (")[0].split(" – ")[0])}</span>`:""}${a?"":'<span class="badge wait">čaká na podrobnú analýzu</span>'}</div>
+      </div>
+      <div class="right"><div class="dl ${t.cls}">${esc(t.t)}</div>${t.d!==null?`<div class="note">${t.d>=0?"o "+t.d+" dní":"po termíne"}</div>`:""}
+        <span class="score">relevancia ${v.triedenie.skore}/100</span>${a&&a.ulohy?`<div class="note">úlohy ${done}/${a.ulohy.length}</div>`:""}</div>
+      <div class="why">${esc(v.triedenie.dovod)}</div>
+    </div>`;}).join("") : `<div class="empty">Žiadna výzva nezodpovedá filtru.</div>`;
+  document.querySelectorAll(".card").forEach(c=>{ c.onclick=()=>location.hash=c.dataset.slug; c.onkeydown=e=>{ if(e.key==="Enter") location.hash=c.dataset.slug; }; });
+}
+
+function list(arr, cls){ return arr && arr.length ? `<ul class="plain ${cls||""}">${arr.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="note">Neuvedené.</p>`; }
+
+function renderDetail(v){
+  const a = v.analyza, t = terminText(v), tr = v.triedenie;
+  const fact = (k,val) => val ? `<div class="fact"><span>${k}</span><b>${esc(val)}</b></div>` : "";
+  let html = `<button class="back" onclick="location.hash=''">← späť na prehľad</button>
+  <div class="dhead"><h2>${esc(v.nazov)}</h2>
+    <div class="badges">${kats(v).map(k=>`<span class="badge ${k==="mesto"?"mesto":""}">${esc(DATA.kategorie[k]||k)}</span>`).join("")}<span class="badge">relevancia ${tr.skore}/100</span>${a?`<span class="badge">istota analýzy: ${esc(a.istota)}</span>`:""}</div>
+    <div class="whobox"><b>Kto podáva:</b> ${esc(a ? a.kto_ma_podat : tr.hlavny_ziadatel)}</div>
+    <div class="facts">
+      ${fact("Termín podania", t.t + (t.d!==null? (t.d>=0? ` (o ${t.d} dní)`:" (po termíne)") : ""))}
+      ${a? fact("Plánujeme podľa", fmt(a.planovaci_termin)+" – "+a.planovaci_termin_zdroj) : ""}
+      ${a? fact("Alokácia", a.alokacia):""}${a? fact("Výška príspevku", a.vyska_prispevku):""}${a? fact("Spolufinancovanie", a.spolufinancovanie):""}
+      ${fact("Zdroj", v.zdroj||"Mapa partnerstva")}${fact("Vyhlasovateľ", v.vyhlasovatel)}${fact("Program", v.program)}${fact("Kód výzvy", v.kod)}${fact("Typ", v.typ)}
+    </div>
+    <div class="actions">
+      ${a? `<button class="btn" id="cpTasks">Kopírovať task list (e-mail)</button><button class="btn ghost" id="ics">Termíny do kalendára (.ics)</button>`:""}
+      <button class="btn ghost" onclick="window.print()">Tlačiť / PDF</button>
+      <a class="btn ghost" href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.zdroj&&v.zdroj!=="Mapa partnerstva"?"Zdroj: "+v.zdroj.split(" (")[0]:"Mapa partnerstva")}</a>
+      ${v.oficialny_odkaz&&v.oficialny_odkaz!==v.url?`<a class="btn ghost" href="${esc(v.oficialny_odkaz)}" target="_blank" rel="noopener">Oficiálna výzva${v.oficialny_odkaz.includes("itms21")?" (ITMS21+)":""}</a>`:""}
+    </div>
+  </div>`;
+  if (!a){
+    html += `<section class="box"><h3>Predbežné posúdenie</h3><p>${esc(tr.dovod)}</p><p class="note">Podrobná analýza (dokumenty, úlohy, texty) sa doplní pri najbližšom dennom behu.</p></section>`;
+    $("#detail").innerHTML = html; return;
+  }
+  const doneT = new Set(store.get("tasks:"+v.slug, [])), doneD = new Set(store.get("docs:"+v.slug, []));
+  const pct = a.ulohy.length? Math.round(doneT.size/a.ulohy.length*100):0;
+  const P = a.predpripravene || {};
+  const txt = (h,s) => s? `<div class="txt"><h4>${h}</h4><button class="btn ghost copy" data-copy="${esc(s)}">Kopírovať</button>${esc(s)}</div>`:"";
+  html += `<div class="cols"><div>
+    <section class="box"><h3>Task list <span class="note">${doneT.size}/${a.ulohy.length} hotových</span></h3>
+      <div class="progress"><i style="width:${pct}%"></i></div>
+      ${a.ulohy.map((u,i)=>{ const d=days(u.termin); return `<div class="task ${doneT.has(i)?"done":""}"><input type="checkbox" data-task="${i}" ${doneT.has(i)?"checked":""} aria-label="hotové">
+        <div><div class="t">${esc(u.uloha)}</div><div class="meta">${esc(u.zodpovedny)}${u.poznamka?" · "+esc(u.poznamka):""}</div></div>
+        <div class="date ${u.po_termine||d<3?"late":""}">${fmt(u.termin)}</div></div>`;}).join("")}
+      <p class="note">Dátumy sú vypočítané spätne od dátumu „${fmt(a.planovaci_termin)}“. Odškrtnutia sa ukladajú v tomto prehliadači.</p>
+    </section>
+    <section class="box"><h3>Čo treba dodať k žiadosti <span class="note">${doneD.size}/${(a.dokumenty||[]).length}</span></h3>
+      <table><thead><tr><th></th><th>Dokument</th><th>Kto pripraví</th><th>Náročnosť</th></tr></thead><tbody>
+      ${(a.dokumenty||[]).map((d,i)=>`<tr><td><input type="checkbox" data-doc="${i}" ${doneD.has(i)?"checked":""} aria-label="máme"></td>
+        <td><b>${esc(d.nazov)}</b><div class="note">${esc(d.popis)}${d.poznamka?" · "+esc(d.poznamka):""}</div></td>
+        <td>${esc(d.kto_pripravi)}${d.pravdepodobne_mame==="áno"?'<span class="tag">asi už máme</span>':""}</td>
+        <td><span class="tag ${d.narocnost==="vysoká"?"hi":d.narocnost==="stredná"?"mid":""}">${esc(d.narocnost)}</span><div class="note">~${esc(d.odhad_dni_pripravy)} dní</div></td></tr>`).join("")}
+      </tbody></table>
+    </section>
+    <section class="box"><h3>Predpripravené texty do žiadosti</h3>
+      ${txt("Názov projektu", P.nazov_projektu)}${txt("Popis projektu", P.popis_projektu)}${txt("Zdôvodnenie potreby", P.zdovodnenie_potreby)}${txt("Súlad so stratégiami", P.sulad_so_strategiami)}${txt("Údaje žiadateľa", P.udaje_ziadatela)}
+      <p class="note">Návrhy vygenerovala AI z profilu mesta – pred použitím ich skontrolujte a doplňte.</p>
+    </section>
+  </div><div>
+    <section class="box"><h3>O výzve</h3><p>${esc(a.zhrnutie)}</p>${a.termin_poznamka?`<p class="note"><b>Termíny:</b> ${esc(a.termin_poznamka)}</p>`:""}${a.sposob_podania?`<p class="note"><b>Podanie:</b> ${esc(a.sposob_podania)}</p>`:""}</section>
+    ${(a.uzavierky||[]).length?`<section class="box"><h3>Uzávierky</h3><ul class="plain">${a.uzavierky.map(u=>`<li>${u.datum?"<b>"+fmt(u.datum)+"</b> – ":""}${esc(u.popis)}</li>`).join("")}</ul></section>`:""}
+    <section class="box"><h3>Žiadatelia v Lipanoch</h3><table><tbody>${(a.ziadatelia_v_lipanoch||[]).map(z=>`<tr><td><b>${esc(z.subjekt)}</b><div class="note">${esc(z.preco)}</div></td><td><span class="tag">${esc(z.rola)}</span></td></tr>`).join("")}</tbody></table></section>
+    ${(a.napady_projektov||[]).length?`<section class="box"><h3>Nápady na projekty</h3>${a.napady_projektov.map(n=>`<p><b>${esc(n.nazov)}</b> <span class="note">(${esc(n.ziadatel)})</span><br>${esc(n.popis)}${n.vazba_na_profil?`<br><span class="note">${esc(n.vazba_na_profil)}</span>`:""}</p>`).join("")}</section>`:""}
+    <section class="box"><h3>Treba overiť</h3>${list(a.overit,"warn")}</section>
+    <section class="box"><h3>Oprávnené aktivity</h3>${list(a.opravnene_aktivity)}${(a.obmedzenia||[]).length?`<h3 style="margin-top:12px">Obmedzenia</h3>${list(a.obmedzenia)}`:""}</section>
+    <section class="box"><h3>Zdroje</h3><ul class="plain">${(a.zdroje||[]).map(z=>`<li><a href="${esc(z.url)}" target="_blank" rel="noopener">${esc(z.nazov||z.url)}</a></li>`).join("")}<li><a href="${esc(v.url)}" target="_blank" rel="noopener">Mapa partnerstva</a></li></ul>
+      <p class="note">Analýza: ${fmt(v.analyzovane)} · ${esc(a.istota_dovod||"")}</p></section>
+  </div></div>`;
+  $("#detail").innerHTML = html;
+  $("#detail").querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>copy(b.dataset.copy));
+  $("#detail").querySelectorAll("[data-task]").forEach(cb=>cb.onchange=()=>{ const s=new Set(store.get("tasks:"+v.slug,[])); cb.checked? s.add(+cb.dataset.task): s.delete(+cb.dataset.task); store.set("tasks:"+v.slug,[...s]); renderDetail(v); });
+  $("#detail").querySelectorAll("[data-doc]").forEach(cb=>cb.onchange=()=>{ const s=new Set(store.get("docs:"+v.slug,[])); cb.checked? s.add(+cb.dataset.doc): s.delete(+cb.dataset.doc); store.set("docs:"+v.slug,[...s]); renderDetail(v); });
+  $("#cpTasks").onclick = () => copy(taskText(v));
+  $("#ics").onclick = () => downloadIcs(v);
+}
+
+function taskText(v){
+  const a=v.analyza;
+  return `${v.nazov}\nKto podáva: ${a.kto_ma_podat}\nTermín: ${terminText(v).t} (${a.termin_poznamka||""})\n\nÚLOHY:\n` +
+    a.ulohy.map(u=>`[ ] do ${fmt(u.termin)} – ${u.uloha} (${u.zodpovedny})`).join("\n") +
+    `\n\nDOKUMENTY NA DODANIE:\n` + (a.dokumenty||[]).map(d=>`[ ] ${d.nazov} – pripraví: ${d.kto_pripravi}`).join("\n") +
+    (a.overit&&a.overit.length? `\n\nOVERIŤ:\n`+a.overit.map(o=>"- "+o).join("\n"):"") + `\n\nDetail: ${location.href.split("#")[0]}#${v.slug}`;
+}
+function downloadIcs(v){
+  const a=v.analyza, stamp=new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+  const ev=(d,sum,desc,id)=>{ const dd=d.replace(/-/g,""); const n=new Date(d+"T00:00:00"); n.setDate(n.getDate()+1); const nd=n.toISOString().slice(0,10).replace(/-/g,"");
+    return `BEGIN:VEVENT\r\nUID:${id}@lipany-vyzvy\r\nDTSTAMP:${stamp}\r\nDTSTART;VALUE=DATE:${dd}\r\nDTEND;VALUE=DATE:${nd}\r\nSUMMARY:${sum.replace(/[,;]/g," ")}\r\nDESCRIPTION:${desc.replace(/[,;\n]/g," ")}\r\nEND:VEVENT\r\n`; };
+  let s="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Lipany//Vyzvy//SK\r\n";
+  a.ulohy.forEach((u,i)=> s+=ev(u.termin, `[Výzva] ${u.uloha}`, `${v.nazov} – ${u.zodpovedny}`, v.slug+"-"+i));
+  if (a.termin_podania) s+=ev(a.termin_podania, `TERMÍN PODANIA: ${v.nazov}`, a.kto_ma_podat, v.slug+"-termin");
+  s+="END:VCALENDAR\r\n";
+  const url=URL.createObjectURL(new Blob([s],{type:"text/calendar"})); const l=document.createElement("a"); l.href=url; l.download=`vyzva-${v.slug.slice(0,40)}.ics`; l.click(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+
+function md(s){
+  const lines=s.split("\n"); let out="", inList=false;
+  const inline=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\[(overiť|doplniť)[^\]]*\]/gi,m=>`<span class="tag mid">${m}</span>`);
+  for (const l of lines){
+    const h=l.match(/^(#{1,3})\s+(.*)/), li=l.match(/^\s*-\s+(.*)/), bq=l.match(/^>\s?(.*)/);
+    if(!li&&inList){out+="</ul>";inList=false;}
+    if(h) out+=`<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`;
+    else if(li){ if(!inList){out+="<ul>";inList=true;} out+=`<li>${inline(li[1])}</li>`; }
+    else if(bq) out+=`<p class="note">${inline(bq[1])}</p>`;
+    else if(l.trim()) out+=`<p>${inline(l)}</p>`;
+  }
+  return out+(inList?"</ul>":"");
+}
+
+function route(){
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h === "profil"){ document.body.classList.add("show-detail"); $("#detail").innerHTML = `<button class="back" onclick="location.hash=''">← späť na prehľad</button><div class="profile">${md(PROFIL||"Profil nie je k dispozícii.")}<p class="note">Profil upravíte v súbore config/lipany_profil.md v repozitári. AI ho číta pri každom vyhodnotení.</p></div>`; window.scrollTo(0,0); return; }
+  const v = h && DATA.vyzvy.find(x=>x.slug===h);
+  if (v){ document.body.classList.add("show-detail"); renderDetail(v); window.scrollTo(0,0); }
+  else { document.body.classList.remove("show-detail"); renderList(); }
+}
+window.addEventListener("hashchange", route);
+load().catch(e=>{ $("#sub").textContent="Nepodarilo sa načítať dáta: "+e.message; });
+})();
+</script>
+</body>
+</html>
