@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-11T19:04+00:00",
+ "aktualizovane": "2026-12-11T19:14+00:00",
  "demo": false,
  "mesto": "Lipany",
  "kategorie": {
@@ -1458,7 +1458,378 @@
     "vylucujuci_dovod": null
    },
    "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "analyzovane": null
+   "analyzovane": "2026-12-11T19:14+00:00",
+   "analyza": {
+    "zhrnutie": "Priebežná (otvorená) výzva MŽP SR (SO pre Program Slovensko, priorita 2P2 Životné prostredie, opatrenie 2.4.1) vyhlásená 7. 8. 2024 v rámci integrovaných územných investícií (IÚI). Podporuje vodozádržné opatrenia v sídlach a krajine mimo vodných tokov: zelená a modrá infraštruktúra, prírode blízke opatrenia, prípadne ich kombinácia s technickými opatreniami (HAP 1 adaptácia na zmenu klímy, HAP 2 protipovodňový účinok). ŽoNFP možno podať iba na základe projektového zámeru (PZ) schváleného Radou partnerstva PSK (Lipany – SPR Šariš). Z dokumentov Rady partnerstva PSK vyplýva, že PZ vodozádržných opatrení so žiadateľom mesto Lipany už bol schválený (uznesenie z cca začiatku 2025). Kľúčové je preto overiť, či PZ ešte platí (niektoré uznesenia RP majú obmedzenú platnosť na 6 mesiacov na podanie ŽoNFP) a či ŽoNFP už nebola podaná. Mesto je teda oprávneným žiadateľom len ak PZ platí.",
+    "kto_ma_podat": "Mesto Lipany (IČO 00327379), v zastúpení primátorom Ing. Vladimírom Jánošíkom, ako hlavný žiadateľ – za vlastné verejné priestranstvá a budovy vo vlastníctve mesta, výlučne v rozsahu projektového zámeru schváleného Radou partnerstva PSK.",
+    "ziadatelia_v_lipanoch": [
+     {
+      "kategoria": "mesto",
+      "subjekt": "Mesto Lipany (vrátane verejných priestranstiev, areálov škôl a MŠ vo vlastníctve mesta)",
+      "rola": "hlavný žiadateľ",
+      "preco": "Rada partnerstva PSK už schválila PZ IÚI vodozádržných opatrení so žiadateľom mesto Lipany (overiť presný názov, COV a platnosť uznesenia). Územie PSK je oprávnené a mesto je územná samospráva."
+     },
+     {
+      "kategoria": "skoly",
+      "subjekt": "ZŠ Hviezdoslavova 1, ZŠ Komenského 113, MŠ (Kpt. Nálepku 7 a 19)",
+      "rola": "partner",
+      "preco": "Areály škôl/škôlok patria mestu; vodozádržné prvky (dažďové záhrady, vsakovanie, zelené strechy, zachytávanie zrážok) môžu byť súčasťou projektu mesta. Samostatne škola podávať nebude – podáva mesto ako vlastník."
+     },
+     {
+      "kategoria": "vuc",
+      "subjekt": "Prešovský samosprávny kraj (areál Gymnázia, Komenského 13, správa ciest II./III. triedy)",
+      "rola": "odporučiť",
+      "preco": "Samosprávny kraj je oprávnený žiadateľ, ale cez vlastný PZ IÚI schválený Radou partnerstva PSK. Mesto môže odporučiť opatrenia v areáli gymnázia alebo pri krajských cestách."
+     },
+     {
+      "kategoria": "cirkev",
+      "subjekt": "Rímskokatolícka farnosť sv. Martina / Gréckokatolícka farnosť",
+      "rola": "odporučiť",
+      "preco": "Cirkvi sú podľa Mapy partnerstva oprávnené (neziskové organizácie), ale tiež len cez PZ IÚI schválený RP PSK; relevantné len ak majú rozsiahlejšie plochy (areály, cintoríny). Nízka priorita."
+     }
+    ],
+    "termin_podania": null,
+    "termin_poznamka": "Priebežná (otvorená) výzva bez pevného termínu uzávierky – ukončenie sa v Mape partnerstva neuvádza (datum_ukoncenia = null), uzavrie sa pravdepodobne vyčerpaním alokácie alebo rozhodnutím vyhlasovateľa. Hodnotiace kolá som nenašiel – ŽoNFP sa hodnotia priebežne po podaní. Reálnym termínom je lehota na podanie ŽoNFP viazaná na uznesenie Rady partnerstva PSK o schválení PZ (v niektorých uzneseniach 6 mesiacov od schválenia; mesto musí overiť svoje). Pri iných mestách PSK sa ŽoNFP podávali v roku 2025 (napr. Liptovský Mikuláš 12. 9. 2025 v inom kraji) a časť PZ mala sklz kvôli doplneniu PD požadovanému KPÚ. Odporúčam stanoviť interný termín podania do 4–6 týždňov po overení stavu PZ.",
+    "uzavierky": [
+     {
+      "datum": "2024-08-07",
+      "popis": "Vyhlásenie výzvy PSK-MZP-021-2024-ITI-EFRR (MŽP SR, Program Slovensko, opatrenie 2.4.1)"
+     },
+     {
+      "datum": "2024-11-25",
+      "popis": "Usmernenie č. 1 k výzve"
+     },
+     {
+      "datum": "2024-12-06",
+      "popis": "Sekretariát RP PSK – informácia o možnosti predkladať projektové námety do výzvy"
+     },
+     {
+      "datum": "2025-01-14",
+      "popis": "Usmernenie č. 2 k výzve"
+     },
+     {
+      "datum": "2025-06-13",
+      "popis": "Usmernenie č. 3 k výzve"
+     },
+     {
+      "datum": "2025-08-28",
+      "popis": "19. zasadnutie KR SPR Šariš (per rollam) – vyhodnotenie PZ vo vyhlásených výzvach ITI vrátane 2.4.1"
+     },
+     {
+      "datum": null,
+      "popis": "Ukončenie výzvy: neuvedené (priebežná výzva) – overiť u MŽP SR/ technického sekretariátu RP PSK"
+     }
+    ],
+    "alokacia": "Presná alokácia pre SPR Šariš / Lipany nebola v dostupných zdrojoch jednoznačne overená. Fragment dokumentu RP PSK uvádza pri opatrení 2.4.1 sumu 2 545 112,90 € (nie je jasné, či ide o alokáciu IÚI PSK alebo jej časť) – overiť. Pre porovnanie: UMR Košice má 7 548 387 € (zdroj EÚ). Alokácia sa čerpá už schválenými PZ, takže voľný zostatok môže byť minimálny.",
+    "vyska_prispevku": "Min. a max. výška NFP vo výzve nebola v dostupných zdrojoch overená. Pri ITI výzvach je max. NFP zvyčajne stanovená alokáciou pre daný VÚC/UMR a v praxi ju limituje COV schváleného PZ (uznesenie RP PSK schvaľuje PZ do 100 % COV opatrenia alebo do konkrétnej sumy; RP PSK v minulosti niektorým PZ COV znižovala o 10 %). Maximálna oprávnená suma pre Lipany = COV podľa uznesenia RP PSK – overiť.",
+    "spolufinancovanie": "Podľa dokumentov RP PSK pre IÚS PSK (menej rozvinutý región): EFRR 85 % + 15 % spolufinancovanie (štátny rozpočet a vlastné zdroje). Podiel vlastných zdrojov žiadateľa býva zvyčajne 5 % (zvyšných 10 % ŠR) – presné rozdelenie overiť v texte výzvy. Neoprávnené výdavky a prípadné zvýšenie nákladov nad COV znáša mesto. V profile mesta limit spolufinancovania chýba – doplniť.",
+    "sposob_podania": "Elektronicky cez ITMS21+ (portal.itms21.sk) – formulár ŽoNFP s elektronickými prílohami, podpis štatutára cez eID/kvalifikovaný elektronický podpis. Žiadosť sa podáva len k PZ schválenému Radou partnerstva PSK (uznesenie je povinná príloha). Mesto musí mať aktívny prístup do ITMS21+ (štatutár/splnomocnená osoba).",
+    "opravnene_aktivity": [
+     "HAP 1: Vodozádržné opatrenia na adaptáciu na zmenu klímy v sídle a krajine realizované zelenou infraštruktúrou (vrátane modrej) a prírode blízkymi opatreniami, resp. ich kombináciou s technickými opatreniami",
+     "HAP 2: Vodozádržné opatrenia s protipovodňovým účinkom v sídlach a krajine mimo vodných tokov – zelená/modrá infraštruktúra a prírode blízke opatrenia a/alebo technické opatrenia",
+     "Príklady (podľa PZ iných žiadateľov): vsakovacie a retenčné prvky, zachytávanie a využitie dažďovej vody, zadržiavacie nádrže, záchytné priekopy, dažďové záhrady, zelené plochy znižujúce odtok",
+     "Podporné aktivity (riadenie projektu, publicita, projektová príprava) – podľa výzvy, overiť limity"
+    ],
+    "obmedzenia": [
+     "Projekt musí byť v súlade so schváleným PZ IÚI (rozsah aktivít a COV) – zásadné zmeny rozsahu vyžadujú súhlas Rady partnerstva PSK",
+     "Opatrenia nesmú zasahovať do koryta vodných tokov – úpravy Lipianskeho potoka (hotová protipovodňová úprava) sú mimo tejto výzvy",
+     "Povinnosť predložiť právoplatné povolenie/vyjadrenie príslušného orgánu (stavebný úrad) a projektovú dokumentáciu k ŽoNFP",
+     "Mesto musí mať vysporiadané vlastnícke/užívacie vzťahy k dotknutým pozemkom",
+     "Podmienky DNSH a klimatickej odolnosti, udržateľnosť projektu (typicky 5 rokov) – overiť v texte výzvy",
+     "Alokácia je limitovaná a už čiastočne viazaná schválenými PZ",
+     "Prípadná archeologická/pamiatková zóna (KPÚ Prešov vyžadoval doplnenia PD pri iných projektoch)"
+    ],
+    "dokumenty": [
+     {
+      "nazov": "Uznesenie Rady partnerstva PSK o schválení PZ IÚI (a prípadná zmena COV/predĺženie platnosti)",
+      "popis": "Dôkaz, že mesto Lipany je schválený žiadateľ PZ IÚI v opatrení 2.4.1; obsahuje schválené COV a lehotu na predloženie ŽoNFP.",
+      "kto_pripravi": "Primátor / technický sekretariát RP PSK (Úrad PSK) – mesto si vyžiada kópiu a potvrdenie platnosti",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "áno",
+      "poznamka": "Overiť platnosť (niektoré uznesenia mali účinnosť 6 mesiacov) – ak vypršala, treba nové schválenie."
+     },
+     {
+      "nazov": "Projektová dokumentácia stavby overená autorizovanou osobou vrátane výkazu výmer",
+      "popis": "PD pre vodozádržné opatrenia (zelená/modrá infraštruktúra, technické prvky), výkaz výmer, technická správa, situácie.",
+      "kto_pripravi": "Externý projektant (autorizovaný inžinier) – objedná odd. investícií MsÚ",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 60,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Ak PD pre PZ už existuje, treba len aktualizovať a overiť súlad s PZ; ak nie, ide o kritickú cestu."
+     },
+     {
+      "nazov": "Povolenie na realizáciu projektu (stavebné povolenie / ohlásenie drobnej stavby / vyjadrenie stavebného úradu)",
+      "popis": "Právoplatné povolenie alebo písomné vyjadrenie príslušného orgánu, že proti stavbe nie sú námietky.",
+      "kto_pripravi": "Spoločný stavebný úrad Lipany (alebo iný príslušný stavebný úrad, ak by bol konflikt záujmov) + projektant",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 45,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Pozor na právoplatnosť; vyžaduje vyjadrenia dotknutých orgánov (vody, ŠOP, KPÚ, správcovia sietí)."
+     },
+     {
+      "nazov": "Doklady k vlastníckym/užívacím právam k nehnuteľnostiam (LV, prípadne zmluvy o nájme/vecné bremená)",
+      "popis": "Preukázanie, že mesto môže na dotknutých pozemkoch projekt realizovať a prevádzkovať.",
+      "kto_pripravi": "Referát majetku a správy MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Pozemky súkromníkov/PD/SPF vysporiadať vopred – môže trvať mesiace."
+     },
+     {
+      "nazov": "Rozpočet projektu podľa vzoru výzvy (v členení oprávnené/neoprávnené výdavky) a zdôvodnenie hospodárnosti",
+      "popis": "Rozpočet v eurách s DPH, porovnateľný s COV schváleného PZ; kontrola cien podľa výkazu výmer.",
+      "kto_pripravi": "Rozpočtár projektanta + ekonomický referát MsÚ + projektový manažér",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Ceny od schválenia PZ vzrástli – očakávať potrebu financovať nárast z vlastných zdrojov."
+     },
+     {
+      "nazov": "Vyjadrenia a stanoviská dotknutých orgánov (ochrana prírody, vodné hospodárstvo/správca toku, KPÚ, OÚ životného prostredia, prípadne EIA zisťovacie konanie)",
+      "popis": "Stanoviská k realizácii opatrení, ich súladu so zákonmi o vodách a ochrane prírody.",
+      "kto_pripravi": "Projektant + referát životného prostredia MsÚ",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 30,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Hydrologické/odborné posúdenie účinnosti opatrení a výpočet ukazovateľov (m³ zadržanej vody, plocha opatrení)",
+      "popis": "Podklad na naplnenie merateľných ukazovateľov výzvy a opis prínosu pre adaptáciu na zmenu klímy / protipovodňovú ochranu.",
+      "kto_pripravi": "Externý hydrológ/odborník na vodné hospodárstvo",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 15,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Môže byť súčasťou PD – overiť požiadavku výzvy."
+     },
+     {
+      "nazov": "Uznesenie mestského zastupiteľstva – schválenie zámeru, podania ŽoNFP a zabezpečenia spolufinancovania",
+      "popis": "MZ schvaľuje podanie, výšku vlastných zdrojov (typicky 5 % COV) a zabezpečenie financovania nárastu cien a neoprávnených výdavkov.",
+      "kto_pripravi": "Primátor, ekonomický referát, prednosta MsÚ",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 14,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní od 25. 11. 2026 – zahrnúť spolufinancovanie do rozpočtu 2027."
+     },
+     {
+      "nazov": "Doklad o štatutárnom orgáne a oprávnení konať (osvedčenie o zvolení primátora, splnomocnenie)",
+      "popis": "Podľa profilu mesta: štatutár Ing. Vladimír Jánošík, primátor mesta; údaje vždy overiť podľa aktuálneho zloženia vedenia.",
+      "kto_pripravi": "Matrika/sekretariát MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 2,
+      "pravdepodobne_mame": "áno"
+     },
+     {
+      "nazov": "Čestné vyhlásenia a povinné formuláre ŽoNFP (súhrnné čestné vyhlásenie, prístup k informáciám, nepodliehanie vrátenia pomoci, DNSH/klimatické overenie odolnosti)",
+      "popis": "Štandardné prílohy ŽoNFP v ITMS21+ – presný zoznam podľa formulára a príloh výzvy.",
+      "kto_pripravi": "Projektový manažér + právnik MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Doklad o súlade s PHRSR a územným plánom",
+      "popis": "Preukázanie súladu projektu so strategickými dokumentmi mesta (platný PHRSR) a s územným plánom (v procese zmien).",
+      "kto_pripravi": "Referát výstavby a rozvoja MsÚ",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 7,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Program rozvoja mesta 2016–2023 je po platnosti – overiť, či je schválený nový PHRSR."
+     },
+     {
+      "nazov": "Opis projektu a ukazovatele (časť 7 ŽoNFP), harmonogram, analýza rizík",
+      "popis": "Texty do ITMS21+ – využiť predpripravené podklady nižšie.",
+      "kto_pripravi": "Projektový manažér (interný/externá agentúra – doplniť)",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "nie"
+     }
+    ],
+    "ulohy": [
+     {
+      "uloha": "Overiť na technickom sekretariáte RP PSK a na MŽP SR: platnosť uznesenia RP PSK k PZ Lipany, schválené COV, či ŽoNFP už nebola podaná, lehotu na podanie, zostatok alokácie a aktuálne znenie výzvy (usmernenia č. 1–3 a prípadné ďalšie)",
+      "zodpovedny": "Primátor / projektový manažér mesta",
+      "dni_pred_terminom": 70,
+      "poznamka": "Prvý a rozhodujúci krok – bez platného PZ mesto žiadať nemôže.",
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Stiahnuť a prečítať kompletnú výzvu v znení usmernení, zoznam príloh a príručku pre žiadateľa (ITMS21+, minzp.sk/program-slovensko/vyzvy.html); vyhotoviť kontrolný zoznam príloh",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 68,
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Zistiť stav PD, povolenia a majetkovoprávnych vzťahov k pozemkom PZ; urobiť zoznam chýbajúcich podkladov",
+      "zodpovedny": "Referát investícií a majetku MsÚ",
+      "dni_pred_terminom": 65,
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Objednať/aktualizovať projektovú dokumentáciu a výkaz výmer (verejné obstarávanie projektanta, ak PD chýba)",
+      "zodpovedny": "Referát investícií, externý projektant",
+      "dni_pred_terminom": 60,
+      "poznamka": "Kritická cesta.",
+      "termin": "2026-12-11",
+      "po_termine": false
+     },
+     {
+      "uloha": "Požiadať o vyjadrenia dotknutých orgánov a správcov sietí; zahájiť povoľovacie konanie",
+      "zodpovedny": "Projektant + Spoločný stavebný úrad",
+      "dni_pred_terminom": 45,
+      "termin": "2026-12-26",
+      "po_termine": false
+     },
+     {
+      "uloha": "Vysporiadať prípadné pozemky a nájmy; získať LV",
+      "zodpovedny": "Referát majetku",
+      "dni_pred_terminom": 40,
+      "termin": "2026-12-31",
+      "po_termine": false
+     },
+     {
+      "uloha": "Spracovať hydrologické/odborné posúdenie a ukazovatele",
+      "zodpovedny": "Externý odborník",
+      "dni_pred_terminom": 35,
+      "termin": "2027-01-05",
+      "po_termine": false
+     },
+     {
+      "uloha": "Aktualizovať rozpočet projektu a prepočítať COV oproti PZ; vyhodnotiť potrebu vlastných zdrojov",
+      "zodpovedny": "Ekonomický referát + rozpočtár",
+      "dni_pred_terminom": 25,
+      "termin": "2027-01-15",
+      "po_termine": false
+     },
+     {
+      "uloha": "Schváliť v mestskom zastupiteľstve podanie ŽoNFP a spolufinancovanie",
+      "zodpovedny": "Primátor, MZ",
+      "dni_pred_terminom": 21,
+      "poznamka": "Zosúladiť s rozpočtom 2027 a harmonogramom MZ.",
+      "termin": "2027-01-19",
+      "po_termine": false
+     },
+     {
+      "uloha": "Pripraviť texty ŽoNFP v ITMS21+ (opis, ukazovatele, harmonogram, riziká), zistiť prístupy a elektronický podpis",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 14,
+      "termin": "2027-01-26",
+      "po_termine": false
+     },
+     {
+      "uloha": "Zhromaždiť čestné vyhlásenia, doklady o štatutárovi, právoplatné povolenie a nahrať prílohy do ITMS21+",
+      "zodpovedny": "Projektový manažér + sekretariát MsÚ",
+      "dni_pred_terminom": 7,
+      "termin": "2027-02-02",
+      "po_termine": false
+     },
+     {
+      "uloha": "Interná kontrola súladu s kritériami (PZ vs. ŽoNFP vs. PD vs. rozpočet), konzultácia s regionálnym centrom MIRRI / technickým sekretariátom RP PSK",
+      "zodpovedny": "Projektový manažér, prednosta MsÚ",
+      "dni_pred_terminom": 4,
+      "termin": "2027-02-05",
+      "po_termine": false
+     },
+     {
+      "uloha": "Podpis štatutára kvalifikovaným elektronickým podpisom a podanie ŽoNFP cez ITMS21+",
+      "zodpovedny": "Primátor Ing. Vladimír Jánošík (podľa profilu mesta)",
+      "dni_pred_terminom": 1,
+      "termin": "2027-02-08",
+      "po_termine": false
+     }
+    ],
+    "predpripravene": {
+     "nazov_projektu": "Vodozádržné opatrenia v meste Lipany (názov zosúladiť s uznesením Rady partnerstva PSK)",
+     "popis_projektu": "Projekt rieši zadržiavanie zrážkových vôd a zmiernenie dopadov sucha a prívalových dažďov v zastavanom území mesta Lipany. Opatrenia budú realizované mimo vodných tokov na pozemkoch vo vlastníctve mesta [doplniť lokality a parcely podľa schváleného PZ – napr. verejné priestranstvá, areály škôl a škôlok, odvodnenie komunikácií]. Navrhované sú prírode blízke riešenia a zelená infraštruktúra (vsakovacie pásy a dažďové záhrady, vegetačné plochy, zachytávanie a využitie dažďovej vody, retenčné prvky), v prípade potreby doplnené technickými opatreniami (záchytné priekopy, vsakovacie objekty) [doplniť podľa PD]. Cieľom je znížiť povrchový odtok do kanalizácie a Lipianskeho potoka, zvýšiť retenčnú a vsakovaciu schopnosť územia, znížiť riziko lokálnych záplav a prehrievanie sídla. Projekt dopĺňa už realizovanú protipovodňovú úpravu Lipianskeho potoka a podporuje priority mesta v oblasti životného prostredia. Merateľné výstupy: objem zadržanej vody [m³], plocha opatrení [m²], počet realizovaných prvkov [doplniť]. Realizácia: [doplniť harmonogram], celkové oprávnené výdavky [doplniť podľa PZ].",
+     "sulad_so_strategiami": "Program Slovensko 2021–2027, priorita 2P2 Životné prostredie, špecifický cieľ RSO2.4, opatrenie 2.4.1; Integrovaná územná stratégia PSK 2021–2027 (SPR Šariš); Stratégia adaptácie SR na zmenu klímy; Plán rozvoja NRO Sabinov (2022, dodatok 2024); PHRSR mesta Lipany [overiť, či je platný dokument po roku 2023]; územný plán mesta Lipany.",
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379; DIČ 2020711572; štatutár: Ing. Vladimír Jánošík, primátor mesta (údaje z profilu mesta – pred podaním overiť).",
+     "zdovodnenie_potreby": "Lipany ležia v údolí Torysy a v okrese Sabinov, ktorý je najmenej rozvinutým okresom; mesto sa dlhodobo potýka s rizikom povodní (potrebná protipovodňová úprava Lipianskeho potoka) a prívalových zrážok. Rozsiahle spevnené plochy a nedostatok vsakovacích prvkov zvyšujú odtok, zaťažujú kanalizáciu a zhoršujú mikroklímu mesta. Obmedzený rozpočet mesta a potreba investícií do iných verejných služieb bez podpory z EFRR nedovoľujú opatrenia realizovať. Vodozádržné opatrenia chránia obyvateľov a majetok, zlepšujú kvalitu verejných priestranstiev a podporujú prispôsobenie sa zmene klímy; prínosy pocítia aj obyvatelia lokality Za traťou [doplniť, ak sa opatrenia dotknú lokality]."
+    },
+    "napady_projektov": [
+     {
+      "nazov": "Dažďové záhrady a vsakovanie v areáloch ZŠ Hviezdoslavova, ZŠ Komenského a MŠ",
+      "popis": "Odpojenie striech od kanalizácie, zachytávanie dažďovej vody na polievanie zelene, vsakovacie pásy, zelené plochy; môže ísť do rozsahu PZ, ak je to v schválenom PZ.",
+      "ziadatel": "Mesto Lipany (vlastník areálov)",
+      "vazba_na_profil": "Mesto je zriaďovateľom škôl; fotovoltika/zateplenie budov – synergie pri komplexnej obnove areálov."
+     },
+     {
+      "nazov": "Retenčné a vsakovacie prvky na námestí, pri hokejovej hale a v rekreačnej zóne",
+      "popis": "Priepustné povrchy parkovísk, retenčné priekopy, zelená infraštruktúra pri verejných priestranstvách.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Rekreačná zóna Lipany, hokejová hala, cestovný ruch (priority primátora)."
+     },
+     {
+      "nazov": "Odvodnenie a vodozádržné opatrenia v lokalite Za traťou",
+      "popis": "Zlepšenie odvodnenia a zelené prvky pri komunitnom centre a nájomných bytoch; sociálny a environmentálny prínos pre MRK.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "MRK Za traťou; synergie s výzvami ÚSVRK."
+     },
+     {
+      "nazov": "Vodozádržné opatrenia vo vlastných areáloch PSK (Gymnázium Komenského 13)",
+      "popis": "Odporúčanie PSK na vlastný PZ IÚI.",
+      "ziadatel": "Prešovský samosprávny kraj",
+      "vazba_na_profil": "Zariadenia PSK v Lipanoch."
+     }
+    ],
+    "overit": [
+     "Platnosť uznesenia Rady partnerstva PSK k PZ mesta Lipany (názov, COV, dátum schválenia, lehota na podanie ŽoNFP – niektoré uznesenia 6 mesiacov) a či už ŽoNFP nebola podaná",
+     "Presný názov, rozsah a lokalizácia schváleného PZ – z dostupného úryvku uznesenia je zrejmé len že ide o vodozádržné opatrenia so žiadateľom mesto Lipany; v tom istom uznesení je aj PZ Autocamping Lipany (iná výzva)",
+     "Aktuálne znenie výzvy po usmerneniach č. 1–3 (25.11.2024, 14.1.2025, 13.6.2025) a prípadných ďalších – zoznam povinných príloh, kritériá, min./max. NFP, spôsob a lehota podania",
+     "Zostatok alokácie pre SPR Šariš / PSK a to, či je výzva stále otvorená (v Mape partnerstva je stav „Vyhlásená“ a ukončenie neuvedené)",
+     "Percento vlastných zdrojov (5 % vs. iné) a či COV po znížení o 10 % (RP PSK) nezasiahlo Lipany",
+     "Stav PD, stavebného povolenia a vlastníctva pozemkov",
+     "Platný PHRSR mesta po roku 2023",
+     "Kto v meste vedie prípravu projektov (interný PM/externá agentúra) – v profile chýba",
+     "Mapa partnerstva neuvádza žiadateľov, program ani rozpočet výzvy – údaje o oprávnených žiadateľoch (územná samospráva, cirkvi, ostatné subjekty) overiť v texte výzvy"
+    ],
+    "istota": "stredná",
+    "istota_dovod": "Existencia výzvy, jej cieľ a typ (ITI, priebežná) sú overené z viacerých zdrojov a dokumentov RP PSK potvrdzujú schválený PZ mesta Lipany. Nepodarilo sa však získať úplné znenie výzvy – presný zoznam príloh, min./max. NFP, alokáciu a lehotu nemožno overiť, a stav/platnosť PZ Lipany a prípadné už podanie ŽoNFP sú neznáme.",
+    "zdroje": [
+     {
+      "nazov": "Mapa partnerstva – detail výzvy",
+      "url": "https://mapapartnerstva.gov.sk/?vyzvy=vodozadrzne-opatrenia-na-adaptaciu-na-zmenu-klimy-v-sidlach-a-krajine-a-alebo-ochranu-pred-povodnami-mimo-vodnych-tokov"
+     },
+     {
+      "nazov": "MŽP SR – výzvy Program Slovensko",
+      "url": "https://minzp.sk/program-slovensko/vyzvy.html"
+     },
+     {
+      "nazov": "Truhlica.sk – zhrnutie výzvy a usmernení č. 1–3",
+      "url": "https://www.truhlica.sk/vyzvy/vodozadrzne-opatrenia-na-adaptaciu-na-zmenu-klimy-v-sidlach-a-krajine-a-alebo-ochranu-pred-povodnami-mimo-vodnych-tokov"
+     },
+     {
+      "nazov": "Rada partnerstva PSK – uznesenie (PZ Lipany, žiadateľ mesto Lipany)",
+      "url": "https://psk.sk/dokument/d05a94f4-8575-4894-a5eb-6cdc92fba44b/stiahnut?force=false"
+     },
+     {
+      "nazov": "Rada partnerstva PSK – uznesenie (zníženie COV, platnosť 6 mesiacov)",
+      "url": "https://psk.sk/dokument/00891d71-775f-46b5-b9ee-e651a995172b/stiahnut?force=false"
+     },
+     {
+      "nazov": "KR SPR Šariš – 19. zasadnutie (28.08.2025)",
+      "url": "https://psk.sk/19-zasadnutie-kr-spr-saris-per-rollam-do-28-08-2025/"
+     },
+     {
+      "nazov": "Archív vyzvaní Sekretariátu RP PSK ku výzvam IÚI",
+      "url": "https://psk.sk/domov/samosprava/rada-partnerstva-psk/archiv-vyzvani-sekretariatu-rp-psk-ku-vyzvam-iui/"
+     },
+     {
+      "nazov": "Mesto Košice – informácia o výzve a alokácii UMR Košice",
+      "url": "https://www.kosice.sk/clanok/vyhlasena-vyzva-iui-na-vodozadrzne-opatrenia-na-zmenu-klimy-opatrenie-2-4-1"
+     },
+     {
+      "nazov": "ITMS21+ – portál výziev (id výzvy podľa Mesta Košice)",
+      "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3539"
+     }
+    ],
+    "itms_api": null,
+    "profil_hash": "650066dbfe37",
+    "planovaci_termin": "2027-02-09",
+    "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
+   }
   },
   {
    "slug": "dostupne-byvanie-v-obciach-z-atlasu-romskych-komunit",
@@ -5572,6 +5943,6 @@
   ],
   "aktivne_psk": 122,
   "relevantne": 17,
-  "nove_analyzy": 3
+  "nove_analyzy": 1
  }
 }

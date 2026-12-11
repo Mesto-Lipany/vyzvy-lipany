@@ -634,79 +634,109 @@
       "uloha": "Stiahnuť plné znenie výzvy PSK-MPSVR-075-2026-DV-EFRR a všetky prílohy (stránka MPSVR – EFRR výzvy, ITMS21+, Mapa partnerstva); overiť oprávnených žiadateľov, termín, alokáciu, výšku NFP, mieru spolufinancovania a zoznam príloh",
       "zodpovedny": "Projektový manažér / vedúci MsÚ",
       "dni_pred_terminom": 88,
-      "poznamka": "Hneď – všetky ďalšie kroky závisia od toho. Dni sú počítané k pracovnému termínu 01. 03. 2027."
+      "poznamka": "Hneď – všetky ďalšie kroky závisia od toho. Dni sú počítané k pracovnému termínu 01. 03. 2027.",
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Konzultácia s MPSVR SR (SO pre CP4) – potvrdenie oprávnenosti mesta, typu výzvy 'vybrané subjekty' a hodnotiacich kôl",
       "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 85
+      "dni_pred_terminom": 85,
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Rozhodnutie primátora o zámere (nová budova vs. rekonštrukcia existujúcej budovy, miesto, kapacita, prevádzkovateľ)",
       "zodpovedny": "Primátor, prednosta MsÚ",
-      "dni_pred_terminom": 80
+      "dni_pred_terminom": 80,
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Zahrnúť spolufinancovanie projektu do rozpočtu mesta na 2027 (a výhľadu) – návrh je v pripomienkovaní",
       "zodpovedny": "Ekonomický odd., primátor",
       "dni_pred_terminom": 80,
-      "poznamka": "Využiť aktuálne schvaľovanie rozpočtu."
+      "poznamka": "Využiť aktuálne schvaľovanie rozpočtu.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Overenie vlastníctva (LV), územného plánu a stavu pripravenosti (existuje PD/SP?)",
       "zodpovedny": "Referát majetku, spoločný stavebný úrad",
-      "dni_pred_terminom": 78
+      "dni_pred_terminom": 78,
+      "termin": "2026-12-13",
+      "po_termine": false
      },
      {
       "uloha": "Objednať projektovú dokumentáciu / aktualizáciu PD a rozpočtu stavby (ak chýba)",
       "zodpovedny": "Mesto – verejné obstarávanie, projektant",
       "dni_pred_terminom": 75,
-      "poznamka": "Ak PD a SP chýbajú, 01. 03. 2027 je nereálny – cieliť na neskoršie podanie pri výzve do vyčerpania alokácie."
+      "poznamka": "Ak PD a SP chýbajú, 01. 03. 2027 je nereálny – cieliť na neskoršie podanie pri výzve do vyčerpania alokácie.",
+      "termin": "2026-12-16",
+      "po_termine": false
      },
      {
       "uloha": "Vypracovať analýzu potreby a dopytu (deti do 3 r., anketa rodičov, zamestnanosť, MRK Za traťou)",
       "zodpovedny": "Projektový manažér, odd. sociálnych vecí",
-      "dni_pred_terminom": 65
+      "dni_pred_terminom": 65,
+      "termin": "2026-12-26",
+      "po_termine": false
      },
      {
       "uloha": "Registrácia/aktualizácia prístupov do ITMS21+ a elektronického podpisu štatutára",
       "zodpovedny": "Projektový manažér, sekretariát",
-      "dni_pred_terminom": 60
+      "dni_pred_terminom": 60,
+      "termin": "2026-12-31",
+      "po_termine": false
      },
      {
       "uloha": "Rozhodnúť o prevádzkovateľovi a zabezpečiť registráciu v registri sociálnych služieb PSK",
       "zodpovedny": "Primátor, odd. sociálnych vecí",
-      "dni_pred_terminom": 50
+      "dni_pred_terminom": 50,
+      "termin": "2027-01-10",
+      "po_termine": false
      },
      {
       "uloha": "Zabezpečiť stavebné povolenie, stanoviská (RÚVZ, HaZZ, ŽP) a energetické hodnotenie",
       "zodpovedny": "Projektant, MsÚ",
-      "dni_pred_terminom": 35
+      "dni_pred_terminom": 35,
+      "termin": "2027-01-25",
+      "po_termine": false
      },
      {
       "uloha": "Schváliť projekt a spolufinancovanie v Mestskom zastupiteľstve (uznesenie)",
       "zodpovedny": "MsZ, primátor",
-      "dni_pred_terminom": 30
+      "dni_pred_terminom": 30,
+      "termin": "2027-01-30",
+      "po_termine": false
      },
      {
       "uloha": "Vypracovať rozpočet projektu a vyplniť formulár ŽoNFP",
       "zodpovedny": "Projektový manažér / externá agentúra",
-      "dni_pred_terminom": 20
+      "dni_pred_terminom": 20,
+      "termin": "2027-02-09",
+      "po_termine": false
      },
      {
       "uloha": "Interná kontrola kompletnosti, čestné vyhlásenia, kontrola príloh voči zoznamu vo výzve",
       "zodpovedny": "Prednosta MsÚ, ekonóm",
-      "dni_pred_terminom": 7
+      "dni_pred_terminom": 7,
+      "termin": "2027-02-22",
+      "po_termine": false
      },
      {
       "uloha": "Podpis štatutárom a odoslanie ŽoNFP cez ITMS21+",
       "zodpovedny": "Primátor, projektový manažér",
-      "dni_pred_terminom": 3
+      "dni_pred_terminom": 3,
+      "termin": "2027-02-26",
+      "po_termine": false
      },
      {
       "uloha": "Rezerva na technické problémy",
       "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 1
+      "dni_pred_terminom": 1,
+      "termin": "2027-02-28",
+      "po_termine": false
      }
     ],
     "napady_projektov": [
@@ -784,7 +814,9 @@
       "url": "https://www.employment.gov.sk/files/slovensky/esf/op-slovensko/vyzvy-dop/vyzva-podpora-deinstitucionalizacie-centier-deti-rodiny.pdf"
      }
     ],
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2027-03-01",
+    "planovaci_termin_zdroj": "najbližšia uzávierka hodnotiaceho kola"
    },
    "analyzovane": "2026-12-11T18:28+00:00"
   },
@@ -1570,83 +1602,113 @@
       "uloha": "Stiahnuť úplný text výzvy GRT01, príručku pre žiadateľa a zoznam príloh zo stránky programu Zelená transformácia; vyžiadať záznam z infoseminára (5. 11. 2026)",
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 85,
-      "poznamka": "Bez nich nie je možné potvrdiť oprávnenosť, prílohy a spolufinancovanie."
+      "poznamka": "Bez nich nie je možné potvrdiť oprávnenosť, prílohy a spolufinancovanie.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Overiť s správcom programu (MIRRI SR) otvorené otázky: oprávnenosť mesta, veľkosť mesta, partnerstvo, DPH, spolufinancovanie, forma Plánu adaptácie a odolnosti, systém podania. Termín na otázky podľa sekundárneho zdroja 25. 2. 2027",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 80,
-      "poznamka": "Otázky poslať čo najskôr, nie až v poslednom týždni."
+      "poznamka": "Otázky poslať čo najskôr, nie až v poslednom týždni.",
+      "termin": "2026-12-16",
+      "po_termine": false
      },
      {
       "uloha": "Rozhodnutie go/no-go: primátor posúdi pomer nákladov a šance (min. 1,5 mil. €, 36 – 42 mesiacov, cca 5 – 8 víťazov SR)",
       "zodpovedny": "Primátor, prednosta MsÚ",
-      "dni_pred_terminom": 75
+      "dni_pred_terminom": 75,
+      "termin": "2026-12-21",
+      "po_termine": false
      },
      {
       "uloha": "Výber budov a areálov do balíka (MsÚ, ZŠ Hviezdoslavova, MŠ, ZŠ Komenského, prípadne komunitné centrum Za traťou) a vyhodnotenie vlastníckych vzťahov",
       "zodpovedny": "Referát výstavby a majetku MsÚ",
-      "dni_pred_terminom": 70
+      "dni_pred_terminom": 70,
+      "termin": "2026-12-26",
+      "po_termine": false
      },
      {
       "uloha": "Zabezpečiť externého spracovateľa žiadosti a odborníka na klimatické riziká (priama objednávka v súlade so zákonom o verejnom obstarávaní / prieskum trhu)",
       "zodpovedny": "Prednosta MsÚ, referát obstarávania",
       "dni_pred_terminom": 68,
-      "poznamka": "Časovo kritické – inak nestihne spracovanie plánu."
+      "poznamka": "Časovo kritické – inak nestihne spracovanie plánu.",
+      "termin": "2026-12-28",
+      "po_termine": false
      },
      {
       "uloha": "Zahrnúť do rozpočtu 2027 prípravné náklady a rezervu na spolufinancovanie (návrh rozpočtu je v pripomienkovaní od 25. 11. 2026)",
       "zodpovedny": "Ekonomický útvar, primátor",
       "dni_pred_terminom": 65,
-      "poznamka": "Overiť termín schvaľovania rozpočtu v MsZ (december 2026)."
+      "poznamka": "Overiť termín schvaľovania rozpočtu v MsZ (december 2026).",
+      "termin": "2026-12-31",
+      "po_termine": false
      },
      {
       "uloha": "Oslovenie partnerov (ZŠ Hviezdoslavova, prípadne PSK/Gymnázium, Technické služby, zahraničný partner) a získanie listov o záujme",
       "zodpovedny": "Primátor, projektový manažér",
-      "dni_pred_terminom": 58
+      "dni_pred_terminom": 58,
+      "termin": "2027-01-07",
+      "po_termine": false
      },
      {
       "uloha": "Zber technických podkladov: LV, projektová dokumentácia, energetické certifikáty, spotreby energií a vody, fotodokumentácia budov a areálov",
       "zodpovedny": "Referát výstavby, riaditelia škôl",
-      "dni_pred_terminom": 55
+      "dni_pred_terminom": 55,
+      "termin": "2027-01-10",
+      "po_termine": false
      },
      {
       "uloha": "Posúdenie klimatických rizík a zraniteľnosti, návrh Plánu adaptácie a odolnosti",
       "zodpovedny": "Externý odborník + referát životného prostredia",
-      "dni_pred_terminom": 35
+      "dni_pred_terminom": 35,
+      "termin": "2027-01-30",
+      "po_termine": false
      },
      {
       "uloha": "Návrh opatrení, harmonogramu a rozpočtu (1,5 – 2,5 mil. €)",
       "zodpovedny": "Externý spracovateľ + ekonomický útvar",
-      "dni_pred_terminom": 28
+      "dni_pred_terminom": 28,
+      "termin": "2027-02-06",
+      "po_termine": false
      },
      {
       "uloha": "Dôvodová správa a uznesenie MsZ o podaní, spolufinancovaní a udržateľnosti (podľa harmonogramu zasadnutí MsZ, prípadne mimoriadne MsZ)",
       "zodpovedny": "Primátor, organizačný referát",
       "dni_pred_terminom": 21,
-      "poznamka": "Overiť, či musí byť uznesenie hotové už pri podaní."
+      "poznamka": "Overiť, či musí byť uznesenie hotové už pri podaní.",
+      "termin": "2027-02-13",
+      "po_termine": false
      },
      {
       "uloha": "Napísať texty žiadosti (popis projektu, odôvodnenie potreby, súlad so strategiami, riziká, udržateľnosť)",
       "zodpovedny": "Projektový manažér / externý spracovateľ",
       "dni_pred_terminom": 18,
-      "poznamka": "Využiť predpripravený text nižšie."
+      "poznamka": "Využiť predpripravený text nižšie.",
+      "termin": "2027-02-16",
+      "po_termine": false
      },
      {
       "uloha": "Zozbierať čestné vyhlásenia, potvrdenia a podpisy štatutára a partnerov",
       "zodpovedny": "Ekonomický útvar, sekretariát primátora",
-      "dni_pred_terminom": 10
+      "dni_pred_terminom": 10,
+      "termin": "2027-02-24",
+      "po_termine": false
      },
      {
       "uloha": "Interná kontrola kompletnosti, rozpočtu a súladu s výzvou; kontrola prístupov do podávacieho systému a platnosti elektronického podpisu",
       "zodpovedny": "Prednosta MsÚ, projektový manažér",
-      "dni_pred_terminom": 6
+      "dni_pred_terminom": 6,
+      "termin": "2027-02-28",
+      "po_termine": false
      },
      {
       "uloha": "Podanie žiadosti – najneskôr v piatok 5. 3. 2027 (uzávierka pripadá na sobotu 6. 3. 2027)",
       "zodpovedny": "Primátor (štatutár) / poverená osoba",
       "dni_pred_terminom": 1,
-      "poznamka": "Uchovať potvrdenie o podaní."
+      "poznamka": "Uchovať potvrdenie o podaní.",
+      "termin": "2027-03-05",
+      "po_termine": false
      }
     ],
     "napady_projektov": [
@@ -1704,7 +1766,9 @@
     "istota": "stredná",
     "istota_dovod": "Základné parametre (vyhlasovateľ, zdroj, výška grantu 1,5 – 2,5 mil. €, alokácia, trvanie, uzávierka 6. 3. 2027) sa zhodujú vo viacerých zdrojoch. Oficiálny text výzvy, zoznam príloh, spolufinancovanie, kritériá a oprávnenosť mesta Lipany sa mi nepodarilo overiť. Tieto časti vychádzajú z agregátorov a z typických podmienok, preto je istota stredná.",
     "zdroje": [],
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2027-03-06",
+    "planovaci_termin_zdroj": "termín podania"
    },
    "analyzovane": "2026-12-11T18:28+00:00"
   },
@@ -2326,59 +2390,81 @@
       "uloha": "Stiahnuť plné znenie výzvy a príručku z ITMS21+ / Mapy partnerstva a zistiť: oprávnení žiadatelia, oprávnené územie (zoznam obcí/aglomerácií), oprávnené aktivity, či sú vodozádržné opatrenia otvorené aj pre obce nad 2 000 obyv.",
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 75,
-      "poznamka": "Rozhodujúci krok – 1 pracovný deň. Bez tohto nepokračovať."
+      "poznamka": "Rozhodujúci krok – 1 pracovný deň. Bez tohto nepokračovať.",
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Telefonicky/písomne overiť na PSK (Kancelária Rady partnerstva) a u VVS a.s. Košice: zaradenie Lipán do SPR/UMR, existencia alokácie pre mesto, zoznam prioritných zámerov",
       "zodpovedny": "Projektový manažér, primátor",
-      "dni_pred_terminom": 74
+      "dni_pred_terminom": 74,
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Go/No-go rozhodnutie: ak mesto nie je oprávnené, nepodávať a len odporučiť výzvu susedným obciam (Dubovica, Kamenica, Ďačov) a ZOHT",
       "zodpovedny": "Primátor Ing. Vladimír Jánošík",
       "dni_pred_terminom": 70,
-      "poznamka": "Pravdepodobný výsledok: NO-GO pre mesto."
+      "poznamka": "Pravdepodobný výsledok: NO-GO pre mesto.",
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "(Len pri GO) Vybrať lokality pre vodozádržné opatrenia a spracovať projektový zámer pre Radu partnerstva PSK",
       "zodpovedny": "Projektový manažér, odd. výstavby a ŽP",
-      "dni_pred_terminom": 60
+      "dni_pred_terminom": 60,
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "(Len pri GO) Objednať projektovú dokumentáciu a výkaz výmer",
       "zodpovedny": "Primátor / referát verejného obstarávania",
       "dni_pred_terminom": 55,
-      "poznamka": "Zákazka na PD – verejné obstarávanie 3–6 týždňov."
-     },
-     {
-      "uloha": "(Len pri GO) Doložiť majetkovoprávne vzťahy a získať stavebné povolenie, stanoviská dotknutých orgánov",
-      "zodpovedny": "Spoločný stavebný úrad, referát majetku",
-      "dni_pred_terminom": 30
+      "poznamka": "Zákazka na PD – verejné obstarávanie 3–6 týždňov.",
+      "termin": "2026-12-16",
+      "po_termine": false
      },
      {
       "uloha": "(Len pri GO) Overiť súlad s PHRSR; ak je Program rozvoja 2016–2023 neplatný, pripraviť/schváliť nový alebo aktualizáciu",
       "zodpovedny": "Projektový manažér, MsZ",
-      "dni_pred_terminom": 40
+      "dni_pred_terminom": 40,
+      "termin": "2026-12-31",
+      "po_termine": false
+     },
+     {
+      "uloha": "(Len pri GO) Doložiť majetkovoprávne vzťahy a získať stavebné povolenie, stanoviská dotknutých orgánov",
+      "zodpovedny": "Spoločný stavebný úrad, referát majetku",
+      "dni_pred_terminom": 30,
+      "termin": "2027-01-10",
+      "po_termine": false
      },
      {
       "uloha": "(Len pri GO) Ekonomické podklady: účtovná závierka/čestné vyhlásenie, formulár finančnej situácie",
       "zodpovedny": "Ekonomické oddelenie MsÚ",
-      "dni_pred_terminom": 14
+      "dni_pred_terminom": 14,
+      "termin": "2027-01-26",
+      "po_termine": false
      },
      {
       "uloha": "(Len pri GO) Uznesenie MsZ o schválení projektu a financovaní",
       "zodpovedny": "Primátor, MsZ",
-      "dni_pred_terminom": 14
+      "dni_pred_terminom": 14,
+      "termin": "2027-01-26",
+      "po_termine": false
      },
      {
       "uloha": "(Len pri GO) Vyplniť ŽoNFP v ITMS21+, rozpočet XLS, opis projektu, nahrať prílohy",
       "zodpovedny": "Projektový manažér / externá agentúra",
-      "dni_pred_terminom": 7
+      "dni_pred_terminom": 7,
+      "termin": "2027-02-02",
+      "po_termine": false
      },
      {
       "uloha": "(Len pri GO) Podpis štatutárom (kvalifikovaný elektronický podpis/ÚPVS) a podanie cez ITMS21+",
       "zodpovedny": "Primátor",
-      "dni_pred_terminom": 1
+      "dni_pred_terminom": 1,
+      "termin": "2027-02-08",
+      "po_termine": false
      }
     ],
     "predpripravene": {
@@ -2467,7 +2553,9 @@
      }
     ],
     "uzavierky": [],
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2027-02-09",
+    "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    },
    "analyzovane": "2026-12-11T18:28+00:00"
   },
@@ -3997,52 +4085,72 @@
       "uloha": "Overiť na ÚSVRK, či sa plánuje opätovné otvorenie alebo nová obdobná výzva (e-mail/telefón na sprostredkovateľský orgán, sledovať romovia.vlada.gov.sk a Mapu partnerstva)",
       "zodpovedny": "Primátor / projektový manažér mesta",
       "dni_pred_terminom": 120,
-      "poznamka": "Dni sú počítané voči hypotetickému termínu novej výzvy – dnes termín neexistuje."
+      "poznamka": "Dni sú počítané voči hypotetickému termínu novej výzvy – dnes termín neexistuje.",
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Overiť, či je Lipany v Atlase rómskych komunít 2019 a či sú zapojené do NP Rozvojové tímy",
       "zodpovedny": "Projektový manažér mesta / komunitný pracovník",
-      "dni_pred_terminom": 120
+      "dni_pred_terminom": 120,
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Stiahnuť ZIP „Kompletná výzva ZŠ MRR 010“ (zmena č. 3/4) a z neho vyčítať zoznam príloh, min./max. NFP, oprávnené výdavky",
       "zodpovedny": "Projektový manažér mesta",
-      "dni_pred_terminom": 110
+      "dni_pred_terminom": 110,
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Zistiť, či mesto v tejto výzve vôbec podávalo; ak nie, zistiť dôvod a či existujú rozpracované dokumenty",
       "zodpovedny": "Prednosta MsÚ",
-      "dni_pred_terminom": 110
+      "dni_pred_terminom": 110,
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Určiť školu a rozsah investície (ZŠ Komenského 113 – kapacita, dvojzmennosť, podiel žiakov z MRK)",
       "zodpovedny": "Primátor, riaditeľ ZŠ, Školský úrad",
-      "dni_pred_terminom": 100
+      "dni_pred_terminom": 100,
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Zadať projektovú dokumentáciu/štúdiu a rozpočet",
       "zodpovedny": "Referát investícií, externý projektant",
-      "dni_pred_terminom": 90
+      "dni_pred_terminom": 90,
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Získať stavebné povolenie/ohlásenie",
       "zodpovedny": "Spoločný stavebný úrad",
-      "dni_pred_terminom": 45
+      "dni_pred_terminom": 45,
+      "termin": "2026-12-26",
+      "po_termine": false
      },
      {
       "uloha": "Schváliť zámer a financovanie v MsZ",
       "zodpovedny": "Primátor, MsZ",
-      "dni_pred_terminom": 30
+      "dni_pred_terminom": 30,
+      "termin": "2027-01-10",
+      "po_termine": false
      },
      {
       "uloha": "Zostaviť ŽoNFP v ITMS21+ a prílohy",
       "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 15
+      "dni_pred_terminom": 15,
+      "termin": "2027-01-25",
+      "po_termine": false
      },
      {
       "uloha": "Interná kontrola a podanie cez ITMS21+",
       "zodpovedny": "Štatutár (kvalifikovaný elektronický podpis/splnomocnenie)",
-      "dni_pred_terminom": 2
+      "dni_pred_terminom": 2,
+      "termin": "2027-02-07",
+      "po_termine": false
      }
     ],
     "predpripravene": {
@@ -4138,7 +4246,9 @@
       "popis": "Presný dátum uzávierky 1. hodnotiaceho kola (posunutá) – nepodarilo sa zistiť"
      }
     ],
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2027-02-09",
+    "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    },
    "analyzovane": "2026-12-11T19:04+00:00",
    "treba_analyzu": false
@@ -4674,7 +4784,380 @@
     "hlavny_ziadatel": "Mesto Lipany ako vlastník a správca verejných priestranstiev a infraštruktúry v sídle (výsadba, zelená infraštruktúra, odvodnenie mimo vodných tokov); ITI kód naznačuje, že žiadateľom môže byť len subjekt zapojený do integrovanej územnej stratégie – overiť",
     "dovod": "Výzva je vyhlásená pre územie PSK (Lipany patria do PSK) a cieli na vodozádržné opatrenia v sídlach, čo zodpovedá potrebám mesta a Lipianskeho potoka. Výzva však nemá uvedených žiadateľov, termín ukončenia ani rozpočet, a kód \"ITI\" znamená, že prístup môže byť obmedzený na územia zapojené do integrovanej územnej stratégie (IÚI/UMR), čo treba overiť.",
     "vylucujuci_dovod": null
-   }
+   },
+   "analyza": {
+    "zhrnutie": "Priebežná (otvorená) výzva MŽP SR (SO pre Program Slovensko, priorita 2P2 Životné prostredie, opatrenie 2.4.1) vyhlásená 7. 8. 2024 v rámci integrovaných územných investícií (IÚI). Podporuje vodozádržné opatrenia v sídlach a krajine mimo vodných tokov: zelená a modrá infraštruktúra, prírode blízke opatrenia, prípadne ich kombinácia s technickými opatreniami (HAP 1 adaptácia na zmenu klímy, HAP 2 protipovodňový účinok). ŽoNFP možno podať iba na základe projektového zámeru (PZ) schváleného Radou partnerstva PSK (Lipany – SPR Šariš). Z dokumentov Rady partnerstva PSK vyplýva, že PZ vodozádržných opatrení so žiadateľom mesto Lipany už bol schválený (uznesenie z cca začiatku 2025). Kľúčové je preto overiť, či PZ ešte platí (niektoré uznesenia RP majú obmedzenú platnosť na 6 mesiacov na podanie ŽoNFP) a či ŽoNFP už nebola podaná. Mesto je teda oprávneným žiadateľom len ak PZ platí.",
+    "kto_ma_podat": "Mesto Lipany (IČO 00327379), v zastúpení primátorom Ing. Vladimírom Jánošíkom, ako hlavný žiadateľ – za vlastné verejné priestranstvá a budovy vo vlastníctve mesta, výlučne v rozsahu projektového zámeru schváleného Radou partnerstva PSK.",
+    "ziadatelia_v_lipanoch": [
+     {
+      "kategoria": "mesto",
+      "subjekt": "Mesto Lipany (vrátane verejných priestranstiev, areálov škôl a MŠ vo vlastníctve mesta)",
+      "rola": "hlavný žiadateľ",
+      "preco": "Rada partnerstva PSK už schválila PZ IÚI vodozádržných opatrení so žiadateľom mesto Lipany (overiť presný názov, COV a platnosť uznesenia). Územie PSK je oprávnené a mesto je územná samospráva."
+     },
+     {
+      "kategoria": "skoly",
+      "subjekt": "ZŠ Hviezdoslavova 1, ZŠ Komenského 113, MŠ (Kpt. Nálepku 7 a 19)",
+      "rola": "partner",
+      "preco": "Areály škôl/škôlok patria mestu; vodozádržné prvky (dažďové záhrady, vsakovanie, zelené strechy, zachytávanie zrážok) môžu byť súčasťou projektu mesta. Samostatne škola podávať nebude – podáva mesto ako vlastník."
+     },
+     {
+      "kategoria": "vuc",
+      "subjekt": "Prešovský samosprávny kraj (areál Gymnázia, Komenského 13, správa ciest II./III. triedy)",
+      "rola": "odporučiť",
+      "preco": "Samosprávny kraj je oprávnený žiadateľ, ale cez vlastný PZ IÚI schválený Radou partnerstva PSK. Mesto môže odporučiť opatrenia v areáli gymnázia alebo pri krajských cestách."
+     },
+     {
+      "kategoria": "cirkev",
+      "subjekt": "Rímskokatolícka farnosť sv. Martina / Gréckokatolícka farnosť",
+      "rola": "odporučiť",
+      "preco": "Cirkvi sú podľa Mapy partnerstva oprávnené (neziskové organizácie), ale tiež len cez PZ IÚI schválený RP PSK; relevantné len ak majú rozsiahlejšie plochy (areály, cintoríny). Nízka priorita."
+     }
+    ],
+    "termin_podania": null,
+    "termin_poznamka": "Priebežná (otvorená) výzva bez pevného termínu uzávierky – ukončenie sa v Mape partnerstva neuvádza (datum_ukoncenia = null), uzavrie sa pravdepodobne vyčerpaním alokácie alebo rozhodnutím vyhlasovateľa. Hodnotiace kolá som nenašiel – ŽoNFP sa hodnotia priebežne po podaní. Reálnym termínom je lehota na podanie ŽoNFP viazaná na uznesenie Rady partnerstva PSK o schválení PZ (v niektorých uzneseniach 6 mesiacov od schválenia; mesto musí overiť svoje). Pri iných mestách PSK sa ŽoNFP podávali v roku 2025 (napr. Liptovský Mikuláš 12. 9. 2025 v inom kraji) a časť PZ mala sklz kvôli doplneniu PD požadovanému KPÚ. Odporúčam stanoviť interný termín podania do 4–6 týždňov po overení stavu PZ.",
+    "uzavierky": [
+     {
+      "datum": "2024-08-07",
+      "popis": "Vyhlásenie výzvy PSK-MZP-021-2024-ITI-EFRR (MŽP SR, Program Slovensko, opatrenie 2.4.1)"
+     },
+     {
+      "datum": "2024-11-25",
+      "popis": "Usmernenie č. 1 k výzve"
+     },
+     {
+      "datum": "2024-12-06",
+      "popis": "Sekretariát RP PSK – informácia o možnosti predkladať projektové námety do výzvy"
+     },
+     {
+      "datum": "2025-01-14",
+      "popis": "Usmernenie č. 2 k výzve"
+     },
+     {
+      "datum": "2025-06-13",
+      "popis": "Usmernenie č. 3 k výzve"
+     },
+     {
+      "datum": "2025-08-28",
+      "popis": "19. zasadnutie KR SPR Šariš (per rollam) – vyhodnotenie PZ vo vyhlásených výzvach ITI vrátane 2.4.1"
+     },
+     {
+      "datum": null,
+      "popis": "Ukončenie výzvy: neuvedené (priebežná výzva) – overiť u MŽP SR/ technického sekretariátu RP PSK"
+     }
+    ],
+    "alokacia": "Presná alokácia pre SPR Šariš / Lipany nebola v dostupných zdrojoch jednoznačne overená. Fragment dokumentu RP PSK uvádza pri opatrení 2.4.1 sumu 2 545 112,90 € (nie je jasné, či ide o alokáciu IÚI PSK alebo jej časť) – overiť. Pre porovnanie: UMR Košice má 7 548 387 € (zdroj EÚ). Alokácia sa čerpá už schválenými PZ, takže voľný zostatok môže byť minimálny.",
+    "vyska_prispevku": "Min. a max. výška NFP vo výzve nebola v dostupných zdrojoch overená. Pri ITI výzvach je max. NFP zvyčajne stanovená alokáciou pre daný VÚC/UMR a v praxi ju limituje COV schváleného PZ (uznesenie RP PSK schvaľuje PZ do 100 % COV opatrenia alebo do konkrétnej sumy; RP PSK v minulosti niektorým PZ COV znižovala o 10 %). Maximálna oprávnená suma pre Lipany = COV podľa uznesenia RP PSK – overiť.",
+    "spolufinancovanie": "Podľa dokumentov RP PSK pre IÚS PSK (menej rozvinutý región): EFRR 85 % + 15 % spolufinancovanie (štátny rozpočet a vlastné zdroje). Podiel vlastných zdrojov žiadateľa býva zvyčajne 5 % (zvyšných 10 % ŠR) – presné rozdelenie overiť v texte výzvy. Neoprávnené výdavky a prípadné zvýšenie nákladov nad COV znáša mesto. V profile mesta limit spolufinancovania chýba – doplniť.",
+    "sposob_podania": "Elektronicky cez ITMS21+ (portal.itms21.sk) – formulár ŽoNFP s elektronickými prílohami, podpis štatutára cez eID/kvalifikovaný elektronický podpis. Žiadosť sa podáva len k PZ schválenému Radou partnerstva PSK (uznesenie je povinná príloha). Mesto musí mať aktívny prístup do ITMS21+ (štatutár/splnomocnená osoba).",
+    "opravnene_aktivity": [
+     "HAP 1: Vodozádržné opatrenia na adaptáciu na zmenu klímy v sídle a krajine realizované zelenou infraštruktúrou (vrátane modrej) a prírode blízkymi opatreniami, resp. ich kombináciou s technickými opatreniami",
+     "HAP 2: Vodozádržné opatrenia s protipovodňovým účinkom v sídlach a krajine mimo vodných tokov – zelená/modrá infraštruktúra a prírode blízke opatrenia a/alebo technické opatrenia",
+     "Príklady (podľa PZ iných žiadateľov): vsakovacie a retenčné prvky, zachytávanie a využitie dažďovej vody, zadržiavacie nádrže, záchytné priekopy, dažďové záhrady, zelené plochy znižujúce odtok",
+     "Podporné aktivity (riadenie projektu, publicita, projektová príprava) – podľa výzvy, overiť limity"
+    ],
+    "obmedzenia": [
+     "Projekt musí byť v súlade so schváleným PZ IÚI (rozsah aktivít a COV) – zásadné zmeny rozsahu vyžadujú súhlas Rady partnerstva PSK",
+     "Opatrenia nesmú zasahovať do koryta vodných tokov – úpravy Lipianskeho potoka (hotová protipovodňová úprava) sú mimo tejto výzvy",
+     "Povinnosť predložiť právoplatné povolenie/vyjadrenie príslušného orgánu (stavebný úrad) a projektovú dokumentáciu k ŽoNFP",
+     "Mesto musí mať vysporiadané vlastnícke/užívacie vzťahy k dotknutým pozemkom",
+     "Podmienky DNSH a klimatickej odolnosti, udržateľnosť projektu (typicky 5 rokov) – overiť v texte výzvy",
+     "Alokácia je limitovaná a už čiastočne viazaná schválenými PZ",
+     "Prípadná archeologická/pamiatková zóna (KPÚ Prešov vyžadoval doplnenia PD pri iných projektoch)"
+    ],
+    "dokumenty": [
+     {
+      "nazov": "Uznesenie Rady partnerstva PSK o schválení PZ IÚI (a prípadná zmena COV/predĺženie platnosti)",
+      "popis": "Dôkaz, že mesto Lipany je schválený žiadateľ PZ IÚI v opatrení 2.4.1; obsahuje schválené COV a lehotu na predloženie ŽoNFP.",
+      "kto_pripravi": "Primátor / technický sekretariát RP PSK (Úrad PSK) – mesto si vyžiada kópiu a potvrdenie platnosti",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 3,
+      "pravdepodobne_mame": "áno",
+      "poznamka": "Overiť platnosť (niektoré uznesenia mali účinnosť 6 mesiacov) – ak vypršala, treba nové schválenie."
+     },
+     {
+      "nazov": "Projektová dokumentácia stavby overená autorizovanou osobou vrátane výkazu výmer",
+      "popis": "PD pre vodozádržné opatrenia (zelená/modrá infraštruktúra, technické prvky), výkaz výmer, technická správa, situácie.",
+      "kto_pripravi": "Externý projektant (autorizovaný inžinier) – objedná odd. investícií MsÚ",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 60,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Ak PD pre PZ už existuje, treba len aktualizovať a overiť súlad s PZ; ak nie, ide o kritickú cestu."
+     },
+     {
+      "nazov": "Povolenie na realizáciu projektu (stavebné povolenie / ohlásenie drobnej stavby / vyjadrenie stavebného úradu)",
+      "popis": "Právoplatné povolenie alebo písomné vyjadrenie príslušného orgánu, že proti stavbe nie sú námietky.",
+      "kto_pripravi": "Spoločný stavebný úrad Lipany (alebo iný príslušný stavebný úrad, ak by bol konflikt záujmov) + projektant",
+      "narocnost": "vysoká",
+      "odhad_dni_pripravy": 45,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Pozor na právoplatnosť; vyžaduje vyjadrenia dotknutých orgánov (vody, ŠOP, KPÚ, správcovia sietí)."
+     },
+     {
+      "nazov": "Doklady k vlastníckym/užívacím právam k nehnuteľnostiam (LV, prípadne zmluvy o nájme/vecné bremená)",
+      "popis": "Preukázanie, že mesto môže na dotknutých pozemkoch projekt realizovať a prevádzkovať.",
+      "kto_pripravi": "Referát majetku a správy MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Pozemky súkromníkov/PD/SPF vysporiadať vopred – môže trvať mesiace."
+     },
+     {
+      "nazov": "Rozpočet projektu podľa vzoru výzvy (v členení oprávnené/neoprávnené výdavky) a zdôvodnenie hospodárnosti",
+      "popis": "Rozpočet v eurách s DPH, porovnateľný s COV schváleného PZ; kontrola cien podľa výkazu výmer.",
+      "kto_pripravi": "Rozpočtár projektanta + ekonomický referát MsÚ + projektový manažér",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Ceny od schválenia PZ vzrástli – očakávať potrebu financovať nárast z vlastných zdrojov."
+     },
+     {
+      "nazov": "Vyjadrenia a stanoviská dotknutých orgánov (ochrana prírody, vodné hospodárstvo/správca toku, KPÚ, OÚ životného prostredia, prípadne EIA zisťovacie konanie)",
+      "popis": "Stanoviská k realizácii opatrení, ich súladu so zákonmi o vodách a ochrane prírody.",
+      "kto_pripravi": "Projektant + referát životného prostredia MsÚ",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 30,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Hydrologické/odborné posúdenie účinnosti opatrení a výpočet ukazovateľov (m³ zadržanej vody, plocha opatrení)",
+      "popis": "Podklad na naplnenie merateľných ukazovateľov výzvy a opis prínosu pre adaptáciu na zmenu klímy / protipovodňovú ochranu.",
+      "kto_pripravi": "Externý hydrológ/odborník na vodné hospodárstvo",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 15,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Môže byť súčasťou PD – overiť požiadavku výzvy."
+     },
+     {
+      "nazov": "Uznesenie mestského zastupiteľstva – schválenie zámeru, podania ŽoNFP a zabezpečenia spolufinancovania",
+      "popis": "MZ schvaľuje podanie, výšku vlastných zdrojov (typicky 5 % COV) a zabezpečenie financovania nárastu cien a neoprávnených výdavkov.",
+      "kto_pripravi": "Primátor, ekonomický referát, prednosta MsÚ",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 14,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní od 25. 11. 2026 – zahrnúť spolufinancovanie do rozpočtu 2027."
+     },
+     {
+      "nazov": "Doklad o štatutárnom orgáne a oprávnení konať (osvedčenie o zvolení primátora, splnomocnenie)",
+      "popis": "Podľa profilu mesta: štatutár Ing. Vladimír Jánošík, primátor mesta; údaje vždy overiť podľa aktuálneho zloženia vedenia.",
+      "kto_pripravi": "Matrika/sekretariát MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 2,
+      "pravdepodobne_mame": "áno"
+     },
+     {
+      "nazov": "Čestné vyhlásenia a povinné formuláre ŽoNFP (súhrnné čestné vyhlásenie, prístup k informáciám, nepodliehanie vrátenia pomoci, DNSH/klimatické overenie odolnosti)",
+      "popis": "Štandardné prílohy ŽoNFP v ITMS21+ – presný zoznam podľa formulára a príloh výzvy.",
+      "kto_pripravi": "Projektový manažér + právnik MsÚ",
+      "narocnost": "nízka",
+      "odhad_dni_pripravy": 5,
+      "pravdepodobne_mame": "neznáme"
+     },
+     {
+      "nazov": "Doklad o súlade s PHRSR a územným plánom",
+      "popis": "Preukázanie súladu projektu so strategickými dokumentmi mesta (platný PHRSR) a s územným plánom (v procese zmien).",
+      "kto_pripravi": "Referát výstavby a rozvoja MsÚ",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 7,
+      "pravdepodobne_mame": "neznáme",
+      "poznamka": "Program rozvoja mesta 2016–2023 je po platnosti – overiť, či je schválený nový PHRSR."
+     },
+     {
+      "nazov": "Opis projektu a ukazovatele (časť 7 ŽoNFP), harmonogram, analýza rizík",
+      "popis": "Texty do ITMS21+ – využiť predpripravené podklady nižšie.",
+      "kto_pripravi": "Projektový manažér (interný/externá agentúra – doplniť)",
+      "narocnost": "stredná",
+      "odhad_dni_pripravy": 10,
+      "pravdepodobne_mame": "nie"
+     }
+    ],
+    "ulohy": [
+     {
+      "uloha": "Overiť na technickom sekretariáte RP PSK a na MŽP SR: platnosť uznesenia RP PSK k PZ Lipany, schválené COV, či ŽoNFP už nebola podaná, lehotu na podanie, zostatok alokácie a aktuálne znenie výzvy (usmernenia č. 1–3 a prípadné ďalšie)",
+      "zodpovedny": "Primátor / projektový manažér mesta",
+      "dni_pred_terminom": 70,
+      "poznamka": "Prvý a rozhodujúci krok – bez platného PZ mesto žiadať nemôže.",
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Stiahnuť a prečítať kompletnú výzvu v znení usmernení, zoznam príloh a príručku pre žiadateľa (ITMS21+, minzp.sk/program-slovensko/vyzvy.html); vyhotoviť kontrolný zoznam príloh",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 68,
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Zistiť stav PD, povolenia a majetkovoprávnych vzťahov k pozemkom PZ; urobiť zoznam chýbajúcich podkladov",
+      "zodpovedny": "Referát investícií a majetku MsÚ",
+      "dni_pred_terminom": 65,
+      "termin": "2026-12-11",
+      "po_termine": true
+     },
+     {
+      "uloha": "Objednať/aktualizovať projektovú dokumentáciu a výkaz výmer (verejné obstarávanie projektanta, ak PD chýba)",
+      "zodpovedny": "Referát investícií, externý projektant",
+      "dni_pred_terminom": 60,
+      "poznamka": "Kritická cesta.",
+      "termin": "2026-12-11",
+      "po_termine": false
+     },
+     {
+      "uloha": "Požiadať o vyjadrenia dotknutých orgánov a správcov sietí; zahájiť povoľovacie konanie",
+      "zodpovedny": "Projektant + Spoločný stavebný úrad",
+      "dni_pred_terminom": 45,
+      "termin": "2026-12-26",
+      "po_termine": false
+     },
+     {
+      "uloha": "Vysporiadať prípadné pozemky a nájmy; získať LV",
+      "zodpovedny": "Referát majetku",
+      "dni_pred_terminom": 40,
+      "termin": "2026-12-31",
+      "po_termine": false
+     },
+     {
+      "uloha": "Spracovať hydrologické/odborné posúdenie a ukazovatele",
+      "zodpovedny": "Externý odborník",
+      "dni_pred_terminom": 35,
+      "termin": "2027-01-05",
+      "po_termine": false
+     },
+     {
+      "uloha": "Aktualizovať rozpočet projektu a prepočítať COV oproti PZ; vyhodnotiť potrebu vlastných zdrojov",
+      "zodpovedny": "Ekonomický referát + rozpočtár",
+      "dni_pred_terminom": 25,
+      "termin": "2027-01-15",
+      "po_termine": false
+     },
+     {
+      "uloha": "Schváliť v mestskom zastupiteľstve podanie ŽoNFP a spolufinancovanie",
+      "zodpovedny": "Primátor, MZ",
+      "dni_pred_terminom": 21,
+      "poznamka": "Zosúladiť s rozpočtom 2027 a harmonogramom MZ.",
+      "termin": "2027-01-19",
+      "po_termine": false
+     },
+     {
+      "uloha": "Pripraviť texty ŽoNFP v ITMS21+ (opis, ukazovatele, harmonogram, riziká), zistiť prístupy a elektronický podpis",
+      "zodpovedny": "Projektový manažér",
+      "dni_pred_terminom": 14,
+      "termin": "2027-01-26",
+      "po_termine": false
+     },
+     {
+      "uloha": "Zhromaždiť čestné vyhlásenia, doklady o štatutárovi, právoplatné povolenie a nahrať prílohy do ITMS21+",
+      "zodpovedny": "Projektový manažér + sekretariát MsÚ",
+      "dni_pred_terminom": 7,
+      "termin": "2027-02-02",
+      "po_termine": false
+     },
+     {
+      "uloha": "Interná kontrola súladu s kritériami (PZ vs. ŽoNFP vs. PD vs. rozpočet), konzultácia s regionálnym centrom MIRRI / technickým sekretariátom RP PSK",
+      "zodpovedny": "Projektový manažér, prednosta MsÚ",
+      "dni_pred_terminom": 4,
+      "termin": "2027-02-05",
+      "po_termine": false
+     },
+     {
+      "uloha": "Podpis štatutára kvalifikovaným elektronickým podpisom a podanie ŽoNFP cez ITMS21+",
+      "zodpovedny": "Primátor Ing. Vladimír Jánošík (podľa profilu mesta)",
+      "dni_pred_terminom": 1,
+      "termin": "2027-02-08",
+      "po_termine": false
+     }
+    ],
+    "predpripravene": {
+     "nazov_projektu": "Vodozádržné opatrenia v meste Lipany (názov zosúladiť s uznesením Rady partnerstva PSK)",
+     "popis_projektu": "Projekt rieši zadržiavanie zrážkových vôd a zmiernenie dopadov sucha a prívalových dažďov v zastavanom území mesta Lipany. Opatrenia budú realizované mimo vodných tokov na pozemkoch vo vlastníctve mesta [doplniť lokality a parcely podľa schváleného PZ – napr. verejné priestranstvá, areály škôl a škôlok, odvodnenie komunikácií]. Navrhované sú prírode blízke riešenia a zelená infraštruktúra (vsakovacie pásy a dažďové záhrady, vegetačné plochy, zachytávanie a využitie dažďovej vody, retenčné prvky), v prípade potreby doplnené technickými opatreniami (záchytné priekopy, vsakovacie objekty) [doplniť podľa PD]. Cieľom je znížiť povrchový odtok do kanalizácie a Lipianskeho potoka, zvýšiť retenčnú a vsakovaciu schopnosť územia, znížiť riziko lokálnych záplav a prehrievanie sídla. Projekt dopĺňa už realizovanú protipovodňovú úpravu Lipianskeho potoka a podporuje priority mesta v oblasti životného prostredia. Merateľné výstupy: objem zadržanej vody [m³], plocha opatrení [m²], počet realizovaných prvkov [doplniť]. Realizácia: [doplniť harmonogram], celkové oprávnené výdavky [doplniť podľa PZ].",
+     "sulad_so_strategiami": "Program Slovensko 2021–2027, priorita 2P2 Životné prostredie, špecifický cieľ RSO2.4, opatrenie 2.4.1; Integrovaná územná stratégia PSK 2021–2027 (SPR Šariš); Stratégia adaptácie SR na zmenu klímy; Plán rozvoja NRO Sabinov (2022, dodatok 2024); PHRSR mesta Lipany [overiť, či je platný dokument po roku 2023]; územný plán mesta Lipany.",
+     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379; DIČ 2020711572; štatutár: Ing. Vladimír Jánošík, primátor mesta (údaje z profilu mesta – pred podaním overiť).",
+     "zdovodnenie_potreby": "Lipany ležia v údolí Torysy a v okrese Sabinov, ktorý je najmenej rozvinutým okresom; mesto sa dlhodobo potýka s rizikom povodní (potrebná protipovodňová úprava Lipianskeho potoka) a prívalových zrážok. Rozsiahle spevnené plochy a nedostatok vsakovacích prvkov zvyšujú odtok, zaťažujú kanalizáciu a zhoršujú mikroklímu mesta. Obmedzený rozpočet mesta a potreba investícií do iných verejných služieb bez podpory z EFRR nedovoľujú opatrenia realizovať. Vodozádržné opatrenia chránia obyvateľov a majetok, zlepšujú kvalitu verejných priestranstiev a podporujú prispôsobenie sa zmene klímy; prínosy pocítia aj obyvatelia lokality Za traťou [doplniť, ak sa opatrenia dotknú lokality]."
+    },
+    "napady_projektov": [
+     {
+      "nazov": "Dažďové záhrady a vsakovanie v areáloch ZŠ Hviezdoslavova, ZŠ Komenského a MŠ",
+      "popis": "Odpojenie striech od kanalizácie, zachytávanie dažďovej vody na polievanie zelene, vsakovacie pásy, zelené plochy; môže ísť do rozsahu PZ, ak je to v schválenom PZ.",
+      "ziadatel": "Mesto Lipany (vlastník areálov)",
+      "vazba_na_profil": "Mesto je zriaďovateľom škôl; fotovoltika/zateplenie budov – synergie pri komplexnej obnove areálov."
+     },
+     {
+      "nazov": "Retenčné a vsakovacie prvky na námestí, pri hokejovej hale a v rekreačnej zóne",
+      "popis": "Priepustné povrchy parkovísk, retenčné priekopy, zelená infraštruktúra pri verejných priestranstvách.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "Rekreačná zóna Lipany, hokejová hala, cestovný ruch (priority primátora)."
+     },
+     {
+      "nazov": "Odvodnenie a vodozádržné opatrenia v lokalite Za traťou",
+      "popis": "Zlepšenie odvodnenia a zelené prvky pri komunitnom centre a nájomných bytoch; sociálny a environmentálny prínos pre MRK.",
+      "ziadatel": "Mesto Lipany",
+      "vazba_na_profil": "MRK Za traťou; synergie s výzvami ÚSVRK."
+     },
+     {
+      "nazov": "Vodozádržné opatrenia vo vlastných areáloch PSK (Gymnázium Komenského 13)",
+      "popis": "Odporúčanie PSK na vlastný PZ IÚI.",
+      "ziadatel": "Prešovský samosprávny kraj",
+      "vazba_na_profil": "Zariadenia PSK v Lipanoch."
+     }
+    ],
+    "overit": [
+     "Platnosť uznesenia Rady partnerstva PSK k PZ mesta Lipany (názov, COV, dátum schválenia, lehota na podanie ŽoNFP – niektoré uznesenia 6 mesiacov) a či už ŽoNFP nebola podaná",
+     "Presný názov, rozsah a lokalizácia schváleného PZ – z dostupného úryvku uznesenia je zrejmé len že ide o vodozádržné opatrenia so žiadateľom mesto Lipany; v tom istom uznesení je aj PZ Autocamping Lipany (iná výzva)",
+     "Aktuálne znenie výzvy po usmerneniach č. 1–3 (25.11.2024, 14.1.2025, 13.6.2025) a prípadných ďalších – zoznam povinných príloh, kritériá, min./max. NFP, spôsob a lehota podania",
+     "Zostatok alokácie pre SPR Šariš / PSK a to, či je výzva stále otvorená (v Mape partnerstva je stav „Vyhlásená“ a ukončenie neuvedené)",
+     "Percento vlastných zdrojov (5 % vs. iné) a či COV po znížení o 10 % (RP PSK) nezasiahlo Lipany",
+     "Stav PD, stavebného povolenia a vlastníctva pozemkov",
+     "Platný PHRSR mesta po roku 2023",
+     "Kto v meste vedie prípravu projektov (interný PM/externá agentúra) – v profile chýba",
+     "Mapa partnerstva neuvádza žiadateľov, program ani rozpočet výzvy – údaje o oprávnených žiadateľoch (územná samospráva, cirkvi, ostatné subjekty) overiť v texte výzvy"
+    ],
+    "istota": "stredná",
+    "istota_dovod": "Existencia výzvy, jej cieľ a typ (ITI, priebežná) sú overené z viacerých zdrojov a dokumentov RP PSK potvrdzujú schválený PZ mesta Lipany. Nepodarilo sa však získať úplné znenie výzvy – presný zoznam príloh, min./max. NFP, alokáciu a lehotu nemožno overiť, a stav/platnosť PZ Lipany a prípadné už podanie ŽoNFP sú neznáme.",
+    "zdroje": [
+     {
+      "nazov": "Mapa partnerstva – detail výzvy",
+      "url": "https://mapapartnerstva.gov.sk/?vyzvy=vodozadrzne-opatrenia-na-adaptaciu-na-zmenu-klimy-v-sidlach-a-krajine-a-alebo-ochranu-pred-povodnami-mimo-vodnych-tokov"
+     },
+     {
+      "nazov": "MŽP SR – výzvy Program Slovensko",
+      "url": "https://minzp.sk/program-slovensko/vyzvy.html"
+     },
+     {
+      "nazov": "Truhlica.sk – zhrnutie výzvy a usmernení č. 1–3",
+      "url": "https://www.truhlica.sk/vyzvy/vodozadrzne-opatrenia-na-adaptaciu-na-zmenu-klimy-v-sidlach-a-krajine-a-alebo-ochranu-pred-povodnami-mimo-vodnych-tokov"
+     },
+     {
+      "nazov": "Rada partnerstva PSK – uznesenie (PZ Lipany, žiadateľ mesto Lipany)",
+      "url": "https://psk.sk/dokument/d05a94f4-8575-4894-a5eb-6cdc92fba44b/stiahnut?force=false"
+     },
+     {
+      "nazov": "Rada partnerstva PSK – uznesenie (zníženie COV, platnosť 6 mesiacov)",
+      "url": "https://psk.sk/dokument/00891d71-775f-46b5-b9ee-e651a995172b/stiahnut?force=false"
+     },
+     {
+      "nazov": "KR SPR Šariš – 19. zasadnutie (28.08.2025)",
+      "url": "https://psk.sk/19-zasadnutie-kr-spr-saris-per-rollam-do-28-08-2025/"
+     },
+     {
+      "nazov": "Archív vyzvaní Sekretariátu RP PSK ku výzvam IÚI",
+      "url": "https://psk.sk/domov/samosprava/rada-partnerstva-psk/archiv-vyzvani-sekretariatu-rp-psk-ku-vyzvam-iui/"
+     },
+     {
+      "nazov": "Mesto Košice – informácia o výzve a alokácii UMR Košice",
+      "url": "https://www.kosice.sk/clanok/vyhlasena-vyzva-iui-na-vodozadrzne-opatrenia-na-zmenu-klimy-opatrenie-2-4-1"
+     },
+     {
+      "nazov": "ITMS21+ – portál výziev (id výzvy podľa Mesta Košice)",
+      "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3539"
+     }
+    ],
+    "itms_api": null,
+    "profil_hash": "650066dbfe37",
+    "planovaci_termin": "2027-02-09",
+    "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
+   },
+   "analyzovane": "2026-12-11T19:14+00:00",
+   "treba_analyzu": false
   },
   "triedeny-zber-komunalnych-odpadov-v-ramci-integrovanych-uzemnych-investicii": {
    "data": {
@@ -5801,55 +6284,75 @@
       "uloha": "Rozhodnúť, na ktorý projekt sa úver použije (napr. spolufinancovanie MoF 6/2026 na zateplenie MŠ/MsÚ/FV, alebo PD za 0,1 %) a porovnať s bankovým úverom",
       "zodpovedny": "Primátor + prednosta + projektový manažér",
       "dni_pred_terminom": 75,
-      "poznamka": "Termín podania je interný (výzva je otvorená)."
+      "poznamka": "Termín podania je interný (výzva je otvorená).",
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Stiahnuť aktuálnu špecifikáciu (24. 04. 2026) a Usmernenie č. 3, vzory uznesení a stanoviska HK z envirofond.sk/uvery; potvrdiť zoznam príloh e-mailom na uvery@envirofond.sk",
       "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 70
+      "dni_pred_terminom": 70,
+      "termin": "2026-12-11",
+      "po_termine": true
      },
      {
       "uloha": "Vyrátať zadlženosť a schopnosť splácať (limity 60 % a 25 %), návrh splátkového kalendára; zahrnúť do rozpočtu 2027",
       "zodpovedny": "Ekonomický útvar",
       "dni_pred_terminom": 60,
-      "poznamka": "Rozpočet 2027 je v pripomienkovaní od 25. 11. 2026 – využiť."
+      "poznamka": "Rozpočet 2027 je v pripomienkovaní od 25. 11. 2026 – využiť.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Overiť stav PD, stavebného povolenia, energetického auditu pre vybraný projekt; ak chýbajú, objednať (úver na PD 0,1 %)",
       "zodpovedny": "Referent investícií / spoločný stavebný úrad",
-      "dni_pred_terminom": 55
+      "dni_pred_terminom": 55,
+      "termin": "2026-12-16",
+      "po_termine": false
      },
      {
       "uloha": "Pripraviť stanovisko hlavného kontrolóra",
       "zodpovedny": "Hlavný kontrolór",
       "dni_pred_terminom": 35,
-      "poznamka": "Predkladá sa Fondu aj MZ – musí byť pred rokovaním MZ."
+      "poznamka": "Predkladá sa Fondu aj MZ – musí byť pred rokovaním MZ.",
+      "termin": "2027-01-05",
+      "po_termine": false
      },
      {
       "uloha": "Pripraviť materiál na MZ – uznesenie o schválení investície a o schválení úveru",
       "zodpovedny": "Primátor, prednosta, ekonomický útvar",
-      "dni_pred_terminom": 30
+      "dni_pred_terminom": 30,
+      "termin": "2027-01-10",
+      "po_termine": false
      },
      {
       "uloha": "Schváliť obe uznesenia na zasadnutí MZ (zosúladiť s kvórom a termínmi zasadnutí)",
       "zodpovedny": "Mestské zastupiteľstvo",
-      "dni_pred_terminom": 21
+      "dni_pred_terminom": 21,
+      "termin": "2027-01-19",
+      "po_termine": false
      },
      {
       "uloha": "Vyplniť formulár žiadosti, zostaviť kompletné prílohy, vnútorná kontrola úplnosti",
       "zodpovedny": "Projektový manažér + ekonóm",
-      "dni_pred_terminom": 10
+      "dni_pred_terminom": 10,
+      "termin": "2027-01-30",
+      "po_termine": false
      },
      {
       "uloha": "Podpis štatutára (el. podpis podľa zákona o e-Governmente) a podanie žiadosti Envirofondu",
       "zodpovedny": "Primátor",
-      "dni_pred_terminom": 0
+      "dni_pred_terminom": 0,
+      "termin": "2027-02-09",
+      "po_termine": false
      },
      {
       "uloha": "Po podaní: doplnenie na výzvu Fondu, rozhodnutie ministra, podpis zmluvy a blankozmenky, zriadenie zabezpečenia (do 3 mesiacov od zmluvy – overiť), čerpanie podľa Príloh č. 1–4 a záverečný odpočet č. 5",
       "zodpovedny": "Ekonomický útvar + primátor",
       "dni_pred_terminom": -90,
-      "poznamka": "Záporná hodnota = po podaní."
+      "poznamka": "Záporná hodnota = po podaní.",
+      "termin": "2027-02-09",
+      "po_termine": false
      }
     ],
     "predpripravene": {
@@ -5912,7 +6415,9 @@
      }
     ],
     "alokacia": "",
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2027-02-09",
+    "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    },
    "analyzovane": "2026-12-11T19:04+00:00",
    "treba_analyzu": false
@@ -6338,73 +6843,99 @@
       "uloha": "Rozhodnutie primátora, či mesto podporí podanie; oslovenie riaditeľov ZUŠ, ZŠ Hviezdoslavova, ZŠ Komenského, Tília a Gymnázia",
       "zodpovedny": "Primátor Ing. Jánošík / projektový manažér",
       "dni_pred_terminom": 30,
-      "poznamka": "Hneď – do 14. 12."
+      "poznamka": "Hneď – do 14. 12.",
+      "termin": "2026-12-12",
+      "po_termine": false
      },
      {
       "uloha": "Overiť plné znenie 8.2 (ZPPČ 2027 str. 154, text výzvy 5/2027, odporúčania pre podanie žiadosti na fpu.sk), telefonicky/e-mailom FPU: povinné prílohy, výška dotácie, oprávnenosť OZ, čestné vyhlásenie poštou, čas uzávierky",
       "zodpovedný": "Projektový manažér mesta",
       "dni_pred_terminom": 29,
-      "zodpovedny": ""
+      "zodpovedny": "",
+      "termin": "2026-12-13",
+      "po_termine": false
      },
      {
       "uloha": "Výber hlavného žiadateľa (ZUŠ / ZŠ Hviezdoslavova), potvrdenie, že má stabilné tanečné zoskupenie detí a umelecký (nie voľnočasový) charakter",
       "zodpovedny": "Primátor + riaditelia škôl",
-      "dni_pred_terminom": 27
+      "dni_pred_terminom": 27,
+      "termin": "2026-12-15",
+      "po_termine": false
      },
      {
       "uloha": "Registrácia/aktualizácia žiadateľa v registračnom systéme FPU, kontrola de minimis (čerpanie za 3 roky)",
       "zodpovedny": "Ekonómka školy/ZUŠ",
-      "dni_pred_terminom": 26
+      "dni_pred_terminom": 26,
+      "termin": "2026-12-16",
+      "po_termine": false
      },
      {
       "uloha": "Určiť choreografa/umeleckého vedúceho, tému, počet detí, termíny skúšok a premiéry, miesto uvedenia (napr. kultúrny dom)",
       "zodpovedny": "Riaditeľ ZUŠ/školy + vedúci súboru",
-      "dni_pred_terminom": 25
+      "dni_pred_terminom": 25,
+      "termin": "2026-12-17",
+      "po_termine": false
      },
      {
       "uloha": "Zistiť a vysporiadať hudbu a autorské práva (výber skladieb, SOZA/licencie)",
       "zodpovedny": "Choreograf + ekonómka",
-      "dni_pred_terminom": 23
+      "dni_pred_terminom": 23,
+      "termin": "2026-12-19",
+      "po_termine": false
      },
      {
       "uloha": "Návrh rozpočtu a výnosov; potvrdenie spolufinancovania (rozpočtové opatrenie/uznesenie, písomný záväzok primátora)",
       "zodpovedny": "Ekonomický odbor MsÚ + ekonómka školy",
       "dni_pred_terminom": 21,
-      "poznamka": "Dokončiť do 22. 12. pred sviatkami."
+      "poznamka": "Dokončiť do 22. 12. pred sviatkami.",
+      "termin": "2026-12-21",
+      "po_termine": false
      },
      {
       "uloha": "Napísanie dramaturgickej explikácie a inscenačného zámeru (autorsky choreografom, bez generatívnej AI)",
       "zodpovedny": "Choreograf",
       "dni_pred_terminom": 19,
-      "poznamka": "Hotové pred 23. 12."
+      "poznamka": "Hotové pred 23. 12.",
+      "termin": "2026-12-23",
+      "po_termine": false
      },
      {
       "uloha": "Zbierka súhlasov zákonných zástupcov, zoznam účinkujúcich, fotodokumentácia/portfólio",
       "zodpovedny": "Vedúci zoskupenia",
-      "dni_pred_terminom": 19
+      "dni_pred_terminom": 19,
+      "termin": "2026-12-23",
+      "po_termine": false
      },
      {
       "uloha": "Vyplnenie formulára žiadosti v registračnom systéme a nahratie príloh",
       "zodpovedny": "Projektový manažér mesta + riaditeľ školy",
       "dni_pred_terminom": 10,
-      "poznamka": "Prvé týždne januára – po 7. 1. školy znova otvorené."
+      "poznamka": "Prvé týždne januára – po 7. 1. školy znova otvorené.",
+      "termin": "2027-01-01",
+      "po_termine": false
      },
      {
       "uloha": "Interná kontrola (súlad rozpočtu, spolufinancovanie, vylučujúce podmienky, AI vyhlásenie); podpis štatutára; ak treba, odoslanie čestného vyhlásenia poštou v origináli",
       "zodpovedny": "Primátor/riaditeľ + projektový manažér",
       "dni_pred_terminom": 6,
-      "poznamka": "Pošta: odoslať doporučene hneď po podpise."
+      "poznamka": "Pošta: odoslať doporučene hneď po podpise.",
+      "termin": "2027-01-05",
+      "po_termine": false
      },
      {
       "uloha": "Podanie žiadosti v registračnom systéme FPU",
       "zodpovedny": "Štatutár/poverená osoba žiadateľa",
       "dni_pred_terminom": 3,
-      "poznamka": "Nepodávať v posledný deň (11. 1. do 15:00 – overiť)."
+      "poznamka": "Nepodávať v posledný deň (11. 1. do 15:00 – overiť).",
+      "termin": "2027-01-08",
+      "po_termine": false
      },
      {
       "uloha": "Rezerva a overenie, že žiadosť je v stave „podaná“",
       "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 0
+      "dni_pred_terminom": 0,
+      "termin": "2027-01-11",
+      "po_termine": false
      }
     ],
     "predpripravene": {
@@ -6486,7 +7017,9 @@
      }
     ],
     "alokacia": "",
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2027-01-11",
+    "planovaci_termin_zdroj": "termín podania"
    },
    "analyzovane": "2026-12-11T18:52+00:00",
    "treba_analyzu": false
@@ -6835,73 +7368,99 @@
       "uloha": "Rozhodnúť (primátor + vedenie MsÚ), či mesto žiadosť podá, a určiť zodpovednú osobu (projektový manažér) a podujatie, ktoré sa bude podporovať",
       "zodpovedny": "Primátor Ing. Jánošík",
       "dni_pred_terminom": 31,
-      "poznamka": "Dnes 11. 12. 2026."
+      "poznamka": "Dnes 11. 12. 2026.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Stiahnuť a prečítať kompletný text podprogramu 8.7 v ZPPC FPU 2027 (str. cca 167–170) a výzvu č. 5/2027; overiť oprávnených žiadateľov (obec?), povinné prílohy, termíny realizácie, oprávnené výdavky",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 30,
-      "poznamka": "Dodaný text ZPPC končí pred podprogramom 8.7 – podrobnosti treba doplniť z fpu.sk."
+      "poznamka": "Dodaný text ZPPC končí pred podprogramom 8.7 – podrobnosti treba doplniť z fpu.sk.",
+      "termin": "2026-12-12",
+      "po_termine": false
      },
      {
       "uloha": "Registrácia mesta v systéme podpora.fpu.sk (alebo overenie existujúceho konta) a kontrola prístupov",
       "zodpovedny": "Kancelária primátora / projektový manažér",
-      "dni_pred_terminom": 29
+      "dni_pred_terminom": 29,
+      "termin": "2026-12-13",
+      "po_termine": false
      },
      {
       "uloha": "Oslovenie garanta na posudok a dohoda o termíne dodania (do 4. 1. 2027)",
       "zodpovedny": "Projektový manažér + mestská knižnica/galéria",
       "dni_pred_terminom": 28,
-      "poznamka": "Pre 1. ročník podujatia nie je potrebný."
+      "poznamka": "Pre 1. ročník podujatia nie je potrebný.",
+      "termin": "2026-12-14",
+      "po_termine": false
      },
      {
       "uloha": "Dohoda s partnermi (ZŠ, ZUŠ, FS Šarišská Lipa, OZ) o obsahu, termíne a počte detí; zber základných údajov o podujatí (predošlý ročník, účastníci, návštevnosť)",
       "zodpovedny": "Projektový manažér, riaditelia škôl",
-      "dni_pred_terminom": 24
+      "dni_pred_terminom": 24,
+      "termin": "2026-12-18",
+      "po_termine": false
      },
      {
       "uloha": "Overiť zdroje spolufinancovania – zapracovať vlastný vklad (20 %) do rozpočtu mesta 2027 a schváliť MsZ (ak je to potrebné)",
       "zodpovedny": "Ekonóm MsÚ, primátor",
       "dni_pred_terminom": 21,
-      "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní od 25. 11. 2026 – zosúladiť s rokovaním MsZ."
+      "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní od 25. 11. 2026 – zosúladiť s rokovaním MsZ.",
+      "termin": "2026-12-21",
+      "po_termine": false
      },
      {
       "uloha": "Spracovať štatút súťaže (ak je súťaž) a program/harmonogram podujatia",
       "zodpovedny": "Organizátor (knižnica/galéria/ZUŠ) + MsÚ",
-      "dni_pred_terminom": 18
+      "dni_pred_terminom": 18,
+      "termin": "2026-12-24",
+      "po_termine": false
      },
      {
       "uloha": "Vypracovať rozpočet, komentár k výnosom a rozpis zdrojov",
       "zodpovedny": "Ekonóm MsÚ + projektový manažér",
-      "dni_pred_terminom": 14
+      "dni_pred_terminom": 14,
+      "termin": "2026-12-28",
+      "po_termine": false
      },
      {
       "uloha": "Spracovať elektronický formulár žiadosti (popis, zdôvodnenie, ciele, cieľová skupina, publicita) na základe predpripravených textov",
       "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 12
+      "dni_pred_terminom": 12,
+      "termin": "2026-12-30",
+      "po_termine": false
      },
      {
       "uloha": "Získať posudok garanta, vložiť všetky prílohy do systému",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 8,
-      "poznamka": "Vianoce/Nový rok – počítať s nižšou dostupnosťou."
+      "poznamka": "Vianoce/Nový rok – počítať s nižšou dostupnosťou.",
+      "termin": "2027-01-03",
+      "po_termine": false
      },
      {
       "uloha": "Vnútorná kontrola žiadosti proti textu 8.7 (oprávnenosť, výdavky, prílohy, strop de minimis, limity textu) a schválenie primátorom",
       "zodpovedny": "Vedúci MsÚ / primátor",
-      "dni_pred_terminom": 4
+      "dni_pred_terminom": 4,
+      "termin": "2027-01-07",
+      "po_termine": false
      },
      {
       "uloha": "Zaregistrovať a odoslať žiadosť v systéme FPU, vytlačiť potvrdenie o podaní",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 3,
-      "poznamka": "Cieľ: piatok 8. 1. 2027; v posledný deň 11. 1. 2027 systém funguje len do 15:00."
+      "poznamka": "Cieľ: piatok 8. 1. 2027; v posledný deň 11. 1. 2027 systém funguje len do 15:00.",
+      "termin": "2027-01-08",
+      "po_termine": false
      },
      {
       "uloha": "Podpísať potvrdenie o podaní žiadosti a doručiť ho FPU v stanovenej lehote (pošta/osobne)",
       "zodpovedny": "Primátor, sekretariát",
       "dni_pred_terminom": 0,
-      "poznamka": "Presnú lehotu overiť vo výzve."
+      "poznamka": "Presnú lehotu overiť vo výzve.",
+      "termin": "2027-01-11",
+      "po_termine": false
      }
     ],
     "predpripravene": {
@@ -6982,7 +7541,9 @@
      }
     ],
     "alokacia": "",
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2027-01-11",
+    "planovaci_termin_zdroj": "termín podania"
    },
    "analyzovane": "2026-12-11T19:04+00:00",
    "treba_analyzu": false
@@ -7271,79 +7832,105 @@
       "uloha": "Rozhodnutie GO/NO-GO: potvrdiť, či má mesto hotovú PD (vrátane vizualizácie a harmonogramu) pre bezbariérový vstup do kultúrneho zariadenia a či stihne získať odborný posudok do 14. 12.; vybrať objekt (knižnica/galéria/kultúrny dom/Archeopark)",
       "zodpovedny": "Primátor + prednosta/vedúci odd. výstavby",
       "dni_pred_terminom": 4,
-      "poznamka": "Dnes (piatok 11. 12.). Ak PD ani posudok nie sú, zvážiť podanie zámeru len na vytvorenie PD (odpadajú prílohy PD/vizualizácia a fotodokumentácia) alebo presun na ďalšie kolo výzvy v 2027."
+      "poznamka": "Dnes (piatok 11. 12.). Ak PD ani posudok nie sú, zvážiť podanie zámeru len na vytvorenie PD (odpadajú prílohy PD/vizualizácia a fotodokumentácia) alebo presun na ďalšie kolo výzvy v 2027.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Overiť prístup do IS DS (ds.culture.gov.sk) – prihlásenie/registrácia mesta, aktualizovať údaje v profile podľa RPO (názov, štatutár, e-mail, IBAN); overiť platný KEP primátora a funkčnú elektronickú schránku mesta na slovensko.sk",
       "zodpovedny": "Projektový manažér / IT / podateľňa MsÚ",
       "dni_pred_terminom": 4,
-      "poznamka": "Neaktuálne údaje v RPO sú dôvod vyradenia. Registráciu spraviť ihneď."
+      "poznamka": "Neaktuálne údaje v RPO sú dôvod vyradenia. Registráciu spraviť ihneď.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Objednať odborný posudok (nezávislý odborník, max. 3 mesiace starý) a oslovenie projektanta o dodanie PD/vizualizácie/harmonogramu a položkového rozpočtu",
       "zodpovedny": "Vedúci odd. výstavby / projektový manažér",
       "dni_pred_terminom": 4,
-      "poznamka": "Posudok nesmie robiť realizátor ani odborný garant projektu."
+      "poznamka": "Posudok nesmie robiť realizátor ani odborný garant projektu.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Overiť na spoločnom stavebnom úrade, či sa pre zvolenú úpravu vyžaduje povolenie/ohlásenie; ak áno, podať žiadosť o konanie (alebo pri NKP získať vyjadrenie KPÚ Prešov)",
       "zodpovedny": "Spoločný stavebný úrad / odd. výstavby",
       "dni_pred_terminom": 4,
-      "poznamka": "Žiadosť o konanie postačuje, samotný doklad sa dopredkladá do 30 dní od vydania."
+      "poznamka": "Žiadosť o konanie postačuje, samotný doklad sa dopredkladá do 30 dní od vydania.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Výpis z LV a údaje o parcelách/stavbe, doklad o IBAN účte (kompletná zmluva s bankou alebo potvrdenie)",
       "zodpovedny": "Referent majetku + ekonomické odd.",
       "dni_pred_terminom": 3,
-      "poznamka": "Pozor: výpis z účtu nestačí."
+      "poznamka": "Pozor: výpis z účtu nestačí.",
+      "termin": "2026-12-12",
+      "po_termine": false
      },
      {
       "uloha": "Fotodokumentácia (min. 4 fotky) a vyplnenie online dotazníka prístupnosti, stiahnuť PDF",
       "zodpovedny": "Technik MsÚ + referent kultúry",
       "dni_pred_terminom": 3,
-      "poznamka": "Dotazník sa nepodpisuje; PDF nahrať v IS DS do Príloh."
+      "poznamka": "Dotazník sa nepodpisuje; PDF nahrať v IS DS do Príloh.",
+      "termin": "2026-12-12",
+      "po_termine": false
      },
      {
       "uloha": "Dokončiť položkový rozpočet (celkový rozpočet min. 37 500 € pri 30 000 € dotácie; 20 % vlastné zdroje) a súpis stavebných prác ako samostatnú prílohu",
       "zodpovedny": "Projektant/rozpočtár + ekonomické odd.",
       "dni_pred_terminom": 3,
-      "poznamka": "Nezahrnúť neoprávnené položky; položky nad 1 700 € na samostatný riadok; DPH – overiť nárok na odpočet."
+      "poznamka": "Nezahrnúť neoprávnené položky; položky nad 1 700 € na samostatný riadok; DPH – overiť nárok na odpočet.",
+      "termin": "2026-12-12",
+      "po_termine": false
      },
      {
       "uloha": "Vyplniť formulár v IS DS: popis projektu, rozpočet, čestné vyhlásenia, charakteristika žiadateľa a kultúrne aktivity za 12 mesiacov (použiť predpripravené texty), nahrať prílohy",
       "zodpovedny": "Projektový manažér + referent kultúry",
       "dni_pred_terminom": 2,
-      "poznamka": "Pondelok 14. 12. dopoludnia ukončiť."
+      "poznamka": "Pondelok 14. 12. dopoludnia ukončiť.",
+      "termin": "2026-12-13",
+      "po_termine": false
      },
      {
       "uloha": "Interná kontrola kompletnosti podľa zoznamu príloh a rozpočtu; potvrdenie vlastného vkladu mesta (min. 7 500 € pri maximálnom projekte)",
       "zodpovedny": "Prednosta MsÚ + ekonomické odd.",
       "dni_pred_terminom": 2,
-      "poznamka": "Overiť zahrnutie vkladu do návrhu rozpočtu 2027 (v pripomienkovaní)."
+      "poznamka": "Overiť zahrnutie vkladu do návrhu rozpočtu 2027 (v pripomienkovaní).",
+      "termin": "2026-12-13",
+      "po_termine": false
      },
      {
       "uloha": "Zaregistrovať žiadosť v IS DS (nie koncept), stiahnuť PDF, podpísať KEP primátorom",
       "zodpovedny": "Primátor Ing. Vladimír Jánošík / projektový manažér",
       "dni_pred_terminom": 1,
-      "poznamka": "Dokument s vodotlačou 'koncept' sa vyradí."
+      "poznamka": "Dokument s vodotlačou 'koncept' sa vyradí.",
+      "termin": "2026-12-14",
+      "po_termine": false
      },
      {
       "uloha": "Odoslať žiadosť z elektronickej schránky mesta do schránky Ministerstva kultúry SR cez slovensko.sk (všeobecná agenda), predmet 'PROGRAM 2 – podprogram 2.5', jedna žiadosť = jedno podanie; uchovať doručenku",
       "zodpovedny": "Podateľňa/IT MsÚ",
       "dni_pred_terminom": 1,
-      "poznamka": "Cieľ pondelok 14. 12.; rezerva do utorka 15. 12. (uzávierka vrátane). Termín nemožno splniť dodatočne."
+      "poznamka": "Cieľ pondelok 14. 12.; rezerva do utorka 15. 12. (uzávierka vrátane). Termín nemožno splniť dodatočne.",
+      "termin": "2026-12-14",
+      "po_termine": false
      },
      {
       "uloha": "Po podaní: sledovať e-mail kontaktnej osoby (výzva na doplnenie nedostatkov v stanovenej lehote), pripraviť vyhlásenie o štátnej pomoci, pri schválení do 20 dní podpísať Akceptačný formulár KEP",
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 0,
-      "poznamka": "Rozhodnutie najneskôr do 30. 5. 2027."
+      "poznamka": "Rozhodnutie najneskôr do 30. 5. 2027.",
+      "termin": "2026-12-15",
+      "po_termine": false
      },
      {
       "uloha": "Mimo termínu: oslovenie Rímskokatolíckej farnosti sv. Martina a Gréckokatolíckej farnosti na prípravu vlastných žiadostí (PD, súhlas KPÚ, posudok) na budúce výzvy",
       "zodpovedny": "Primátor / referent kultúry",
       "dni_pred_terminom": 0,
-      "poznamka": "Na tento ročník je to časovo nereálne."
+      "poznamka": "Na tento ročník je to časovo nereálne.",
+      "termin": "2026-12-15",
+      "po_termine": false
      }
     ],
     "napady_projektov": [],
@@ -7353,7 +7940,9 @@
     "istota_dovod": "",
     "istota": "nízka",
     "predpripravene": {},
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2026-12-15",
+    "planovaci_termin_zdroj": "termín podania"
    },
    "analyzovane": "2026-12-11T18:52+00:00",
    "treba_analyzu": false
@@ -7556,64 +8145,88 @@
       "uloha": "Rozhodnutie GO/NO-GO (primátor) a výber jedného objektu. Podmienka: existuje použiteľná PD alebo sa podá „len PD“.",
       "zodpovedny": "Primátor Ing. Jánošík + vedúci stavebného referátu",
       "dni_pred_terminom": 4,
-      "poznamka": "Dnes (pi 11. 12.). Bez rozhodnutia dnes sa termín nestihne."
+      "poznamka": "Dnes (pi 11. 12.). Bez rozhodnutia dnes sa termín nestihne.",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Stiahnuť plné znenie výzvy 2027 a dodatok. Overiť: oprávnených žiadateľov, presné prílohy b) 1 – 5, max. výšku dotácie, spolufinancovanie a spôsob podpisu a podania.",
       "zodpovedny": "Projektový manažér (alebo externá agentúra)",
       "dni_pred_terminom": 4,
-      "poznamka": "https://www.culture.gov.sk/sk/dotacie-2027 a PDF výzvy"
+      "poznamka": "https://www.culture.gov.sk/sk/dotacie-2027 a PDF výzvy",
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Založiť žiadosť v systéme elektronickej registrácie MK SR a poskytnúť prístup štatutárovi.",
       "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 4
+      "dni_pred_terminom": 4,
+      "termin": "2026-12-11",
+      "po_termine": false
      },
      {
       "uloha": "Nafotiť objekt (min. 4 fotografie) a vytiahnuť list vlastníctva.",
       "zodpovedny": "Referát majetku + pracovník MsÚ",
-      "dni_pred_terminom": 3
+      "dni_pred_terminom": 3,
+      "termin": "2026-12-12",
+      "po_termine": false
      },
      {
       "uloha": "Vyhľadať existujúcu PD/vizualizáciu a harmonogram. Ak PD nie je, dohodnúť s projektantom rozsah „len PD“, cenovú ponuku a harmonogram.",
       "zodpovedny": "Stavebný referát + externý projektant",
-      "dni_pred_terminom": 3
+      "dni_pred_terminom": 3,
+      "termin": "2026-12-12",
+      "po_termine": false
      },
      {
       "uloha": "Vyplniť Dotazník prístupnosti objektu a stiahnuť ho ako prílohu.",
       "zodpovedny": "Stavebný referát/správca objektu",
-      "dni_pred_terminom": 3
+      "dni_pred_terminom": 3,
+      "termin": "2026-12-12",
+      "po_termine": false
      },
      {
       "uloha": "Pripraviť rozpočet (min. 20 % vlastný vklad) a potvrdiť krytie spolufinancovania.",
       "zodpovedny": "Ekonomický referát",
-      "dni_pred_terminom": 2
+      "dni_pred_terminom": 2,
+      "termin": "2026-12-13",
+      "po_termine": false
      },
      {
       "uloha": "Spísať popis projektu (využiť predpripravený text) a charakteristiku žiadateľa.",
       "zodpovedny": "Projektový manažér + vedúci kultúry",
-      "dni_pred_terminom": 2
+      "dni_pred_terminom": 2,
+      "termin": "2026-12-13",
+      "po_termine": false
      },
      {
       "uloha": "Zostaviť zvyšné prílohy b) 3 a b) 5 (ak sú pre zvolený variant potrebné).",
       "zodpovedny": "Stavebný referát + projektový manažér",
-      "dni_pred_terminom": 2
+      "dni_pred_terminom": 2,
+      "termin": "2026-12-13",
+      "po_termine": false
      },
      {
       "uloha": "Čestné vyhlásenia, dotazník štátnej pomoci. Vnútorná kontrola úplnosti podľa kontrolného zoznamu výzvy.",
       "zodpovedny": "Projektový manažér + prednosta/ekonóm",
-      "dni_pred_terminom": 1
+      "dni_pred_terminom": 1,
+      "termin": "2026-12-14",
+      "po_termine": false
      },
      {
       "uloha": "Podpis štatutára (KEP/zaručená konverzia) a odoslanie žiadosti v systéme MK SR s potvrdením o registrácii.",
       "zodpovedny": "Primátor + projektový manažér",
       "dni_pred_terminom": 1,
-      "poznamka": "Podať 14. 12. Posledný deň (15. 12.) ponechať ako rezervu na technické problémy."
+      "poznamka": "Podať 14. 12. Posledný deň (15. 12.) ponechať ako rezervu na technické problémy.",
+      "termin": "2026-12-14",
+      "po_termine": false
      },
      {
       "uloha": "Informovať farnosť a OZ o možnostiach (Obnovme si svoj dom: uzávierka už skončila). Do budúcna mapovať objekty pre debarierizáciu.",
       "zodpovedny": "Referent pre rozvoj mesta",
-      "dni_pred_terminom": 0
+      "dni_pred_terminom": 0,
+      "termin": "2026-12-15",
+      "po_termine": false
      }
     ],
     "predpripravene": {
@@ -7708,7 +8321,9 @@
       "popis": "Avízo na vrátenie nevyčerpaných finančných prostriedkov (orientačne, overiť význam)"
      }
     ],
-    "itms_api": null
+    "itms_api": null,
+    "planovaci_termin": "2026-12-15",
+    "planovaci_termin_zdroj": "termín podania"
    },
    "analyzovane": "2026-12-11T18:52+00:00",
    "treba_analyzu": false
