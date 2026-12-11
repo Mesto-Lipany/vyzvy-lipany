@@ -73,5 +73,17 @@
       "url": "https://www.fnps.sk/moznosti-podpory/sportova-infrastruktura",
       "vyhlasovatel": "Fond na podporu športu"
     }
-  ]
+  ],
+  "opravy_textu": [
+    {
+      "hladat": "(?:Ing\\.\\s*)?Vladimír(\\w*)\\s+Jánošík(\\w*)",
+      "nahradit": "Jozef\\1 Kanuščák\\2",
+      "poznamka": "bývalý primátor -> súčasný"
+    },
+    {
+      "hladat": "Jánošík(\\w*)",
+      "nahradit": "Kanuščák\\1"
+    }
+  ],
+  "znova_analyzovat_pri_zmene_profilu": true
 }

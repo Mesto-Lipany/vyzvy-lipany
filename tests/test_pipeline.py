@@ -143,3 +143,4 @@ def test_oprava_mena_primatora():
     o = pipeline.oprav_texty(a, c["opravy_textu"])
     assert o["kto_ma_podat"].endswith("primátorom Jozefom Kanuščákom")
     assert o["predpripravene"]["udaje_ziadatela"] == "štatutár Jozef Kanuščák, primátor; podpis Kanuščáka"
+
