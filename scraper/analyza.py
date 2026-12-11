@@ -93,7 +93,7 @@ ANALYZA_TOOL = {
                 "dni_pred_terminom": {"type": "integer", "description": "Koľko dní pred termínom podania musí byť hotové."},
                 "poznamka": {"type": "string"}},
                 "required": ["uloha", "zodpovedny", "dni_pred_terminom"]},
-                "description": "Task list v logickom poradí, od prvého kroku po podanie."},
+                "description": "Zoznam úloh v logickom poradí, od prvého kroku po podanie."},
             "predpripravene": {"type": "object", "properties": {
                 "nazov_projektu": {"type": "string"},
                 "popis_projektu": {"type": "string", "description": "Návrh textu do žiadosti (cca 150–250 slov)."},

@@ -91,6 +91,30 @@ def zapis_feed(vyzvy: list[dict], cesta: Path, web_url: str):
         + "".join(polozky) + "</channel></rss>", "utf-8")
 
 
+def analyzuj_vyzvu(cfg: dict, analyzator, d: dict, z: dict) -> dict:
+    """Stiahne detail z ITMS21+ alebo dokumenty zo stránky výzvy a spustí podrobnú analýzu."""
+    polia = set(mapa.Vyzva.__dataclass_fields__)
+    v = mapa.Vyzva(**{k: val for k, val in d.items() if k in polia})
+    itms_json, bloky = None, []
+    data, itms_url = itms.nacitaj_detail(v.oficialny_odkaz, cfg["itms_api_base"], cfg["itms_detail_cesty"])
+    if data:
+        itms_json = itms.skrat_json(data, 60000)
+        dokumenty = itms.najdi_dokumenty(data, cfg["itms_api_base"])
+    else:  # mimo ITMS – dokumenty zo stránky výzvy
+        dokumenty = dalsie.dokumenty_vyzvy(v)
+    for doc in dokumenty[: cfg["max_dokumentov_na_vyzvu"]]:
+        obsah, typ = itms.stiahni_dokument(doc["url"])
+        if obsah:
+            b = itms.dokument_na_blok(obsah, typ, doc["nazov"], cfg["max_znakov_textu"] // 3)
+            if b:
+                bloky.append(b)
+    print(f"    ITMS: {'áno' if data else 'nie'}, dokumentov: {len(bloky)}")
+    vd = {**d, "text_detail": z.get("text_detail", "")}
+    a = analyzator.analyzuj(vd, z["triedenie"], itms_json, bloky)
+    a["itms_api"] = itms_url
+    return a
+
+
 # ---------- hlavný beh ----------
 
 def spusti(bez_ai: bool = False, limit: int | None = None):
@@ -146,7 +170,7 @@ def spusti(bez_ai: bool = False, limit: int | None = None):
         zaznam.update({"data": v.to_dict(), "odtlacok_zoznam": odtlacok_zoznam,
                        "odtlacok_detail": v.odtlacok(),
                        "prvykrat_videne": zaznam.get("prvykrat_videne", teraz),
-                       "naposledy_zmenene": teraz})
+                       "naposledy_zmenene": teraz, "text_detail": v.text_detail[:8000]})
         print(f"- {v.nazov[:90]}")
         if analyzator:
             vd = {**v.to_dict(), "text_detail": v.text_detail}
@@ -154,35 +178,8 @@ def spusti(bez_ai: bool = False, limit: int | None = None):
                 zaznam["triedenie"] = analyzator.zatried(vd)
                 print(f"    skóre {zaznam['triedenie'].get('skore')}: {str(zaznam['triedenie'].get('dovod', ''))[:100]}")
             t = zaznam["triedenie"]
-            treba = t.get("relevantne") and t.get("skore", 0) >= cfg.get("prah_relevancie", 55)
-            if treba and (zmena_detailu or not zaznam.get("analyza")) and pocet_analyz < max_analyz:
-                itms_json, itms_url, bloky = None, None, []
-                data, itms_url = itms.nacitaj_detail(v.oficialny_odkaz, cfg["itms_api_base"],
-                                                     cfg["itms_detail_cesty"])
-                if data:
-                    itms_json = itms.skrat_json(data, 60000)
-                    for d in itms.najdi_dokumenty(data, cfg["itms_api_base"])[: cfg["max_dokumentov_na_vyzvu"]]:
-                        obsah, typ = itms.stiahni_dokument(d["url"])
-                        if obsah:
-                            b = itms.dokument_na_blok(obsah, typ, d["nazov"], cfg["max_znakov_textu"] // 3)
-                            if b:
-                                bloky.append(b)
-                if not data:  # mimo ITMS – dokumenty zo stránky výzvy
-                    for d in dalsie.dokumenty_vyzvy(v)[: cfg["max_dokumentov_na_vyzvu"]]:
-                        obsah, typ = itms.stiahni_dokument(d["url"])
-                        if obsah:
-                            b = itms.dokument_na_blok(obsah, typ, d["nazov"], cfg["max_znakov_textu"] // 3)
-                            if b:
-                                bloky.append(b)
-                print(f"    analýza (ITMS: {'áno' if data else 'nie'}, dokumentov: {len(bloky)})")
-                try:
-                    a = analyzator.analyzuj(vd, t, itms_json, bloky)
-                    a["itms_api"] = itms_url
-                    zaznam["analyza"] = a
-                    zaznam["analyzovane"] = teraz
-                    pocet_analyz += 1
-                except Exception as e:
-                    print(f"    ! analýza zlyhala: {e}")
+            if zmena_detailu:
+                zaznam["treba_analyzu"] = True  # nová alebo zmenená výzva
         stav["vyzvy"][v.slug] = zaznam
       except Exception as e:
         chyby += 1
@@ -195,6 +192,37 @@ def spusti(bez_ai: bool = False, limit: int | None = None):
     uloz_json(STAV, stav)
     if chyby:
         print(f"Počet výziev s chybou: {chyby} (skúsia sa znova pri ďalšom behu)")
+
+    # podrobné analýzy – najprv najbližší termín, potom najvyššie skóre
+    if analyzator:
+        prah = cfg.get("prah_relevancie", 55)
+        fronta = []
+        for v in kandidati:
+            z = stav["vyzvy"].get(v.slug) or {}
+            t = z.get("triedenie") or {}
+            if not (z.get("data") and t.get("relevantne") and t.get("skore", 0) >= prah):
+                continue
+            if z.get("analyza") and not z.get("treba_analyzu"):
+                continue
+            if not je_aktivna(z["data"], dnes):
+                continue
+            fronta.append(z)
+        fronta.sort(key=lambda z: (z["data"].get("datum_ukoncenia") or "9999-12-31", -z["triedenie"].get("skore", 0)))
+        print(f"Na podrobnú analýzu čaká {len(fronta)} výziev, v tomto behu max. {max_analyz}.")
+        for z in fronta[:max_analyz]:
+            d = z["data"]
+            try:
+                print(f"- analýza: {d.get('nazov', '')[:80]} (termín {d.get('datum_ukoncenia') or 'priebežná'})")
+                z["analyza"] = analyzuj_vyzvu(cfg, analyzator, d, z)
+                z["analyzovane"] = teraz
+                z["treba_analyzu"] = False
+                pocet_analyz += 1
+            except Exception as e:
+                print(f"    ! analýza zlyhala: {type(e).__name__}: {e}")
+                if "credit balance" in str(e).lower() or "spend limit" in str(e).lower():
+                    print("    ! Minul sa kredit alebo mesačný limit API.")
+                    break
+            uloz_json(STAV, stav)
 
     # výstup pre web
     aktivne_slugy = {v.slug for v in kandidati}

@@ -54,7 +54,7 @@ def vytvor(dnes: date | None = None) -> dict:
             "popis_projektu": "[ukážka] Mesto Lipany (6 475 obyvateľov, okres Sabinov – najmenej rozvinutý okres) plánuje vytvoriť zariadenie starostlivosti o deti do 3 rokov…",
             "zdovodnenie_potreby": "[ukážka] V meste nie je zariadenie pre deti do 3 rokov [overiť]. Okres Sabinov patrí medzi najmenej rozvinuté okresy…",
             "sulad_so_strategiami": "[ukážka] Plán rozvoja NRO Sabinov; PHRSR mesta [overiť platnosť].",
-            "udaje_ziadatela": "Mesto Lipany, Krivianska 1, 082 71 Lipany, IČO 00327379, štatutár Ing. Vladimír Jánošík, primátor"},
+            "udaje_ziadatela": "Mesto Lipany, Krivianska 1, 082 71 Lipany, IČO 00327379, štatutár Jozef Kanuščák, primátor"},
         "overit": ["Či v Lipanoch existuje zariadenie pre deti do 3 rokov a aký je dopyt", "Výšku spolufinancovania a maximálny príspevok", "Dĺžku udržateľnosti projektu", "Platnosť PHRSR mesta"],
         "zdroje": [{"nazov": "Výzva v ITMS21+", "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3838"}],
         "istota": "nízka", "istota_dovod": "UKÁŽKA – nevznikla z dokumentov výzvy.",

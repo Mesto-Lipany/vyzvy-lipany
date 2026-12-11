@@ -111,3 +111,32 @@ def test_chyba_jednej_vyzvy_nezhodi_beh(monkeypatch, tmp_path, capsys):
     pipeline.spusti()  # nesmie spadnúť
     assert (tmp_path / "web" / "vyzvy.json").exists() and (tmp_path / "stav.json").exists()
     assert "chyba pri výzve" in capsys.readouterr().out
+
+
+def test_poradie_analyz_podla_terminu(monkeypatch, tmp_path):
+    """Najprv sa analyzuje výzva s najbližším termínom; zvyšok v ďalších behoch, aj keď sa nezmenil."""
+    from scraper import pipeline, analyza, itms
+    from tests.test_pipeline import ZOZNAM, DETAIL
+    monkeypatch.setattr(mapa, "stiahni", lambda url, s=None, pokusy=3: DETAIL if "vyzvy=" in url else ZOZNAM)
+    monkeypatch.setattr(dalsie, "_get", lambda url, timeout=60: SimpleNamespace(text=STRANKA, content=b"", headers={"content-type": "text/html"}))
+    monkeypatch.setattr(dalsie, "extrahuj", lambda a, z, o: [
+        {"nazov": "Neskorá", "stav": "otvorená", "datum_ukoncenia": "2099-02-26", "url": "https://x.sk/a"},
+        {"nazov": "Súrna", "stav": "otvorená", "datum_ukoncenia": "2099-01-05", "url": "https://x.sk/b"}])
+    monkeypatch.setattr(dalsie, "dokumenty_vyzvy", lambda v: [])
+    monkeypatch.setattr(itms, "nacitaj_detail", lambda *a: (None, None))
+    poradie = []
+
+    class A:
+        def __init__(self, c, p): pass
+        def zatried(self, v): return {"relevantne": True, "skore": 70, "kategorie": ["mesto"], "hlavny_ziadatel": "M", "dovod": "d"}
+        def analyzuj(self, v, t, j, b):
+            poradie.append(v["nazov"])
+            return analyza.dopln_analyzu({"kto_ma_podat": "M"})
+
+    monkeypatch.setattr(analyza, "Analyzator", A)
+    monkeypatch.setattr(pipeline, "STAV", tmp_path / "stav.json")
+    monkeypatch.setattr(pipeline, "WEB_DATA", tmp_path / "web")
+    for _ in range(4):
+        pipeline.spusti(limit=1)
+    assert poradie[:2] == ["Súrna", "Neskorá"]
+    assert len(poradie) == 3  # tretia (priebežná z Mapy) v treťom behu, štvrtý beh už nič
