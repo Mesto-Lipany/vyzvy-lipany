@@ -1,0 +1,54 @@
+name: Denný beh – výzvy pre Lipany
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # každý deň cca 5:17 (zima) / 6:17 (leto) slovenského času
+  workflow_dispatch:        # ručné spustenie tlačidlom "Run workflow"
+    inputs:
+      limit:
+        description: "Max. počet nových podrobných analýz"
+        required: false
+        default: "15"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: denny-beh
+  cancel-in-progress: false
+
+jobs:
+  beh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Stiahnuť a vyhodnotiť výzvy
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WEB_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python -m scraper.pipeline --limit "${{ github.event.inputs.limit || '15' }}"
+
+      - name: Uložiť stav do repozitára
+        run: |
+          git config user.name "lipany-vyzvy-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/stav.json site/data
+          git diff --cached --quiet || git commit -m "Aktualizácia výziev $(date -u +%F)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
