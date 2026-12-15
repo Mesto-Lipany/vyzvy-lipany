@@ -1909,7 +1909,7 @@
     "url": "https://mapapartnerstva.gov.sk/?vyzvy=investicie-do-vodozadrznych-opatreni-mimo-fariem",
     "stav": "Vyhlásená",
     "datum_vyhlasenia": "2026-09-10",
-    "datum_ukoncenia": "2026-12-15",
+    "datum_ukoncenia": "2027-01-31",
     "uzemia": [
      "BSK",
      "TTSK",
@@ -1929,20 +1929,22 @@
     "oficialny_odkaz": "",
     "zdroj": "Mapa partnerstva"
    },
-   "odtlacok_zoznam": "b9f5fec5b0fb52c7",
-   "odtlacok_detail": "92be64547d3af167",
+   "odtlacok_zoznam": "b917eb8d7730f607",
+   "odtlacok_detail": "f4dc9ef49b2acdef",
    "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "naposledy_zmenene": "2026-12-11T18:28+00:00",
+   "naposledy_zmenene": "2026-12-15T05:59+00:00",
    "triedenie": {
     "relevantne": false,
     "skore": 8,
     "kategorie": [
      "ine"
     ],
-    "hlavny_ziadatel": "",
-    "dovod": "Výzva je na vodozádržné opatrenia mimo fariem (PSK je v zozname území, takže územne prichádza do úvahy), no uzávierka je 15. 12. 2026, teda o 4 dni, a výzva nemá uvedeného vyhlasovateľa, žiadateľov ani typ, takže oprávnenosť mesta nie je možné overiť. Termín na prípravu žiadosti je prakticky nerealistický.",
-    "vylucujuci_dovod": "Termín uzávierky 15. 12. 2026 je iba 4 dni od dnešného dňa (11. 12. 2026); výzva bez overeného vyhlasovateľa a oprávnených žiadateľov."
-   }
+    "hlavny_ziadatel": "Mesto Lipany nie je v tejto výzve pravdepodobne oprávneným žiadateľom; žiadateľa nevieme overiť, pretože metadáta výzvy sú prázdne",
+    "dovod": "Výzva sa týka vodozádržných opatrení mimo fariem (pravdepodobne poľnohospodárska krajina, krajinné úpravy a retencia), čo nezodpovedá zrejmej potrebe mesta a jeho projektovým zámerom. Územie zahŕňa PSK, takže územná podmienka je splnená, ale typ opatrení a žiadateľ nie sú v zdroji uvedené; pri protipovodňových opatreniach na Lipianskom potoku môže byť výzva okrajovo zaujímavá, preto je potrebné overiť detaily.",
+    "vylucujuci_dovod": "Nie je vylučujúci dôvod v dostupných údajoch, ale výzva nemá uvedeného oprávneného žiadateľa ani typ opatrení; pri nejasnom zameraní na poľnohospodárske subjekty (mimo fariem znamená mimo poľnohospodárskych podnikov) mesto pravdepodobne nie je oprávneným žiadateľom."
+   },
+   "text_detail": "Kód výzvy:\n18/SP/2026-73.12\nDátum vyhlásenia:\n10/09/2026\nDátum ukončenia:\n31/01/2027",
+   "treba_analyzu": true
   },
   "produktivne-investicie-do-rekonstrukcie-a-modernizacie-existujucej-infrastruktury-zavlah": {
    "data": {
@@ -1951,7 +1953,7 @@
     "url": "https://mapapartnerstva.gov.sk/?vyzvy=produktivne-investicie-do-rekonstrukcie-a-modernizacie-existujucej-infrastruktury-zavlah",
     "stav": "Vyhlásená",
     "datum_vyhlasenia": "2026-09-10",
-    "datum_ukoncenia": "2026-12-15",
+    "datum_ukoncenia": "2027-01-31",
     "uzemia": [
      "BSK",
      "TTSK",
@@ -1971,20 +1973,22 @@
     "oficialny_odkaz": "",
     "zdroj": "Mapa partnerstva"
    },
-   "odtlacok_zoznam": "46185cffc980e138",
-   "odtlacok_detail": "f917098ca7d3b0b0",
+   "odtlacok_zoznam": "2415e744d2531135",
+   "odtlacok_detail": "33f2dc9da79b810c",
    "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "naposledy_zmenene": "2026-12-11T18:28+00:00",
+   "naposledy_zmenene": "2026-12-15T05:59+00:00",
    "triedenie": {
     "relevantne": false,
     "skore": 8,
     "kategorie": [
      "ine"
     ],
-    "hlavny_ziadatel": "Mesto Lipany nie je vhodný žiadateľ; relevantní by boli len poľnohospodárski podnikatelia alebo združenia vlastníkov závlah",
-    "vylucujuci_dovod": "Typ žiadateľa: výzva je zameraná na produktívne investície do závlah v poľnohospodárstve (pravdepodobne pre poľnohospodárskych podnikateľov/producentov, pozn. kód 73.11 zodpovedá opatreniu PRV SR), mesto Lipany ani jeho organizácie nie sú cieľová skupina. Územie PSK je síce zahrnuté, ale predmet výzvy nesúvisí s kompetenciami ani investičnými zámermi mesta.",
-    "dovod": "Výzva na modernizáciu závlahovej infraštruktúry v poľnohospodárskej výrobe nezodpovedá profilu mesta ani jeho zámerom (budovy, školy, doprava, kultúra, cestovný ruch). Územie PSK je oprávnené, no žiadateľom v Lipanoch by boli len poľnohospodári, nie mesto. Výzva je rozpoznateľne ukončená 15. 12. 2026, takže do uzávierky zostávajú 4 dni. Odporúčam ju nesledovať, iba informovať prípadných miestnych poľnohospodárov."
-   }
+    "hlavny_ziadatel": "Nikto v Lipanoch – výzva je určená poľnohospodárskym subjektom (podnikateľom v poľnohospodárskej výrobe) s pozemkami so závlahami; mesto ani jeho organizácie nie sú typickými žiadateľmi.",
+    "dovod": "Výzva na rekonštrukciu a modernizáciu závlahovej infraštruktúry (kód 73.11, opatrenie PRV/SP pre poľnohospodárstvo) smeruje k produktívnym investíciám poľnohospodárov, nie k obciam. Mesto Lipany nemá závlahy ani poľnohospodársku výrobu ako svoju pôsobnosť, preto výzva nie je pre mesto relevantná; PSK je v zozname území, takže oprávnenosť územia je splnená, ale typ žiadateľa nie.",
+    "vylucujuci_dovod": "Typ žiadateľa – výzva je určená poľnohospodárskym podnikom/subjektom s vlastnou závlahovou infraštruktúrou, nie obciam. Chýbajú údaje o oprávnených žiadateľoch a type výzvy (pole „typ“, „ziadatelia“ a „vyhlasovatel“ sú prázdne) – overiť v plnom texte výzvy na webe poskytovateľa."
+   },
+   "text_detail": "Kód výzvy:\n17/SP/2026-73.11\nDátum vyhlásenia:\n10/09/2026\nDátum ukončenia:\n31/01/2027",
+   "treba_analyzu": true
   },
   "produktivne-investicie-do-rozsirovania-a-budovania-novej-infrastruktury-zavlah-mimo-fariem": {
    "data": {
