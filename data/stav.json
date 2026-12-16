@@ -10394,6 +10394,50 @@
    },
    "analyzovane": "2026-12-12T05:50+00:00",
    "treba_analyzu": false
+  },
+  "kyberneticka-bezpecnost-samosprav-do-6000-obyvatelov": {
+   "data": {
+    "slug": "kyberneticka-bezpecnost-samosprav-do-6000-obyvatelov",
+    "nazov": "Kybernetická bezpečnosť samospráv do 6000 obyvateľov",
+    "url": "https://mapapartnerstva.gov.sk/?vyzvy=kyberneticka-bezpecnost-samosprav-do-6000-obyvatelov",
+    "stav": "Vyhlásená",
+    "datum_vyhlasenia": "2026-12-14",
+    "datum_ukoncenia": "2027-01-15",
+    "uzemia": [
+     "BSK",
+     "TTSK",
+     "ŽSK",
+     "TSK",
+     "BBSK",
+     "NSK",
+     "PSK",
+     "KSK"
+    ],
+    "vyhlasovatel": "",
+    "program": "",
+    "temy": [],
+    "typ": "",
+    "kod": "PSK-MIRRI-647-2026-NP-EFRR",
+    "ziadatelia": "",
+    "oficialny_odkaz": "",
+    "zdroj": "Mapa partnerstva"
+   },
+   "odtlacok_zoznam": "bc7c47e125b1f18b",
+   "odtlacok_detail": "98b9b804fbd82239",
+   "prvykrat_videne": "2026-12-16T04:57+00:00",
+   "naposledy_zmenene": "2026-12-16T04:57+00:00",
+   "text_detail": "Kód výzvy:\nPSK-MIRRI-647-2026-NP-EFRR\nDátum vyhlásenia:\n14/12/2026\nDátum ukončenia:\n15/01/2027",
+   "triedenie": {
+    "relevantne": false,
+    "skore": 5,
+    "kategorie": [
+     "mesto"
+    ],
+    "hlavny_ziadatel": "Mesto Lipany (nie je oprávnený)",
+    "dovod": "Výzva je určená samosprávam do 6000 obyvateľov, Lipany majú cca 6 475 obyvateľov, takže mesto nespĺňa limit. Kód NP-EFRR a názov naznačujú národný projekt, ktorý zvyčajne podáva konkrétny štátny subjekt, nie mesto.",
+    "vylucujuci_dovod": "Veľkosť obce: výzva je pre samosprávy do 6000 obyvateľov, Lipany (6 475 obyvateľov k 31. 12. 2025) limit prekračujú."
+   },
+   "treba_analyzu": true
   }
  },
  "zdroje": {

@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-15T05:59+00:00",
+ "aktualizovane": "2026-12-16T04:57+00:00",
  "demo": false,
  "mesto": "Lipany",
  "kategorie": {
@@ -221,7 +221,7 @@
       "zodpovedny": "Projektový manažér mesta (prípadne externá agentúra)",
       "dni_pred_terminom": 88,
       "poznamka": "Ak obce nie sú oprávnené, výzvu odporučiť len ako informáciu (alebo hľadať prevádzkovateľa).",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -229,7 +229,7 @@
       "zodpovedny": "Primátor J. Kanuščák, prednosta MsÚ",
       "dni_pred_terminom": 85,
       "poznamka": "Zvážiť väzbu na novú MŠ s kuchyňou a ZŠ Komenského.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -237,7 +237,7 @@
       "zodpovedny": "Referát majetku a výstavby, spoločný stavebný úrad",
       "dni_pred_terminom": 80,
       "poznamka": "Zvážiť 2 varianty: novostavba vs. rekonštrukcia existujúcej budovy.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -245,7 +245,7 @@
       "zodpovedny": "Odd. sociálnych vecí, matrika, projektový manažér",
       "dni_pred_terminom": 70,
       "poznamka": "Podklad do zdôvodnenia projektu.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -253,7 +253,7 @@
       "zodpovedny": "Projektový manažér, odd. sociálnych vecí",
       "dni_pred_terminom": 70,
       "poznamka": "Písomne e-mailom alebo cez webinár/FAQ k výzve.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -261,7 +261,7 @@
       "zodpovedny": "Referát výstavby, externý projektant",
       "dni_pred_terminom": 65,
       "poznamka": "Verejné obstarávanie projektanta, ak je nad limit.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -269,7 +269,7 @@
       "zodpovedny": "Ekonóm mesta, primátor",
       "dni_pred_terminom": 45,
       "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní, ešte je čas doplniť rezervu.",
-      "termin": "2026-12-30",
+      "termin": "2026-12-31",
       "po_termine": false
      },
      {
@@ -277,7 +277,7 @@
       "zodpovedny": "Projektant, spoločný stavebný úrad, energetický audítor",
       "dni_pred_terminom": 35,
       "poznamka": "Pri nedostatku času zvážiť, či výzva umožňuje doložiť povolenie neskôr.",
-      "termin": "2027-01-09",
+      "termin": "2027-01-10",
       "po_termine": false
      },
      {
@@ -285,7 +285,7 @@
       "zodpovedny": "Ekonóm, odd. sociálnych vecí",
       "dni_pred_terminom": 30,
       "poznamka": "Vrátane poplatkov rodičov.",
-      "termin": "2027-01-14",
+      "termin": "2027-01-15",
       "po_termine": false
      },
      {
@@ -293,7 +293,7 @@
       "zodpovedny": "Mestské zastupiteľstvo, primátor",
       "dni_pred_terminom": 25,
       "poznamka": "Presná suma v eurách.",
-      "termin": "2027-01-19",
+      "termin": "2027-01-20",
       "po_termine": false
      },
      {
@@ -301,7 +301,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 12,
       "poznamka": "Overiť funkčný prístup do ITMS21+ a KEP štatutára vopred.",
-      "termin": "2027-02-01",
+      "termin": "2027-02-02",
       "po_termine": false
      },
      {
@@ -309,7 +309,7 @@
       "zodpovedny": "Primátor J. Kanuščák",
       "dni_pred_terminom": 0,
       "poznamka": "Odporúčam podať v prvom hodnotiacom kole, ak je alokácia obmedzená.",
-      "termin": "2027-02-13",
+      "termin": "2027-02-14",
       "po_termine": false
      }
     ],
@@ -384,7 +384,7 @@
     "istota_dovod": "Plné znenie výzvy ani príručku pre žiadateľa som na webe nenašiel. Údaje o dátume vyhlásenia, území a vyhlasovateľovi sú z Mapy partnerstva a harmonogramu. Zoznam príloh, spolufinancovanie, výška príspevku a okruh oprávnených žiadateľov sú odhad podľa typických výziev EFRR. Označenie „vybrané subjekty“ v harmonograme je navyše rizikom pre oprávnenosť obcí.",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -571,7 +571,7 @@
       "dni_pred_terminom": 60,
       "poznamka": "Termín podania nie je určený. Dni sú počítané od interného cieľového termínu, ktorý si mesto zvolí.",
       "zodpovedny": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
@@ -580,7 +580,7 @@
       "dni_pred_terminom": 58,
       "poznamka": "Pri písomnej otázke počítať s lehotou na odpoveď.",
       "zodpovedny": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
@@ -589,7 +589,7 @@
       "dni_pred_terminom": 55,
       "poznamka": "Pravdepodobný výsledok podľa dostupných údajov: mesto výzvu nepodá.",
       "zodpovedny": "",
-      "termin": "2026-12-20",
+      "termin": "2026-12-21",
       "po_termine": false
      },
      {
@@ -598,7 +598,7 @@
       "dni_pred_terminom": 50,
       "poznamka": "Ide o odporúčanie, mesto nie je žiadateľ.",
       "zodpovedny": "",
-      "termin": "2026-12-25",
+      "termin": "2026-12-26",
       "po_termine": false
      },
      {
@@ -607,7 +607,7 @@
       "dni_pred_terminom": 45,
       "poznamka": "Ide o podmienenú vetvu.",
       "zodpovedny": "",
-      "termin": "2026-12-30",
+      "termin": "2026-12-31",
       "po_termine": false
      },
      {
@@ -616,7 +616,7 @@
       "dni_pred_terminom": 40,
       "poznamka": "Dlhá príprava; typicky mesiace.",
       "zodpovedny": "",
-      "termin": "2027-01-04",
+      "termin": "2027-01-05",
       "po_termine": false
      },
      {
@@ -625,7 +625,7 @@
       "dni_pred_terminom": 15,
       "poznamka": "MsZ treba zaradiť do programu včas.",
       "zodpovedny": "",
-      "termin": "2027-01-29",
+      "termin": "2027-01-30",
       "po_termine": false
      },
      {
@@ -634,7 +634,7 @@
       "dni_pred_terminom": 3,
       "poznamka": "Poistiť sa kvalifikovaným elektronickým podpisom štatutára.",
       "zodpovedny": "",
-      "termin": "2027-02-10",
+      "termin": "2027-02-11",
       "po_termine": false
      }
     ],
@@ -719,7 +719,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -925,70 +925,70 @@
       "zodpovedny": "Projektový manažér mesta / prednosta MsÚ",
       "dni_pred_terminom": 365,
       "poznamka": "Termín podania dnes neexistuje – dni sú orientačne vzhľadom na hypotetický termín novej výzvy.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Overiť zaradenie Lipán v Atlase rómskych komunít 2019 a počet žiakov z MRK v ZŠ Komenského 113 a Hviezdoslavova 1",
       "zodpovedny": "Školský úrad Lipany, riaditelia ZŠ, komunitné centrum",
       "dni_pred_terminom": 300,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Zmapovať stav projektovej dokumentácie, stavebného povolenia a pozemkov pre novú budovu ZŠ Komenského (6 tried) a prípadné ďalšie investície",
       "zodpovedny": "Referát výstavby / spoločný stavebný úrad",
       "dni_pred_terminom": 280,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Stiahnuť kompletný text výzvy (ZIP z romovia.vlada.gov.sk) a z neho zostaviť presný zoznam príloh a podmienok",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 250,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Objednať/aktualizovať projektovú dokumentáciu a rozpočet, začať stavebné konanie",
       "zodpovedny": "Externý projektant, mesto",
       "dni_pred_terminom": 240,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Aktualizovať PHRSR mesta (aj pre MRK a školstvo) a pripraviť desegregačné zdôvodnenie",
       "zodpovedny": "Projektový manažér, primátor",
       "dni_pred_terminom": 150,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Schváliť zámer a zabezpečenie financovania v MsZ",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
       "uloha": "Zhromaždiť doklady o vlastníctve, údaje o žiakoch, čestné vyhlásenia",
       "zodpovedny": "Referát majetku, riaditelia škôl, právny referát",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-14",
+      "termin": "2027-01-15",
       "po_termine": false
      },
      {
       "uloha": "Vyplniť ŽoNFP v ITMS21+ a zrevidovať prílohy",
       "zodpovedny": "Projektový manažér / externá agentúra",
       "dni_pred_terminom": 14,
-      "termin": "2027-01-30",
+      "termin": "2027-01-31",
       "po_termine": false
      },
      {
       "uloha": "Podpísať a predložiť ŽoNFP v ITMS21+",
       "zodpovedny": "Primátor Jozef Kanuščák (štatutár)",
       "dni_pred_terminom": 3,
-      "termin": "2027-02-10",
+      "termin": "2027-02-11",
       "po_termine": false
      }
     ],
@@ -1051,7 +1051,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -1239,7 +1239,7 @@
       "zodpovedny": "Primátor, prednosta MsÚ",
       "dni_pred_terminom": 95,
       "poznamka": "Termín podania nie je určený. Dni sa počítajú od plánovaného dátumu podania žiadosti (D).",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1247,7 +1247,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 93,
       "poznamka": "Ak mesto nemá projektového manažéra, treba externú agentúru alebo konzultáciu s Envirofondom.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1255,7 +1255,7 @@
       "zodpovedny": "Ekonomické oddelenie, hlavný kontrolór",
       "dni_pred_terminom": 90,
       "poznamka": "Využiť záverečný účet 2025 a návrh rozpočtu 2027.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1263,7 +1263,7 @@
       "zodpovedny": "Majetkové oddelenie, stavebný úrad",
       "dni_pred_terminom": 88,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1271,7 +1271,7 @@
       "zodpovedny": "Externý audítor, projektant (zadá MsÚ)",
       "dni_pred_terminom": 85,
       "poznamka": "Najdlhšia položka. Ak PD existuje, stačí ju aktualizovať.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1279,7 +1279,7 @@
       "zodpovedny": "Spoločný stavebný úrad, projektant",
       "dni_pred_terminom": 70,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1287,7 +1287,7 @@
       "zodpovedny": "Projektový manažér, IT",
       "dni_pred_terminom": 45,
       "poznamka": "",
-      "termin": "2026-12-30",
+      "termin": "2026-12-31",
       "po_termine": false
      },
      {
@@ -1295,7 +1295,7 @@
       "zodpovedny": "Prednosta MsÚ",
       "dni_pred_terminom": 35,
       "poznamka": "Vzory sú na envirofond.sk/uvery.",
-      "termin": "2027-01-09",
+      "termin": "2027-01-10",
       "po_termine": false
      },
      {
@@ -1303,7 +1303,7 @@
       "zodpovedny": "Hlavný kontrolór, ekonomické oddelenie",
       "dni_pred_terminom": 28,
       "poznamka": "Stanovisko musí byť hotové pred rokovaním MsZ.",
-      "termin": "2027-01-16",
+      "termin": "2027-01-17",
       "po_termine": false
      },
      {
@@ -1311,7 +1311,7 @@
       "zodpovedny": "Mestské zastupiteľstvo, primátor",
       "dni_pred_terminom": 21,
       "poznamka": "Ak MsZ ešte nezasadá, naplánovať termín skôr. Overiť potrebu úpravy rozpočtu 2027.",
-      "termin": "2027-01-23",
+      "termin": "2027-01-24",
       "po_termine": false
      },
      {
@@ -1319,7 +1319,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 7,
       "poznamka": "",
-      "termin": "2027-02-06",
+      "termin": "2027-02-07",
       "po_termine": false
      },
      {
@@ -1327,7 +1327,7 @@
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 0,
       "poznamka": "Po podaní čakať na rozhodnutie ministra a podpísať zmluvu.",
-      "termin": "2027-02-13",
+      "termin": "2027-02-14",
       "po_termine": false
      }
     ],
@@ -1453,7 +1453,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -1675,7 +1675,7 @@
       "zodpovedny": "Projektový manažér mesta / primátor",
       "dni_pred_terminom": 180,
       "poznamka": "Bez tohto kroku nemá zmysel pokračovať.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1683,14 +1683,14 @@
       "zodpovedny": "Primátor, vedúci referátu ŽP a rozvoja",
       "dni_pred_terminom": 170,
       "poznamka": "Overiť vlastníctvo pozemkov a rozpočtový rámec.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Zabezpečiť externého spracovateľa / agentúru na prípravu projektu a PZ IÚI",
       "zodpovedny": "MsÚ – referát rozvoja, verejné obstarávanie",
       "dni_pred_terminom": 165,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1698,21 +1698,21 @@
       "zodpovedny": "Projektový manažér, primátor",
       "dni_pred_terminom": 150,
       "poznamka": "Termín PZ podľa Sekretariátu RP PSK.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Objednať projektovú dokumentáciu s hydrologickým posúdením",
       "zodpovedny": "MsÚ – verejné obstarávanie",
       "dni_pred_terminom": 140,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Požiadať o vyjadrenia (SVP, vodoprávny orgán, ochrana prírody, správcovia sietí) a zistiť potrebu zisťovacieho konania EIA",
       "zodpovedny": "Projektant, Referát ŽP",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -1720,7 +1720,7 @@
       "zodpovedny": "Spoločný stavebný úrad, projektant",
       "dni_pred_terminom": 60,
       "poznamka": "Kolízia záujmov: dodržať postup.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
@@ -1728,21 +1728,21 @@
       "zodpovedny": "Primátor, MsZ, ekonomický referát",
       "dni_pred_terminom": 50,
       "poznamka": "Využiť rokovanie o rozpočte 2027.",
-      "termin": "2026-12-25",
+      "termin": "2026-12-26",
       "po_termine": false
      },
      {
       "uloha": "Spracovať rozpočet projektu (podrobný rozpočet, položkový rozpočet, ukazovatele) a plán údržby",
       "zodpovedny": "Projektant, Technické služby, projektový manažér",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-04",
+      "termin": "2027-01-05",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť formulár ŽoNFP v ITMS21+ a všetky povinné prílohy, odoslať na kontrolu štatutárovi",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 15,
-      "termin": "2027-01-29",
+      "termin": "2027-01-30",
       "po_termine": false
      },
      {
@@ -1750,7 +1750,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák, projektový manažér",
       "dni_pred_terminom": 2,
       "poznamka": "Výzva je priebežná; podať čím skôr kvôli riziku vyčerpania alokácie.",
-      "termin": "2027-02-11",
+      "termin": "2027-02-12",
       "po_termine": false
      }
     ],
@@ -1851,7 +1851,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -2069,35 +2069,35 @@
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 180,
       "poznamka": "Urobiť okamžite (týždeň po 11. 12. 2026). Overiť aj zaradenie Lipán v Atlase 2019.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Stiahnuť a preštudovať výzvu, prílohy, príručku a FAQ (ITMS21+ a romovia.vlada.gov.sk); sprísniť zoznam príloh",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 175,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Určiť rozsah projektu (počet bytov, lokalita, rekonštrukcia vs. nová výstavba, vlastníctvo pozemkov) a odhad rozpočtu ≥ 100 000 €",
       "zodpovedny": "Primátor, referát majetku, projektant",
       "dni_pred_terminom": 165,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Zistiť stav PD a stavebného povolenia; obstarať projektanta, ak PD chýba",
       "zodpovedny": "Referát VO / referát výstavby",
       "dni_pred_terminom": 160,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Vypracovať DSP/DPS vrátane 15 % univerzálnych bytov a rozpočtu",
       "zodpovedny": "Externý projektant",
       "dni_pred_terminom": 150,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2105,42 +2105,42 @@
       "zodpovedny": "Projektant + príslušný stavebný úrad",
       "dni_pred_terminom": 60,
       "poznamka": "Povinné k termínu podania – kritická cesta.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť VZN/koncepciu prideľovania, kvóty MRK a zdravotne znevýhodnení, fond opráv 0,5 %",
       "zodpovedny": "Právnik MsÚ, sociálny referát",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
       "uloha": "Spracovať analýzu potrieb, súlad s PHRSR a plán asistencie bývania",
       "zodpovedny": "Projektový manažér, sociálny referát",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-04",
+      "termin": "2027-01-05",
       "po_termine": false
      },
      {
       "uloha": "Podrobný rozpočet, HzP a harmonogram",
       "zodpovedny": "Rozpočtár + projektový manažér",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-14",
+      "termin": "2027-01-15",
       "po_termine": false
      },
      {
       "uloha": "Schváliť zámer a spolufinancovanie/predfinancovanie v MsZ",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 21,
-      "termin": "2027-01-23",
+      "termin": "2027-01-24",
       "po_termine": false
      },
      {
       "uloha": "Vyplniť ŽoNFP v ITMS21+ a nahrať prílohy",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 10,
-      "termin": "2027-02-03",
+      "termin": "2027-02-04",
       "po_termine": false
      },
      {
@@ -2148,7 +2148,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 2,
       "poznamka": "Rezerva pre technické problémy ITMS21+.",
-      "termin": "2027-02-11",
+      "termin": "2027-02-12",
       "po_termine": false
      }
     ],
@@ -2242,7 +2242,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -2465,7 +2465,7 @@
       "zodpovedny": "Primátor J. Kanuščák + prednosta MsÚ",
       "dni_pred_terminom": 84,
       "poznamka": "Ak Lipany nie sú oprávnené, ďalšiu prácu zastaviť a presmerovať sily.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2473,7 +2473,7 @@
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 82,
       "poznamka": "Zdroje: eeagrants.org/sk/slovakia/programmes/green-transition, mapapartnerstva.gov.sk.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2884,7 +2884,7 @@
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 150,
       "poznamka": "Termín podania nie je určený – dni sú počítané od cieľového dátumu podania ŽoNFP (T).",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2892,7 +2892,7 @@
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 148,
       "poznamka": "Rozhodujúci krok – bez schváleného PZ nie je možné podať ŽoNFP.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2900,7 +2900,7 @@
       "zodpovedny": "Primátor, projektový manažér",
       "dni_pred_terminom": 140,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2908,7 +2908,7 @@
       "zodpovedny": "Referát majetku, stavebný úrad",
       "dni_pred_terminom": 135,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2916,7 +2916,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 120,
       "poznamka": "Schválenie RP môže trvať ďalšie týždne.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2924,7 +2924,7 @@
       "zodpovedny": "Projektant, stavebný úrad",
       "dni_pred_terminom": 100,
       "poznamka": "Len ak sú stavebné práce.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2932,7 +2932,7 @@
       "zodpovedny": "Sociálny referát, externý spracovateľ",
       "dni_pred_terminom": 80,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -2940,7 +2940,7 @@
       "zodpovedny": "Právnik mesta, primátor",
       "dni_pred_terminom": 60,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
@@ -2948,7 +2948,7 @@
       "zodpovedny": "Primátor, MsZ, ekonomický referát",
       "dni_pred_terminom": 45,
       "poznamka": "Zosúladiť s rozpočtom na 2027.",
-      "termin": "2026-12-30",
+      "termin": "2026-12-31",
       "po_termine": false
      },
      {
@@ -2956,7 +2956,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 20,
       "poznamka": "",
-      "termin": "2027-01-24",
+      "termin": "2027-01-25",
       "po_termine": false
      },
      {
@@ -2964,7 +2964,7 @@
       "zodpovedny": "Ekonomický referát, právnik, primátor",
       "dni_pred_terminom": 7,
       "poznamka": "",
-      "termin": "2027-02-06",
+      "termin": "2027-02-07",
       "po_termine": false
      },
      {
@@ -2972,7 +2972,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 0,
       "poznamka": "",
-      "termin": "2027-02-13",
+      "termin": "2027-02-14",
       "po_termine": false
      }
     ],
@@ -3057,7 +3057,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -3291,7 +3291,7 @@
       "zodpovedny": "Primátor / projektový manažér mesta",
       "dni_pred_terminom": 90,
       "poznamka": "Bez tohto kroku je ďalší postup neistý; podať ŽoNFP sa dá len k schválenému zámeru.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -3299,21 +3299,21 @@
       "zodpovedny": "Projektový manažér / externá agentúra",
       "dni_pred_terminom": 85,
       "poznamka": "Tento zoznam príloh je predbežný – dokumenty výzvy nebolo možné stiahnuť priamo.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Ak PZ nie je schválený alebo vypršal: požiadať RP PSK o predĺženie/nové schválenie alebo sledovať otvorenie nového okna námetov v RISK",
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 80,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Overiť stav projektovej dokumentácie, stavebného povolenia a vlastníctva pozemkov",
       "zodpovedny": "Referát výstavby / spoločný stavebný úrad / referát majetku",
       "dni_pred_terminom": 75,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -3321,42 +3321,42 @@
       "zodpovedny": "Projektant / spoločný stavebný úrad",
       "dni_pred_terminom": 60,
       "poznamka": "Najdlhšia položka; bez právoplatného povolenia ŽoNFP nepodať.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
       "uloha": "Aktualizovať rozpočet, prieskum trhu/PHZ a finančný plán so spolufinancovaním 8 %",
       "zodpovedny": "Ekonóm mesta + rozpočtár",
       "dni_pred_terminom": 45,
-      "termin": "2026-12-30",
+      "termin": "2026-12-31",
       "po_termine": false
      },
      {
       "uloha": "Rozhodnúť o prevádzkovom modeli a pripraviť vyhlásenie o využití infraštruktúry (hospodárska vs. nehospodárska činnosť)",
       "zodpovedny": "Projektový manažér + referát športu/kultúry",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-04",
+      "termin": "2027-01-05",
       "po_termine": false
      },
      {
       "uloha": "Získať súhlasy vlastníkov pozemkov, partnerov (PSK, Združenie obcí Hornej Torysy, SÚC PSK, Thermalpark ako užívateľ) a stanoviská dotknutých orgánov",
       "zodpovedny": "Primátor / referát majetku",
       "dni_pred_terminom": 35,
-      "termin": "2027-01-09",
+      "termin": "2027-01-10",
       "po_termine": false
      },
      {
       "uloha": "Schváliť v MsZ projekt, spolufinancovanie a udržateľnosť (aj v rozpočte na 2027)",
       "zodpovedny": "Mestské zastupiteľstvo",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-14",
+      "termin": "2027-01-15",
       "po_termine": false
      },
      {
       "uloha": "Spracovať formulár ŽoNFP a opis projektu v ITMS21+ (využiť predpripravený text)",
       "zodpovedny": "Projektový manažér / externý spracovateľ",
       "dni_pred_terminom": 20,
-      "termin": "2027-01-24",
+      "termin": "2027-01-25",
       "po_termine": false
      },
      {
@@ -3364,14 +3364,14 @@
       "zodpovedny": "Ekonomický odbor / sekretariát",
       "dni_pred_terminom": 15,
       "poznamka": "Potvrdenia nie staršie ako 3 mesiace.",
-      "termin": "2027-01-29",
+      "termin": "2027-01-30",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola ŽoNFP (kritériá, prílohy, rozpočet, súlad s PZ IÚI a uznesením RP PSK)",
       "zodpovedny": "Primátor / prednosta / externý hodnotiteľ",
       "dni_pred_terminom": 7,
-      "termin": "2027-02-06",
+      "termin": "2027-02-07",
       "po_termine": false
      },
      {
@@ -3379,7 +3379,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 2,
       "poznamka": "Overiť funkčnosť kvalifikovaného elektronického podpisu.",
-      "termin": "2027-02-11",
+      "termin": "2027-02-12",
       "po_termine": false
      }
     ],
@@ -3467,7 +3467,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -3703,70 +3703,70 @@
       "zodpovedny": "Primátor / prednosta MsÚ",
       "dni_pred_terminom": 180,
       "poznamka": "Urobiť okamžite – určuje, či sa dá podať ŽoNFP alebo treba nový PZ.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Stiahnuť z ITMS21+/eurofondy.gov.sk výzvu s prílohami (zoznam povinných príloh, príručka pre žiadateľa, ukazovatele) a pripraviť kontrolný zoznam",
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 175,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnúť o projekte (autocamping / kultúrny priestor / okolie kostola / Archeopark) a o partneroch; vypracovať/aktualizovať PZ IÚI v RISK, ak uznesenie už nie je platné",
       "zodpovedny": "Primátor, projektový manažér",
       "dni_pred_terminom": 170,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Zistiť stav projektovej dokumentácie, stavebného povolenia a vlastníctva pozemkov",
       "zodpovedny": "Referát výstavby/majetku, Spoločný stavebný úrad",
       "dni_pred_terminom": 160,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Objednať/aktualizovať projektovú dokumentáciu a rozpočet stavby (ak chýba)",
       "zodpovedny": "Projektant (externe) – objedná MsÚ",
       "dni_pred_terminom": 150,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Vybaviť stanoviská (pamiatkový úrad, ochrana prírody, EIA) a stavebné povolenie",
       "zodpovedny": "Projektant, Spoločný stavebný úrad",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Pripraviť finančnú analýzu/CBA, ak ju výzva vyžaduje",
       "zodpovedny": "Externý spracovateľ",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
       "uloha": "Zapracovať vlastný podiel do rozpočtu 2027 a pripraviť podklady o finančnej spôsobilosti",
       "zodpovedny": "Ekonomický referát, primátor",
       "dni_pred_terminom": 55,
-      "termin": "2026-12-20",
+      "termin": "2026-12-21",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť text žiadosti, rozpočet a ukazovatele v ITMS21+",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-04",
+      "termin": "2027-01-05",
       "po_termine": false
      },
      {
       "uloha": "Zmluvy o partnerstve a súhlasy partnerov (farnosť, Thermalpark, Združenie obcí)",
       "zodpovedny": "Právnik mesta, primátor",
       "dni_pred_terminom": 35,
-      "termin": "2027-01-09",
+      "termin": "2027-01-10",
       "po_termine": false
      },
      {
@@ -3774,21 +3774,21 @@
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 25,
       "poznamka": "Naplánovať podľa harmonogramu MsZ.",
-      "termin": "2027-01-19",
+      "termin": "2027-01-20",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola prílohy-podmienky-ukazovatele, podpis štatutára KEP",
       "zodpovedny": "Projektový manažér, primátor",
       "dni_pred_terminom": 7,
-      "termin": "2027-02-06",
+      "termin": "2027-02-07",
       "po_termine": false
      },
      {
       "uloha": "Podanie ŽoNFP cez ITMS21+ (najneskôr do 6 mesiacov od schválenia PZ IÚI)",
       "zodpovedny": "Primátor (štatutár) / projektový manažér",
       "dni_pred_terminom": 0,
-      "termin": "2027-02-13",
+      "termin": "2027-02-14",
       "po_termine": false
      }
     ],
@@ -3876,7 +3876,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4109,7 +4109,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 260,
       "poznamka": "Termín = lehota na podanie ŽoNFP (6 mesiacov po schválení zámeru RP PSK). Čísla sú orientačné.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4117,7 +4117,7 @@
       "zodpovedny": "Projektový manažér MsÚ",
       "dni_pred_terminom": 255,
       "poznamka": "Ak je alokácia vyčerpaná alebo výzva uzavretá, projekt sa nedá podať (hľadať alternatívy).",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4125,7 +4125,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 250,
       "poznamka": "Tu doplniť presný zoznam príloh podľa výzvy.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4133,7 +4133,7 @@
       "zodpovedny": "Referent ŽP + Technické služby",
       "dni_pred_terminom": 245,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4141,7 +4141,7 @@
       "zodpovedny": "Referent majetku MsÚ",
       "dni_pred_terminom": 240,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4149,7 +4149,7 @@
       "zodpovedny": "Projektový manažér + externý projektant",
       "dni_pred_terminom": 235,
       "poznamka": "PD trvá cca 60–90 dní.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4157,7 +4157,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 230,
       "poznamka": "Použiť predpripravené texty nižšie.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4165,7 +4165,7 @@
       "zodpovedny": "Primátor + MsZ + ekonomický úsek",
       "dni_pred_terminom": 225,
       "poznamka": "Overiť dátum nasledujúceho MsZ.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4173,7 +4173,7 @@
       "zodpovedny": "Projektový manažér, podpis primátor",
       "dni_pred_terminom": 222,
       "poznamka": "Overiť, či platí pôvodná lehota 30 pracovných dní.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4181,7 +4181,7 @@
       "zodpovedny": "Rada partnerstva PSK (Lipany: primátor/projektový manažér prezentuje, ak treba)",
       "dni_pred_terminom": 180,
       "poznamka": "Dátum zasadnutia je mimo kontroly mesta.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4189,7 +4189,7 @@
       "zodpovedny": "Spoločný stavebný úrad + referent ŽP",
       "dni_pred_terminom": 120,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4197,7 +4197,7 @@
       "zodpovedny": "Projektant + projektový manažér",
       "dni_pred_terminom": 75,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4205,7 +4205,7 @@
       "zodpovedny": "Primátor + IT správca",
       "dni_pred_terminom": 60,
       "poznamka": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
@@ -4213,7 +4213,7 @@
       "zodpovedny": "Referent ŽP, majetku, ekonomický úsek",
       "dni_pred_terminom": 45,
       "poznamka": "",
-      "termin": "2026-12-30",
+      "termin": "2026-12-31",
       "po_termine": false
      },
      {
@@ -4221,7 +4221,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 30,
       "poznamka": "",
-      "termin": "2027-01-14",
+      "termin": "2027-01-15",
       "po_termine": false
      },
      {
@@ -4229,7 +4229,7 @@
       "zodpovedny": "Prednosta MsÚ + ekonóm",
       "dni_pred_terminom": 10,
       "poznamka": "Ak MsZ potrebuje schváliť samotné podanie, zabezpečiť to už skôr.",
-      "termin": "2027-02-03",
+      "termin": "2027-02-04",
       "po_termine": false
      },
      {
@@ -4237,7 +4237,7 @@
       "zodpovedny": "Štatutár – primátor mesta",
       "dni_pred_terminom": 3,
       "poznamka": "",
-      "termin": "2027-02-10",
+      "termin": "2027-02-11",
       "po_termine": false
      }
     ],
@@ -4291,7 +4291,7 @@
     "zdroje": [],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4437,42 +4437,42 @@
       "zodpovedny": "Projektový manažér MsÚ",
       "dni_pred_terminom": 120,
       "poznamka": "Rozhodujúci krok – ak Lipany nie sú v zozname, výzvu uzavrieť a pokračovať alternatívami.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Zistiť zaradenie Lipán (EO aglomerácie, kanalizačný systém, ČOV) podľa Národného programu pre aglomerácie a PRVVK 2021–2027; zistiť vlastníka a prevádzkovateľa siete",
       "zodpovedny": "Referát ŽP/majetku MsÚ, prevádzkovateľ siete",
       "dni_pred_terminom": 115,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Konzultácia so sekretariátom Rady partnerstva PSK a RO (MIRRI): zaradenie Lipán do územnej stratégie, stav výzvy 012 vs. 030-2026, voľná alokácia, termíny PZ IÚI",
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 110,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnutie primátora o pokračovaní (GO/NO-GO) a určenie žiadateľa",
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 105,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Aktualizácia/overenie PHRSR a zosúladenie s projektom",
       "zodpovedny": "MsÚ, MsZ",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Zabezpečiť projektovú dokumentáciu a stavebné povolenie, vyriešiť vlastnícke vzťahy",
       "zodpovedny": "Projektant, stavebný úrad, referát majetku",
       "dni_pred_terminom": 90,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4480,21 +4480,21 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 60,
       "poznamka": "Bez schváleného PZ nie je možné podať ŽoNFP.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
       "uloha": "Schválenie projektu a spolufinancovania v MsZ",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-14",
+      "termin": "2027-01-15",
       "po_termine": false
      },
      {
       "uloha": "Príprava ŽoNFP v ITMS21+, rozpočet, ukazovatele, finančné doklady",
       "zodpovedny": "Projektový manažér, ekonomický referát",
       "dni_pred_terminom": 14,
-      "termin": "2027-01-30",
+      "termin": "2027-01-31",
       "po_termine": false
      },
      {
@@ -4502,7 +4502,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 1,
       "poznamka": "Dni sú orientačné, výzva nemá termín uzavretia – závisia od harmonogramu PZ IÚI.",
-      "termin": "2027-02-12",
+      "termin": "2027-02-13",
       "po_termine": false
      }
     ],
@@ -4602,7 +4602,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4827,21 +4827,21 @@
       "zodpovedny": "Projektový manažér mesta / primátor",
       "dni_pred_terminom": 270,
       "poznamka": "Termín = plánovaný deň podania ŽoNFP (T). Pevný termín výzva nemá.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnutie o projekte (prestupný bod pri stanici / zastávky / predprípravná štúdia) a o rozpočte; konzultácia s ŽSR, SAD a SÚC PSK",
       "zodpovedny": "Primátor, prednosta, MsÚ",
       "dni_pred_terminom": 260,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Overenie vlastníckych vzťahov k pozemkom, stavu PD a stavebného povolenia",
       "zodpovedny": "Referát majetku, stavebný úrad",
       "dni_pred_terminom": 250,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4849,28 +4849,28 @@
       "zodpovedny": "Referát rozvoja, externý spracovateľ",
       "dni_pred_terminom": 240,
       "poznamka": "Môže byť najdlhšia položka.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Vypracovanie formulára projektového zámeru IÚI (názov, rozpočet, aktivity, ukazovatele, súlad s IÚS PSK – IPB C Rozvoj dopravnej obslužnosti v SPR Šariš)",
       "zodpovedny": "Projektový manažér / externá agentúra",
       "dni_pred_terminom": 200,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Uznesenie MsZ o PZ a spolufinancovaní (aj pre RP)",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 190,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Doručiť PZ na sekretariát RP PSK – najneskôr 45 pracovných dní (cca 65 kal. dní) pred zasadnutím RP",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 180,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -4878,49 +4878,49 @@
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 120,
       "poznamka": "Získať uznesenie RP – nutná príloha ŽoNFP.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Objednať/dokončiť projektovú dokumentáciu a vydanie stavebného povolenia (ak PD chýba)",
       "zodpovedny": "Projektant, stavebný úrad",
       "dni_pred_terminom": 110,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
       "uloha": "Rozpočet stavby, výkaz výmer, kontrola cien",
       "zodpovedny": "Projektant/rozpočtár",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": false
      },
      {
       "uloha": "Doklady k pozemkom, zmluvy o partnerstve, súhlasy ŽSR/SÚC PSK/SAD",
       "zodpovedny": "Referát majetku, právnik",
       "dni_pred_terminom": 50,
-      "termin": "2026-12-25",
+      "termin": "2026-12-26",
       "po_termine": false
      },
      {
       "uloha": "EIA/DNSH, ACB/štúdia uskutočniteľnosti (ak je potrebná)",
       "zodpovedny": "Externý odborník",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-04",
+      "termin": "2027-01-05",
       "po_termine": false
      },
      {
       "uloha": "Vyplnenie ŽoNFP v ITMS21+, rozpočet, harmonogram, ukazovatele",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 20,
-      "termin": "2027-01-24",
+      "termin": "2027-01-25",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola a podpis štatutára; nahratie príloh",
       "zodpovedny": "Primátor, prednosta",
       "dni_pred_terminom": 5,
-      "termin": "2027-02-08",
+      "termin": "2027-02-09",
       "po_termine": false
      },
      {
@@ -4928,7 +4928,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 0,
       "poznamka": "Priebežná výzva – podať čím skôr (dátum podania rozhoduje pri vyčerpávaní alokácie).",
-      "termin": "2027-02-13",
+      "termin": "2027-02-14",
       "po_termine": false
      }
     ],
@@ -5025,7 +5025,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-13",
+    "planovaci_termin": "2027-02-14",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -5194,7 +5194,7 @@
       "zodpovedny": "Primátor + prednosta/vedúci školského úradu",
       "dni_pred_terminom": 29,
       "poznamka": "Hneď. Termín je krátky a zahŕňa sviatky.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -5202,7 +5202,7 @@
       "zodpovedny": "Projektový manažér MsÚ / externý konzultant",
       "dni_pred_terminom": 28,
       "poznamka": "Môj výpis sa nezhoduje s celým textom 8.2, preto je to kľúčový krok.",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -5210,8 +5210,8 @@
       "zodpovedny": "Riaditeľ/ka školy",
       "dni_pred_terminom": 27,
       "poznamka": "Ak škola nie je registrovaná, urobiť hneď.",
-      "termin": "2026-12-15",
-      "po_termine": false
+      "termin": "2026-12-16",
+      "po_termine": true
      },
      {
       "uloha": "Zhromaždiť podklady o zoskupení: história, členovia, doterajšie vystúpenia, vedúci, skúšobné priestory, zoznam účinkujúcich",
@@ -5622,7 +5622,7 @@
       "dni_pred_terminom": 29,
       "poznamka": "Do 14. 12. Treba rozhodnúť rýchlo, rozpätie je len 30 dní.",
       "zodpovedny": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -5631,7 +5631,7 @@
       "dni_pred_terminom": 28,
       "poznamka": "Dodaný dokument končí pred kap. 8.7. Zistenia z 2026 treba potvrdiť.",
       "zodpovedny": "",
-      "termin": "2026-12-15",
+      "termin": "2026-12-16",
       "po_termine": true
      },
      {
@@ -5640,8 +5640,8 @@
       "dni_pred_terminom": 27,
       "poznamka": "Registrácia môže trvať niekoľko dní.",
       "zodpovedny": "",
-      "termin": "2026-12-15",
-      "po_termine": false
+      "termin": "2026-12-16",
+      "po_termine": true
      },
      {
       "uloha": "Oslovenie a dohoda s garantom na posudku. Zaslať mu stručný popis projektu.",
@@ -5793,711 +5793,6 @@
     "itms_api": null,
     "profil_hash": "a00605dfc904",
     "planovaci_termin": "2027-01-11",
-    "planovaci_termin_zdroj": "termín podania"
-   }
-  },
-  {
-   "slug": "ext-af23e8235f51",
-   "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.5 Fyzická debarierizácia",
-   "url": "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf",
-   "stav": "otvorená",
-   "datum_vyhlasenia": null,
-   "datum_ukoncenia": "2026-12-15",
-   "uzemia": [],
-   "vyhlasovatel": "Ministerstvo kultúry SR",
-   "program": "",
-   "temy": [],
-   "typ": "",
-   "kod": "",
-   "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)",
-   "oficialny_odkaz": "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf",
-   "zdroj": "Ministerstvo kultúry SR – dotácie 2027",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 55,
-    "kategorie": [
-     "mesto",
-     "ine"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany (ako vlastník/správca budovy alebo priestoru kultúry, napr. kultúrny dom alebo knižnica); pri cirkevných objektoch farnosť Rímskokatolícka farnosť sv. Martina",
-    "dovod": "Podprogram na fyzickú debarierizáciu kultúrnych zariadení pre znevýhodnené skupiny je tematicky vhodný pre mesto (kultúrne zariadenia, knižnica, galéria). Oprávnený žiadateľ, územie a podmienky však nie sú v zdroji uvedené a termín je veľmi krátky – do 15. 12. 2026, teda 4 dni od dneška.",
-    "vylucujuci_dovod": null
-   },
-   "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "analyzovane": "2026-12-12T05:50+00:00",
-   "analyza": {
-    "zhrnutie": "Národná dotácia Ministerstva kultúry SR (zákon č. 299/2020 Z. z.), program 2 Kultúra znevýhodnených skupín, podprogram 2.5 Fyzická debarierizácia. Podporuje odstraňovanie fyzických bariér v kultúrnej infraštruktúre a lokalitách kultúrneho dedičstva (bezbariérové vstupy, výťahy, bezbariérové WC, hmatové línie, Braillovo písmo) s preferenciou samoobslužných riešení a univerzálneho dizajnu. Oprávnenou žiadateľkou je priamo obec, takže Lipany sú oprávnené. Dotácia je kapitálový transfer (len cez schému štátnej pomoci), max. 30 000 € na projekt a max. 2 žiadosti na žiadateľa. Celková alokácia podprogramu pre celé Slovensko je len 85 000 €, čo vystačí zhruba na 2–3 projekty, takže konkurencia bude veľká. Uzávierka je 15. 12. 2026 (vrátane), dnes je 12. 12. 2026 (sobota), čiže ostáva len pondelok 14. 12. a utorok 15. 12. Podanie je výlučne elektronické: registrácia žiadosti v IS DS a podanie s KEP cez slovensko.sk z elektronickej schránky žiadateľa. Prílohy sú náročné: projektová dokumentácia s vizualizáciou, odborný posudok nie starší ako 3 mesiace, dotazník prístupnosti, list vlastníctva, fotodokumentácia a stavebné povolenie alebo žiadosť oň. Ak mesto nemá hotovú projektovú dokumentáciu a nezávislý posudok, žiadosť sa do 15. 12. reálne stihnúť nedá. Výzva sa vtedy oplatí ako príprava na ďalší ročník.",
-    "kto_ma_podat": "Mesto Lipany (štatutár: primátor Jozef Kanuščák) podáva ako hlavný žiadateľ za mestské kultúrne zariadenie, ktoré vlastní alebo spravuje (napr. kultúrny dom, mestská knižnica, galéria alebo Klientske centrum – konkrétnu budovu treba určiť). Podáva z elektronickej schránky mesta na slovensko.sk, max. 2 samostatné žiadosti. Rímskokatolícka farnosť sv. Martina (Kostol sv. Martina) a ďalšie cirkevné subjekty podávajú samostatne zo svojej schránky. Pre ne ide len o odporúčanie.",
-    "ziadatelia_v_lipanoch": [
-     {
-      "kategoria": "mesto",
-      "subjekt": "Mesto Lipany – ako vlastník/správca budovy kultúrneho zariadenia (kultúrny dom [overiť], Mestská knižnica, Mestská galéria, TIC/Klientske centrum, Archeopark Hradisko)",
-      "rola": "hlavný žiadateľ",
-      "preco": "Obec je výslovne oprávnená (bod 3 písm. a). Knižnica, galéria a TIC nemajú právnu subjektivitu, preto žiada mesto. Mesto môže podať max. 2 žiadosti, každú ako samostatné podanie."
-     },
-     {
-      "kategoria": "cirkev",
-      "subjekt": "Rímskokatolícka farnosť sv. Martina, Komenského 116/20 (IČO 31998585, farár Mgr. Michal Marčák) – Kostol sv. Martina, kultúrna pamiatka",
-      "rola": "odporučiť",
-      "preco": "Registrovaná cirkev a právnické osoby odvodené od cirkvi sú oprávnené (bod 3 písm. c). Bezbariérový vstup do kostola alebo k nemu je typický zámer. Pri pamiatke treba záväzné stanovisko pamiatkového úradu, takže do 15. 12. je to málo reálne. Odporúčame ako zámer na ďalší ročník a na pamiatkový program MK SR „Obnovme si svoj dom“."
-     },
-     {
-      "kategoria": "cirkev",
-      "subjekt": "Gréckokatolícka farnosť Lipany – Chrám sv. Cyrila a Metoda",
-      "rola": "odporučiť",
-      "preco": "Oprávnený typ žiadateľa (cirkev). Treba overiť stav bezbariérovosti a vlastníctvo, žiadosť by podávala farnosť sama."
-     },
-     {
-      "kategoria": "ine",
-      "subjekt": "Základná umelecká škola (ZUŠ) – [overiť zriaďovateľa a právnu subjektivitu]",
-      "rola": "odporučiť",
-      "preco": "Ak je ZUŠ rozpočtová alebo príspevková organizácia mesta, je oprávnená (bod 3 písm. b). Vzťah k oblasti kultúry a umenia je silný. Samostatnú schránku a KEP štatutára treba overiť, žiadosť by však mesto muselo podať v mene ZUŠ len ak ide o jeho vlastnú budovu."
-     },
-     {
-      "kategoria": "vuc",
-      "subjekt": "Prešovský samosprávny kraj (zariadenia PSK v Lipanoch)",
-      "rola": "odporučiť",
-      "preco": "VÚC je oprávnený žiadateľ. V Lipanoch však nie je v profile identifikované kultúrne zariadenie PSK (Gymnázium nie je kultúrne zariadenie). Len informatívne."
-     },
-     {
-      "kategoria": "oz",
-      "subjekt": "FS Šarišská Lipa, Tanečný klub Tília, Komunitná nadácia Modrá Torysa, ŠK Odeva a ďalšie OZ",
-      "rola": "partner",
-      "preco": "OZ a nadácie nie sú oprávnenými žiadateľmi, takže žiadosť by bola vyradená. Môžu byť užívateľmi debarierizovaného priestoru a poskytnúť list podpory, čo pomáha pri kritériu 2 (lokálne partnerstvá, počet užívateľov)."
-     }
-    ],
-    "termin_podania": "2026-12-15",
-    "termin_poznamka": "Jednokolová výzva s pevnou uzávierkou 15. 12. 2026 (vrátane), nejde o hodnotiace kolá ani priebežnú výzvu. Dnes je sobota 12. 12., takže ostáva pondelok 14. 12. a utorok 15. 12. Žiadosť sa musí odoslať z elektronickej schránky žiadateľa cez slovensko.sk v lehote. Po uplynutí lehoty ju nemožno doplniť ani podať dodatočne. Ministerstvo môže výzvu zrušiť pri úprave limitov verejných výdavkov. Termín skontrolujte aj na stránke MK SR (culture.gov.sk), či nebol predĺžený.",
-    "uzavierky": [
-     {
-      "datum": "2026-12-15",
-      "popis": "Uzávierka predkladania žiadostí (vrátane); podanie cez slovensko.sk z elektronickej schránky žiadateľa, v predmete „PROGRAM 2 – podprogram 2.5“"
-     },
-     {
-      "datum": "2027-04-30",
-      "popis": "Najneskôr dokedy sa posúdi úplnosť žiadostí a zasadne päťčlenná odborná komisia; orientačný termín"
-     },
-     {
-      "datum": "2027-05-30",
-      "popis": "Najneskôr dokedy rozhodne ministerka kultúry o poskytnutí alebo neposkytnutí dotácie; orientačný termín"
-     },
-     {
-      "datum": null,
-      "popis": "Do 3 týždňov od rozhodnutia ministerky ministerstvo zverejní rozhodnutie na svojom webe. Zmluvu treba prijať elektronickým podpisom Akceptačného formulára do 20 kalendárnych dní od sprístupnenia návrhu v IS DS."
-     },
-     {
-      "datum": "2027-09-30",
-      "popis": "Posledný termín na žiadosť o zmenu podmienok použitia dotácie (zmeny bez zmeny zmluvy)"
-     },
-     {
-      "datum": "2028-01-20",
-      "popis": "Prvé vyúčtovanie za časť realizovanú do 31. 12. 2027 (ďalšie 22. 1. 2029, 21. 1. 2030, 20. 1. 2031)"
-     },
-     {
-      "datum": "2030-12-31",
-      "popis": "Koniec obdobia čerpania dotácie (realizácia 2027–2030)"
-     }
-    ],
-    "dokumenty": [
-     {
-      "nazov": "Registrácia/prihlásenie do IS DS (ds.culture.gov.sk) a kontrola údajov v profile",
-      "popis": "Mesto, ktoré už žiadalo cez IS DS, má konto a stačí sa prihlásiť. Údaje (názov, právna forma, štatutár, e-mail, IBAN) treba zosúladiť s RPO (rpo.statistics.sk). Mesto musí byť v RPO zapísané a mať aktuálne údaje, inak sa žiadosť vyradí. Štatutára overte podľa aktuálneho zápisu.",
-      "kto_pripravi": "Referent pre dotácie/projektový manažér MsÚ Lipany [doplniť meno]",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Ak konto nie je, registrácia môže chvíľu trvať, preto ju treba urobiť hneď."
-     },
-     {
-      "nazov": "Formulár žiadosti v IS DS (žiadosť, popis projektu, celkový rozpočet, čestné vyhlásenia, charakteristika žiadateľa a zoznam kultúrnych činností za 12 mesiacov)",
-      "popis": "Vyplní sa výlučne elektronicky v IS DS (program 2, podprogram 2.5) a ukončí tlačidlom „Zaregistrovať žiadosť“. PDF s vodotlačou „koncept“ je neplatné. Vygenerované PDF podpíše KEP štatutár. Do kontaktu treba uviesť platný e-mail a telefón.",
-      "kto_pripravi": "Projektový manažér MsÚ + vedúci referátu kultúry/správy majetku (činnosti za 12 mesiacov) + ekonóm (rozpočet); podpis KEP primátor",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Texty sú predpripravené nižšie. Každá žiadosť (max. 2) je samostatný projekt a samostatné podanie."
-     },
-     {
-      "nazov": "Sken/kópia dokladu o zriadení alebo existencii bežného účtu (IBAN)",
-      "popis": "Kompletná zmluva s bankou so všetkými stranami alebo potvrdenie banky. Výpis z účtu nestačí. Prikladá sa v IS DS v časti „Prílohy“. Samostatný účet nie je podmienkou.",
-      "kto_pripravi": "Ekonomické oddelenie MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "áno",
-      "poznamka": "Mesto má účet. Treba nájsť kompletný doklad (potvrdenie z banky najrýchlejšie)."
-     },
-     {
-      "nazov": "Údaje alebo doklad o vzťahu žiadateľa k nehnuteľnosti (list vlastníctva alebo zoznam údajov pre overenie v katastri, resp. doklad o správe)",
-      "popis": "Parcela, súpisné číslo, LV. Ak ho nemožno z objektívnych dôvodov predložiť, predkladá sa vyhlásenie o vlastníctve alebo správe.",
-      "kto_pripravi": "Referát správy majetku MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Mesto musí byť vlastníkom alebo správcom. Pri budove, ktorú spravuje iná organizácia, treba doklad o správe."
-     },
-     {
-      "nazov": "Doklad, ktorým sa povoľuje stavba, alebo žiadosť o začatie konania (ak sa povolenie vyžaduje)",
-      "popis": "Stavebné povolenie alebo ohlásenie, resp. doklad o začatí konania. Povolenie sa predkladá do 30 dní od získania a najneskôr k vyúčtovaniu. Ak stavba povolenie nevyžaduje, treba stanovisko stavebného úradu.",
-      "kto_pripravi": "Spoločný stavebný úrad Lipany + projektant",
-      "narocnost": "vysoká",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Konanie nemožno podať bez projektovej dokumentácie. Ak ju mesto nemá, v dvoch dňoch to nestihne. Pri kultúrnej pamiatke je potrebné aj záväzné stanovisko pamiatkového úradu. Stavebný úrad je súčasťou mesta, dbajte na nestrannosť."
-     },
-     {
-      "nazov": "Projektová dokumentácia vrátane vizualizácie cieľového stavu a harmonogramu prác",
-      "popis": "Dokumentácia s výkresmi, vizualizáciou a časovým harmonogramom. Ak je cieľom projektu len vypracovanie dokumentácie, nevyžaduje sa príloha b) 4 a b) 6.",
-      "kto_pripravi": "Externý projektant/architekt (autorizovaný), objednáva MsÚ",
-      "narocnost": "vysoká",
-      "odhad_dni_pripravy": 10,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Je to hlavná prekážka v tomto termíne. Ak PD existuje (napr. z predošlých projektov), stačí 1–2 dni na úpravu. Od nuly to bez prípravy nejde. Náklady na PD sú oprávnené, len ak ide o samostatný projekt na dokumentáciu."
-     },
-     {
-      "nazov": "Odborný posudok (nie starší ako 3 mesiace ku dňu podania)",
-      "popis": "Posudok odborníka v danej oblasti: zhodnotí zámer, relevantnosť rozpočtu a odbornú spôsobilosť žiadateľa. Nemôže ho vypracovať priamy realizátor alebo odborný garant projektu.",
-      "kto_pripravi": "Nezávislý externý odborník (architekt/špecialista na bezbariérovosť), objednáva MsÚ",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Treba zadať ešte dnes. Ak existuje posudok mladší ako 3 mesiace pre ten istý zámer, použite ho."
-     },
-     {
-      "nazov": "Fotodokumentácia aktuálneho stavu (min. 4 fotografie celej nehnuteľnosti a miesta debarierizácie)",
-      "popis": "Fotografie celkového stavu budovy a časti, kde sa debarierizácia bude robiť, aby bolo vidieť komplexnosť riešenia.",
-      "kto_pripravi": "Referát správy majetku / pracovník MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Dá sa urobiť v priebehu dňa."
-     },
-     {
-      "nazov": "Audit alebo dotazník prístupnosti objektu",
-      "popis": "Online dotazník (dotaznik.culture.gov.sk/limesurvey/index.php/438571?lang=sk), vyplnený sa stiahne ako PDF a nahrá v IS DS v časti „Prílohy“. Nepodpisuje sa. Audit prístupnosti ako služba je neoprávnený výdavok, dotazník je zadarmo.",
-      "kto_pripravi": "Projektový manažér MsÚ + správca budovy",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Dotazník dáva ministerstvu obraz o stave prístupnosti objektu a odporúča sa konzultovať údaje s projektantom."
-     },
-     {
-      "nazov": "Položkový rozpočet projektu vrátane samostatnej prílohy „Stavebné práce“",
-      "popis": "Všetky náklady (oprávnené aj neoprávnené) a výnosy. Hnuteľný majetok nad 1 700 € každá položka na samostatnom riadku s počtom kusov a cenou za kus. Stavebné práce sa špecifikujú v samostatnej prílohe, ktorá sa prikladá k podaniu cez slovensko.sk.",
-      "kto_pripravi": "Projektant (výkaz výmer) + ekonóm MsÚ",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 2,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Dbajte na neoprávnené položky (pozri obmedzenia). Spolufinancovanie min. 20 % z celkového rozpočtu musí byť v rozpočte mesta."
-     },
-     {
-      "nazov": "Splnomocnenie na podpis žiadosti (len ak primátor nemôže podpísať)",
-      "popis": "Originál splnomocnenia s KEP štatutára alebo zaručene konvertovaná overená kópia. Žiadosť sa aj tak podáva zo schránky mesta.",
-      "kto_pripravi": "Primátor Jozef Kanuščák / prednosta MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Potrebné len pri neprítomnosti štatutára. Zvážte pre prípad choroby alebo dovolenky."
-     },
-     {
-      "nazov": "Vyhlásenie pre účely štátnej pomoci",
-      "popis": "Predkladá sa až pred poskytnutím dotácie podľa schémy štátnej pomoci (nie do 15. 12.). Treba zistiť, či sa schéma na činnosť mesta vzťahuje.",
-      "kto_pripravi": "Ekonóm MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Až po úspešnom posúdení žiadosti."
-     }
-    ],
-    "ulohy": [
-     {
-      "uloha": "Rozhodnutie primátora (go/no-go): zvoliť budovu (kultúrny dom/knižnica/galéria/Klientske centrum) a overiť, či existuje PD a posudok. Ak nie, rozhodnúť o odložení na ďalší ročník.",
-      "zodpovedny": "Primátor Jozef Kanuščák + projektový manažér MsÚ",
-      "dni_pred_terminom": 3,
-      "poznamka": "Dnes sobota 12. 12. Rozhodnúť čo najskôr, lebo reálne ostáva 1,5 pracovného dňa.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Telefonicky/e-mailom overiť na MK SR (odbor dotácií) termín, záväznosť uzávierky a prípadné FAQ k podprogramu 2.5. Overiť funkčnosť elektronickej schránky mesta, platnosť KEP primátora a prístup do IS DS.",
-      "zodpovedny": "Projektový manažér MsÚ",
-      "dni_pred_terminom": 3,
-      "poznamka": "Pri neplatnom KEP alebo nefunkčnej schránke nemožno žiadosť podať vôbec.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Objednať odborný posudok (nezávislý odborník) a oslovenie projektanta na úpravu PD, vizualizácie a harmonogramu",
-      "zodpovedny": "Projektový manažér MsÚ + referát správy majetku",
-      "dni_pred_terminom": 3,
-      "poznamka": "Posudok nesmie robiť realizátor ani garant projektu.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Prihlásiť sa do IS DS, aktualizovať profil mesta podľa RPO, založiť žiadosť v dotačnom programe 2 – podprogram 2.5",
-      "zodpovedny": "Projektový manažér MsÚ",
-      "dni_pred_terminom": 3,
-      "poznamka": "Žiadateľ musí mať aktuálne údaje v RPO.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Získať LV/údaje o nehnuteľnosti, doklad o IBAN, urobiť min. 4 fotografie a vyplniť dotazník prístupnosti (stiahnuť PDF)",
-      "zodpovedny": "Referát správy majetku + ekonóm + projektový manažér",
-      "dni_pred_terminom": 2,
-      "poznamka": "Sobota/nedeľa 13.–14. 12. nie je pracovný deň, preto pripraviť, čo sa dá z domu (fotografie, dotazník).",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Konzultácia so Spoločným stavebným úradom: potrebné povolenie/ohlásenie, resp. podanie žiadosti o začatie konania",
-      "zodpovedny": "Spoločný stavebný úrad + projektant",
-      "dni_pred_terminom": 2,
-      "poznamka": "Povolenie sa dokladá do 30 dní od vydania, najneskôr k vyúčtovaniu. Do podania stačí doklad o začatí konania.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Finalizovať položkový rozpočet vrátane prílohy „Stavebné práce“ a vypočítať 20 % spolufinancovanie (zakotviť v návrhu rozpočtu 2027)",
-      "zodpovedny": "Ekonóm MsÚ + projektant",
-      "dni_pred_terminom": 1,
-      "poznamka": "Pozor na neoprávnené položky (stavebný dozor, VO, poistenie, audit prístupnosti).",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Vyplniť formulár žiadosti v IS DS (popis, odôvodnenie, ciele, merateľné výstupy, činnosti za 12 mesiacov) a nahrať prílohy do časti „Prílohy“",
-      "zodpovedny": "Projektový manažér MsÚ",
-      "dni_pred_terminom": 1,
-      "poznamka": "Predpripravené texty sú nižšie. Odporúča sa mať hotovo v pondelok 14. 12.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Zaregistrovať žiadosť tlačidlom „Zaregistrovať žiadosť“, stiahnuť PDF (bez vodotlače „koncept“) a skontrolovať údaje",
-      "zodpovedny": "Projektový manažér MsÚ",
-      "dni_pred_terminom": 1,
-      "poznamka": "Bez ukončenia registrácie sa žiadosť vyradí.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Podpis PDF kvalifikovaným elektronickým podpisom primátora (alebo splnomocnenej osoby)",
-      "zodpovedny": "Primátor Jozef Kanuščák",
-      "dni_pred_terminom": 1,
-      "poznamka": "Ak podpisuje splnomocnená osoba, treba priložiť splnomocnenie s KEP primátora.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Podať žiadosť cez slovensko.sk z elektronickej schránky mesta do schránky MK SR (všeobecná agenda), predmet „PROGRAM 2 – podprogram 2.5“; podpísané PDF + samostatná príloha Stavebné práce + prílohy; každá žiadosť zvlášť",
-      "zodpovedny": "Poverený zamestnanec s prístupom do schránky mesta",
-      "dni_pred_terminom": 0,
-      "poznamka": "Odporúčame podať už 14. 12. a rozhodne nie po 15. 12. Nesmie sa poslať zo schránky inej osoby ani viac žiadostí v jednom podaní.",
-      "termin": "2026-12-15",
-      "po_termine": false
-     },
-     {
-      "uloha": "Po podaní sledovať e-mail (kontaktná osoba) kvôli výzve na doplnenie nedostatkov. Lehotu dodržať, inak sa žiadosť neposudzuje. Uložiť potvrdenie o odoslaní.",
-      "zodpovedny": "Projektový manažér MsÚ",
-      "dni_pred_terminom": 0,
-      "poznamka": "Posudzovanie komisiou do 30. 4. 2027, rozhodnutie do 30. 5. 2027.",
-      "termin": "2026-12-15",
-      "po_termine": false
-     }
-    ],
-    "sposob_podania": "Národná dotácia MK SR, nejde o ITMS21+. 1) Registrácia a vyplnenie formulára v dotačnom IS MK SR (https://ds.culture.gov.sk), ukončené tlačidlom „Zaregistrovať žiadosť“. 2) Stiahnuté PDF podpísať KEP štatutára. 3) Odoslať výlučne elektronicky cez www.slovensko.sk z elektronickej schránky žiadateľa do schránky MK SR (všeobecná agenda), predmet „PROGRAM 2 – podprogram 2.5“. Listinne ani z cudzej schránky podať nemožno. Každá žiadosť je samostatné podanie.",
-    "vyska_prispevku": "Dotácia max. 30 000 € na jeden projekt (max. 2 žiadosti na žiadateľa). Minimálna výška nie je uvedená. Alokácia celého podprogramu je 85 000 € pre celé Slovensko. Poskytuje sa ako kapitálový transfer len cez schému štátnej pomoci, čerpanie do 31. 12. 2030.",
-    "spolufinancovanie": "Min. 20 % z celkového rozpočtu projektu pri podaní, v zmluve sa upraví na 20 % z oprávnených nákladov. Pri dotácii 30 000 € (80 %) je celkový rozpočet min. 37 500 € a vlastný podiel min. 7 500 €. Spolufinancovanie sa vzťahuje len na oprávnené výdavky, neoprávnené sa nepočítajú ani do spolufinancovania. Podiel treba zahrnúť do návrhu rozpočtu mesta na rok 2027 (návrh je v pripomienkovaní). Limit mesta na spolufinancovanie v profile nie je uvedený [doplniť].",
-    "alokacia": "85 000 € na celý podprogram 2.5 pre celé Slovensko. Ministerstvo môže výzvu zrušiť pri úprave limitov verejných výdavkov. Merateľný ukazovateľ: podporiť aspoň 1 projekt s bezbariérovým vstupom.",
-    "opravnene_aktivity": [
-     "Bezbariérové vstupy, rampy a výťahy v kultúrnych objektoch (knižnica, galéria, kultúrny dom, kostol – pamiatky vrátane)",
-     "Bezbariérové hygienické zariadenia",
-     "Vodiace hmatové línie, orientačné nápisy v Braillovom písme",
-     "Samoobslužné riešenia a univerzálny dizajn",
-     "Stavebné práce vrátane materiálu a nájom stavebnej a montážnej techniky",
-     "Obstaranie hmotného majetku (kapitálový výdavok nad 1 700 €, každá položka osobitne, napr. výťah 3 200 €)",
-     "Projektová dokumentácia, prípravná dokumentácia a stavebno-technické posudky (statika, vlhkosť, geodézia)",
-     "Osobné náklady len na dohody o prácach mimo pracovného pomeru a služby na objednávku/faktúru"
-    ],
-    "obmedzenia": [
-     "Termín: 15. 12. 2026 (vrátane), čo je 3 dni od dnes. Prílohy ako PD, odborný posudok a prípadne stavebné konanie sa za 1,5 pracovného dňa bez predošlej prípravy nestihnú.",
-     "Alokácia 85 000 € pre celé Slovensko, čo je asi 2–3 projekty. Pri 30 000 € na projekt je konkurencia veľká. Na dotáciu treba min. 50 % bodov z 100 (30 kultúrny prínos, 20 prínos pre cieľovú skupinu, 10 doterajšie aktivity, 20 rozpočet, 20 realizačný plán).",
-     "Predmet musí súvisieť s kultúrou alebo umením. Debarierizácia škôl, MsÚ či hokejovej haly sa nepodporí.",
-     "Max. 2 žiadosti na žiadateľa, max. 30 000 € na projekt, žiadosť nemožno presunúť do iného podprogramu.",
-     "Oprávnení sú len: VÚC, obec, ich rozpočtové a príspevkové organizácie a registrované cirkvi. OZ, nadácie, Technické služby s.r.o. a súkromné subjekty (Thermalpark) sú neoprávnené.",
-     "Výdavky len kapitálové. Bežné opravy a údržba sa nepodporia.",
-     "Neoprávnené výdavky (ani v spolufinancovaní): stavebný/autorský dozor a inžinierska činnosť, verejné obstarávanie, audit prístupnosti, poistenie, právne a poradenské služby, kancelárske potreby, energie, výzdoba a dekorácia, prípojky (plyn, elektrina, voda), PHM, mzdy a odvody.",
-     "Dotácia sa poskytuje len cez schému štátnej pomoci. Treba ju overiť vo vzťahu k činnosti mesta a pred poskytnutím predložiť vyhlásenie.",
-     "Zmluvu nemožno po uzavretí meniť v rozpočte, mieste, názve a minimálnom výstupe. Navýšenie dotácie nie je možné.",
-     "Výdavky pred zmluvou sú uznané len ak vznikli v roku 2027.",
-     "Žiadateľ musí mať vysporiadané záväzky voči štátu (daňové, sociálne, zdravotné nedoplatky) počas celého posudzovania.",
-     "Povinné je prieskum trhu (min. 3 subjekty) alebo VO podľa zákona č. 343/2015 Z. z.",
-     "Žiadosť sa vyradí aj pri podaní zo schránky inej osoby, viacerých žiadostiach v jednom podaní, nedokončenej registrácii v IS DS alebo neaktuálnych údajoch v RPO."
-    ],
-    "napady_projektov": [],
-    "overit": [],
-    "zdroje": [],
-    "istota_dovod": "",
-    "istota": "nízka",
-    "predpripravene": {},
-    "itms_api": null,
-    "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2026-12-15",
-    "planovaci_termin_zdroj": "termín podania"
-   }
-  },
-  {
-   "slug": "ext-6137479f4f16",
-   "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.5 Fyzická debarierizácia – dodatok č. 1",
-   "url": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf",
-   "stav": "otvorená",
-   "datum_vyhlasenia": null,
-   "datum_ukoncenia": "2026-12-15",
-   "uzemia": [],
-   "vyhlasovatel": "Ministerstvo kultúry SR",
-   "program": "",
-   "temy": [],
-   "typ": "",
-   "kod": "",
-   "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)",
-   "oficialny_odkaz": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf",
-   "zdroj": "Ministerstvo kultúry SR – dotácie 2027",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 55,
-    "kategorie": [
-     "mesto",
-     "skoly",
-     "cirkev",
-     "oz"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany (ako vlastník/správca budovy a zriaďovateľ kultúrnych zariadení, napr. Mestská knižnica, Mestská galéria, KD, komunitné centrum Za traťou) – overiť oprávnenosť mesta; alternatívne Rímskokatolícka farnosť sv. Martina alebo OZ (napr. FS Šarišská Lipa) ako odporúčanie",
-    "vylucujuci_dovod": null,
-    "dovod": "Podprogram 2.5 Fyzická debarierizácia z programu Kultúra znevýhodnených skupín môže pokryť bezbariérový prístup ku kultúrnym zariadeniam mesta, čo súvisí s profilom mesta. Termín je však veľmi krátky (do 15. 12. 2026, t. j. 4 dni od dneška), zdroj neuvádza územie, typ žiadateľa ani oprávnené výdavky, preto je potrebné okamžite overiť celý dokument výzvy na oficiálnom odkaze."
-   },
-   "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "analyzovane": "2026-12-12T05:50+00:00",
-   "analyza": {
-    "zhrnutie": "Ministerstvo kultúry SR (dotačný systém 2027, program Kultúra znevýhodnených skupín) podporuje v podprograme 2.5 odstraňovanie fyzických bariér v kultúrnej infraštruktúre a lokalitách kultúrneho dedičstva pre osoby so zdravotným postihnutím, s dôrazom na samoobslužné riešenia a univerzálny dizajn (bezbariérové vstupy, plošiny, výťahy, hygienické zariadenia, hmatové línie, Braillovo písmo). Dodatok č. 1 (z 13. 11. 2026) mení iba povinnú prílohu b) 4. – projektovú dokumentáciu s vizualizáciou a harmonogramom prác. Ak je zámerom len vypracovanie projektovej dokumentácie, prílohy b) 3. a b) 5. sa nevyžadujú. Ostatné podmienky výzvy ostávajú. Rozhodujúce je, že termín je 15. 12. 2026 (utorok), t. j. dnes (sobota 12. 12.) zostávajú len 3 kalendárne dni a 2 pracovné dni (pondelok 14. a utorok 15. 12.). Dodatok je krátky a plné znenie výzvy 2027 (zoznam príloh, oprávnené výdavky) som z dostupných zdrojov nezískal, preto sú detaily odvodené z výzvy z predchádzajúcich ročníkov a musia sa overiť v originálnom texte.",
-    "kto_ma_podat": "Mesto Lipany (štatutár: Jozef Kanuščák, primátor) ako hlavný žiadateľ – za kultúrne objekty vo vlastníctve/správe mesta bez právnej subjektivity (Mestská knižnica, Mestská galéria, TIC, Klientske centrum, prípadne kultúrny dom [overiť budovu]). Školy (ZŠ Hviezdoslavova, ZUŠ) a farnosť/OZ len ako odporúčanie – po overení oprávnenosti v plnom znení výzvy.",
-    "ziadatelia_v_lipanoch": [
-     {
-      "kategoria": "mesto",
-      "subjekt": "Mesto Lipany (Mestský úrad, Krivianska 1) – za Mestskú knižnicu, Mestskú galériu, TIC, Klientske centrum, prípadne kultúrny dom",
-      "rola": "hlavný žiadateľ",
-      "preco": "Obce sú oprávnenými žiadateľmi v podprograme 2.5 (podľa výziev z rokov 2021 a 2023 – oprávnenosť v ročníku 2027 overiť). Mesto je vlastníkom kultúrnych objektov. Žiadať možno max. 2 projekty."
-     },
-     {
-      "kategoria": "mesto",
-      "subjekt": "Mesto Lipany – Archeopark Hradisko / rozhľadňa Balažka / Komunitné centrum Za traťou (len ak ide o kultúrnu funkciu objektu)",
-      "rola": "hlavný žiadateľ",
-      "preco": "Lokality kultúrneho dedičstva a kultúrna infraštruktúra sú vecne oprávnené; komunitné centrum je hraničné (musí ísť o kultúrnu funkciu) a súvisí s MRK."
-     },
-     {
-      "kategoria": "skoly",
-      "subjekt": "Základná umelecká škola (ZUŠ) v zriaďovateľskej pôsobnosti mesta [overiť adresu a právnu subjektivitu]",
-      "rola": "odporučiť",
-      "preco": "Rozpočtové/príspevkové organizácie zriadené obcou sú podľa predchádzajúcich výziev oprávnené; ZUŠ má kultúrny/umelecký charakter. Ak nemá právnu subjektivitu, podáva mesto."
-     },
-     {
-      "kategoria": "skoly",
-      "subjekt": "ZŠ Hviezdoslavova 1 (IČO 37876813) / ZŠ Komenského 113",
-      "rola": "odporučiť",
-      "preco": "Školské budovy sú kultúrnou infraštruktúrou len obmedzene – zvyčajne nevhodné; prípadne len priestory určené na kultúrne podujatia (aula, sála). Overiť, či výzva takéto objekty pripúšťa."
-     },
-     {
-      "kategoria": "cirkev",
-      "subjekt": "Rímskokatolícka farnosť sv. Martina (IČO 31998585), Kostol sv. Martina",
-      "rola": "odporučiť",
-      "preco": "Oprávnenosť cirkevných subjektov v ročníku 2027 neoverená (v zdrojoch je zoznam žiadateľov skrátený). Dotácia z podprogramu 2.5 podľa výzvy z 2021 nie je určená na obnovu národnej kultúrnej pamiatky – overiť, či je možný aspoň bezbariérový vstup. Termín pre Obnovme si svoj dom (30. 11. 2026) už uplynul."
-     },
-     {
-      "kategoria": "oz",
-      "subjekt": "FS Šarišská Lipa, Tanečný klub Tília, Komunitná nadácia Modrá Torysa, ďalšie OZ",
-      "rola": "odporučiť",
-      "preco": "OZ pravdepodobne nie sú oprávnenými žiadateľmi v 2.5 (výzva je zacielená na VÚC/obce a ich organizácie) – overiť. OZ môžu využiť iné podprogramy (2.1 Živá kultúra) pri ďalších výzvach."
-     },
-     {
-      "kategoria": "vuc",
-      "subjekt": "Prešovský samosprávny kraj / Gymnázium, Komenského 13",
-      "rola": "odporučiť",
-      "preco": "VÚC je oprávneným žiadateľom, ale gymnázium nie je kultúrnou infraštruktúrou – nízka relevancia. Mesto môže PSK len informovať."
-     }
-    ],
-    "termin_podania": "2026-12-15",
-    "termin_poznamka": "Jedno kolo, uzávierka 15. 12. 2026 vrátane (utorok). Hodnotenie vykoná odborná komisia ministerstva (zloženie komisie je zverejnené na stránke dotácií 2027); dátum rozhodnutia a podpisu zmlúv nie je v dostupných zdrojoch – overiť (v minulých ročníkoch zhruba jar nasledujúceho roka). Realizácia sa má uskutočniť v rozpočtovom roku 2027; MK zverejnilo avíza na vrátenie finančných prostriedkov do 15. 12. 2027 a po 1. 1. 2028. Ostatné podprogramy mali uzávierku 30. 11. 2026 (už uplynula). Hodnotiace kolá neexistujú, ide o jednorazovú uzávierku bez priebežného hodnotenia.",
-    "alokacia": "Program Kultúra znevýhodnených skupín 2027: 980 000 € bežné + 85 000 € kapitálové výdavky (spolu 1 065 000 €) za všetky podprogramy. Rozdelenie na podprogram 2.5 nie je v dostupných zdrojoch – 85 000 € kapitálových výdavkov pravdepodobne smeruje práve do debarierizácie [overiť]. V predchádzajúcich ročníkoch bola alokácia na 2.5 100 000 € (2023).",
-    "vyska_prispevku": "Podľa výzvy z predchádzajúcich rokov (2021, 2023): max. 30 000 € na jeden projekt a max. 2 žiadosti od jedného žiadateľa. Minimálna výška nie je známa. Pre ročník 2027 externý agregátor tiež uvádza 30 000 € a mieru dotácie 80 % – potvrdiť v texte výzvy.",
-    "spolufinancovanie": "Minimálne 20 % z celkového rozpočtu projektu pri podaní žiadosti; v zmluve sa upraví na 20 % z oprávnených nákladov (podľa výzvy 2023; overiť pre 2027). Príklad: dotácia 30 000 € → celkový rozpočet min. 37 500 €, vlastné zdroje mesta min. 7 500 €. Limit spolufinancovania mesta nie je v profile – doplniť. Dotácia sa poskytuje formou kapitálového výdavku a len na základe projektovej dokumentácie.",
-    "sposob_podania": "Národná dotácia MK SR – nie ITMS21+. Postup (podľa výzvy z minulých rokov, overiť v texte 2027): 1) elektronická registrácia žiadosti cez formulár na stránke MK SR (culture.gov.sk/sk/dotacie-2027), vygenerovaný formulár podpísaný štatutárom; 2) dotazníky vyplnené online a stiahnuté ako PDF; 3) odoslanie kompletnej žiadosti s prílohami v stanovenej forme (elektronická schránka MK SR cez slovensko.sk alebo poštou) s uvedením v predmete „PROGRAM 2 – Kultúra znevýhodnených skupín“. Overiť, či rozhoduje dátum odoslania alebo doručenia – pri poštovom podaní odoslať najneskôr 14. 12.",
-    "opravnene_aktivity": [
-     "Bezbariérové vstupy, rampy, bezbariérové plošiny a výťahy (príklady uvádza MK)",
-     "Bezbariérové hygienické zariadenia",
-     "Vodiace hmatové línie a orientačné prvky, nápisy v Braillovom písme",
-     "Samoobslužné riešenia a prvky univerzálneho dizajnu v kultúrnych objektoch a lokalitách kultúrneho dedičstva",
-     "Vypracovanie projektovej dokumentácie debarierizácie (podľa Dodatku č. 1 – projekt, ktorého zámerom je len PD)"
-    ],
-    "obmedzenia": [
-     "Termín 15. 12. 2026 – k dispozícii len 2 pracovné dni (14. a 15. 12.).",
-     "Max. 2 žiadosti na žiadateľa a max. 30 000 € na projekt (podľa predchádzajúcich ročníkov – overiť).",
-     "Povinné spolufinancovanie min. 20 % z celkového rozpočtu.",
-     "Dotácia sa poskytuje len na základe projektovej dokumentácie (vrátane vizualizácie a harmonogramu); výnimka: projekt len na vytvorenie PD.",
-     "Objekt musí mať kultúrnu/umeleckú funkciu (kultúrna infraštruktúra alebo lokalita kultúrneho dedičstva) – školské budovy, hokejová hala, MsÚ samotný nie sú vhodné.",
-     "Podľa výzvy z roku 2021 nemožno dotáciu z 2.5 použiť na obnovu národnej kultúrnej pamiatky (Kostol sv. Martina) – overiť pre 2027.",
-     "Žiadateľ musí vyplniť dotazník prístupnosti objektu a dotazník pre účel štátnej/minimálnej pomoci pre každý projekt osobitne.",
-     "Zákon neposkytuje právny nárok na dotáciu; konkurenčné hodnotenie odbornou komisiou.",
-     "Kapitálové výdavky: celková alokácia len 85 000 € pre celý program – vysoká konkurencia."
-    ],
-    "dokumenty": [
-     {
-      "nazov": "Formulár elektronickej registrácie žiadosti (s rozpočtom projektu) podpísaný štatutárom",
-      "popis": "Online formulár MK SR; obsahuje údaje o žiadateľovi, projekte, celkový rozpočet a spolufinancovanie; po vyplnení sa vygeneruje PDF na podpis štatutára.",
-      "kto_pripravi": "Referent MsÚ pre projekty / ekonómka; podpis primátor J. Kanuščák",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Údaje o mestskom subjekte z profilu: IČO 00327379, Krivianska 1, 082 71 Lipany. Overiť, či výzva 2027 vyžaduje kvalifikovaný elektronický podpis."
-     },
-     {
-      "nazov": "Dotazník prístupnosti objektu (online dotazník MK SR, uložený ako PDF)",
-      "popis": "Posúdenie aktuálnej bezbariérovosti objektu a plánovanej úpravy; vypĺňa sa osobitne na každý projekt; nadväzuje na Rukoväť debarierizácie kultúrnej infraštruktúry.",
-      "kto_pripravi": "Technik MsÚ / pracovník stavebného úradu s pomocou projektanta; správca objektu (knižnica/galéria)",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Pred vyplnením prečítať Rukoväť debarierizácie (zverejnená na culture.gov.sk/sk/dotacie-2027)."
-     },
-     {
-      "nazov": "Dotazník pre žiadateľa pre účel štátnej/minimálnej pomoci",
-      "popis": "Vyhlásenie o tom, či žiadateľ vykonáva hospodársku činnosť (relevantné napr. pri TIC, prenájmoch, Thermalpark ako partnerovi).",
-      "kto_pripravi": "Ekonomické oddelenie MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Pri objektoch s komerčným využitím sa môže uplatniť minimálna pomoc."
-     },
-     {
-      "nazov": "Projektová dokumentácia vrátane vizualizácie stavu po úprave a harmonogramu prác (príloha b) 4. – znenie zmenené Dodatkom č. 1)",
-      "popis": "PD debarierizácie objektu, vizualizácia výsledného stavu a harmonogram prác financovaných z dotácie. Ak je zámerom len vytvorenie PD, prílohy b) 3. a b) 5. nie sú potrebné (obsah b) 4. pri takomto projekte overiť priamo vo výzve).",
-      "kto_pripravi": "Externý projektant (autorizovaný architekt/stavebný inžinier) cez objednávku mesta; kontrola technik MsÚ",
-      "narocnost": "vysoká",
-      "odhad_dni_pripravy": 20,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Ak PD neexistuje, nie je reálne ju vypracovať do 15. 12. Vtedy zvážiť PD-only projekt (štúdia/koncept + rozpočet na zhotovenie PD). Overiť, či mesto nemá PD ku knižnici/galérii/kultúrnemu domu."
-     },
-     {
-      "nazov": "Položkový rozpočet a cenová ponuka/oceňovací výkaz (vecne pravdepodobne príloha b) 3. alebo b) 5. – overiť)",
-      "popis": "Rozpis oprávnených výdavkov (kapitálové výdavky) a spolufinancovania min. 20 %. Presnú povinnú prílohu z výzvy treba overiť – Dodatok ju pri PD-only projekte neprikazuje.",
-      "kto_pripravi": "Projektant / rozpočtár; ekonómka MsÚ",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Pri PD-only projekte stačí cenová ponuka na vypracovanie PD (min. 1–2 ponuky)."
-     },
-     {
-      "nazov": "Doklad o vlastníckom/užívacom práve k objektu (list vlastníctva, nie starší ako 3 mesiace)",
-      "popis": "Preukázanie vlastníctva alebo správy budovy, kde sa debarierizácia vykoná.",
-      "kto_pripravi": "Referent majetku MsÚ (LV online z katastrálneho portálu)",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "áno",
-      "poznamka": "Zrejme spadá pod prílohu, ktorá sa pri PD-only nevyžaduje – overiť."
-     },
-     {
-      "nazov": "Stanovisko/rozhodnutie stavebného alebo pamiatkového úradu k úprave (ak sa vyžaduje)",
-      "popis": "Pri stavebných úpravách stavebné povolenie/ohlásenie; pri pamiatkových objektoch záväzné stanovisko KPÚ Prešov.",
-      "kto_pripravi": "Spoločný stavebný úrad / projektant",
-      "narocnost": "vysoká",
-      "odhad_dni_pripravy": 30,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Rozhodujúce pri realizačnom projekte; pri PD-only projekte pravdepodobne nie je potrebné – overiť v texte výzvy."
-     },
-     {
-      "nazov": "Zriaďovacia listina / doklad o právnej subjektivite (len ak podáva školská alebo kultúrna organizácia mesta)",
-      "popis": "Preukázanie oprávnenosti rozpočtovej/príspevkovej organizácie zriadenej obcou (ZUŠ, ZŠ Hviezdoslavova).",
-      "kto_pripravi": "Riaditeľ organizácie / MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "áno",
-      "poznamka": "Netýka sa žiadosti podanej priamo mestom."
-     },
-     {
-      "nazov": "Doklad o štatutárovi a súhlas s poskytnutím osobných údajov (formulár MK SR)",
-      "popis": "Identifikácia štatutára: Jozef Kanuščák, primátor mesta (podľa profilu mesta); formulár Súhlas s poskytnutím osobných údajov je zverejnený na stránke dotácií.",
-      "kto_pripravi": "Sekretariát primátora",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "áno",
-      "poznamka": "Zoznam príloh presne porovnať s textom výzvy – predchádzajúce ročníky sa môžu líšiť."
-     }
-    ],
-    "ulohy": [
-     {
-      "uloha": "Rozhodnutie primátora „ísť / neísť“ a výber objektu (Mestská knižnica / galéria / KD) a typu projektu (realizácia alebo len PD)",
-      "zodpovedny": "Primátor J. Kanuščák + vedúci odboru výstavby/majetku",
-      "dni_pred_terminom": 3,
-      "poznamka": "Realizačný projekt je reálny len ak už existuje PD s vizualizáciou. Inak zvoliť projekt len na vypracovanie PD (Dodatok č. 1).",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Stiahnuť plné znenie Výzvy 2027 a Rukoväť debarierizácie z culture.gov.sk/sk/dotacie-2027; potvrdiť zoznam príloh b) 1.–b) 5., oprávnených žiadateľov, max. dotáciu, spôsob doručenia a rozhodujúci dátum",
-      "zodpovedny": "Projektový manažér mesta / externá agentúra",
-      "dni_pred_terminom": 3,
-      "poznamka": "V analýze chýba text výzvy 2027 – overenie je kritické.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Zistiť stav existujúcej PD, vlastnícke vzťahy (LV) a využitie objektu pre kultúru; vyžiadať cenovú ponuku na PD/stavebné práce",
-      "zodpovedny": "Referent majetku MsÚ + technik",
-      "dni_pred_terminom": 3,
-      "poznamka": "Telefonicky osloviť projektanta a rozpočtára ešte dnes/v pondelok ráno.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Vyplniť online dotazník prístupnosti objektu a dotazník pre štátnu/minimálnu pomoc; uložiť PDF",
-      "zodpovedny": "Technik MsÚ + ekonomické oddelenie",
-      "dni_pred_terminom": 2,
-      "poznamka": "Dotazník sa vypĺňa osobitne pre každý projekt.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Doplniť text projektu a rozpočet (min. 20 % spolufinancovanie) do registračného formulára; schváliť výšku vlastného podielu",
-      "zodpovedny": "Projektový manažér + ekonómka",
-      "dni_pred_terminom": 2,
-      "poznamka": "Použiť predpripravený text z tejto analýzy; doplniť názov objektu a sumy.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Zostaviť balík príloh (PD/vizualizácia/harmonogram alebo cenová ponuka na PD, LV, rozpočet, dotazníky) a skontrolovať s výzvou",
-      "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 1,
-      "poznamka": "Skontrolovať kompletnosť pred podpisom.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Podpis formulára štatutárom (elektronicky alebo písomne) a odoslanie žiadosti podľa výzvy (elektronická schránka MK SR alebo pošta, v predmete uviesť „PROGRAM 2 – Kultúra znevýhodnených skupín“)",
-      "zodpovedny": "Primátor + podateľňa MsÚ",
-      "dni_pred_terminom": 1,
-      "poznamka": "Odoslať už v pondelok 14. 12.; v posledný deň riziko technických problémov a pošty.",
-      "termin": "2026-12-15",
-      "po_termine": true
-     },
-     {
-      "uloha": "Záložný termín na odoslanie a uchovanie dokladu o podaní",
-      "zodpovedny": "Podateľňa MsÚ",
-      "dni_pred_terminom": 0,
-      "poznamka": "Utorok 15. 12. 2026 – posledný deň (vrátane).",
-      "termin": "2026-12-15",
-      "po_termine": false
-     }
-    ],
-    "napady_projektov": [
-     {
-      "nazov": "Projektová dokumentácia debarierizácie Mestskej knižnice a Mestskej galérie Lipany",
-      "popis": "Projekt len na vypracovanie PD (podľa Dodatku č. 1): bezbariérový vstup, plošina/výťah, WC pre OZP, hmatové línie. Najrealistickejší variant do 15. 12. Následne sa žiada o realizáciu v ďalšom ročníku.",
-      "ziadatel": "Mesto Lipany",
-      "vazba_na_profil": "Mestská knižnica a Mestská galéria sú v správe mesta; priorita mesta – obnova verejných budov a kultúra."
-     },
-     {
-      "nazov": "Bezbariérový prístup do kultúrneho domu / priestorov pre kultúru",
-      "popis": "Rampa, bezbariérové WC, orientačné prvky; realizácia, ak je PD hotová. Budovu a stav treba overiť.",
-      "ziadatel": "Mesto Lipany",
-      "vazba_na_profil": "Profil: záujem o rekonštrukciu kultúrneho domu / priestorov pre kultúru [overiť budovu a stav]."
-     },
-     {
-      "nazov": "Prístupnosť Archeoparku Hradisko a rozhľadne Balažka (hmatové línie, nápisy v Braillovom písme, upravené trasy)",
-      "popis": "Sprístupnenie lokality kultúrneho dedičstva pre OZP; môže nadväzovať na rozvoj cestovného ruchu (Thermalpark ako partner).",
-      "ziadatel": "Mesto Lipany",
-      "vazba_na_profil": "Priorita cestovný ruch; Archeopark a rozhľadňa vo vlastníctve mesta."
-     },
-     {
-      "nazov": "Debarierizácia ZUŠ – koncertná/výchovná sála",
-      "popis": "Ak ZUŠ patrí mestu a má sálu na kultúrne podujatia; podanie za ZUŠ alebo mesto po overení oprávnenosti.",
-      "ziadatel": "ZUŠ Lipany / Mesto Lipany [overiť]",
-      "vazba_na_profil": "Škola v zriaďovateľskej pôsobnosti mesta."
-     },
-     {
-      "nazov": "Iné výzvy mimo tohto podprogramu: informačná debarierizácia (2.6), živá kultúra (2.1) pre OZ a FS Šarišská Lipa",
-      "popis": "Uzávierka 30. 11. 2026 už uplynula – sledovať ročník 2028.",
-      "ziadatel": "OZ, farnosť, mesto",
-      "vazba_na_profil": "FS Šarišská Lipa, Tanečný klub Tília, knižnica, galéria."
-     }
-    ],
-    "predpripravene": {
-     "nazov_projektu": "Debarierizácia kultúrnej infraštruktúry mesta Lipany – [doplniť objekt: Mestská knižnica / Mestská galéria / kultúrny dom]",
-     "popis_projektu": "Projekt rieši odstránenie fyzických bariér v objekte [doplniť názov a adresu], ktorý vo vlastníctve Mesta Lipany slúži na kultúrne a komunitné aktivity (knižničné služby, výstavy, podujatia miestnych súborov a spolkov). Cieľom je zabezpečiť samostatný a dôstojný prístup osobám so zdravotným postihnutím, seniorom a rodičom s kočíkmi s uplatnením zásad univerzálneho dizajnu a samoobslužných riešení. Navrhované opatrenia: [bezbariérový vstup/rampa], [plošina alebo výťah], [bezbariérové hygienické zariadenie], vodiace hmatové línie, kontrastné označenie a orientačné nápisy aj v Braillovom písme [upraviť podľa PD]. Projekt vychádza z vyplneného dotazníka prístupnosti objektu a z projektovej dokumentácie s vizualizáciou stavu po úprave a harmonogramom prác [alebo: zámerom projektu je vypracovanie projektovej dokumentácie debarierizácie podľa Dodatku č. 1 k výzve]. Realizácia prebehne v roku 2027. Celkový rozpočet je [doplniť] €, z toho dotácia MK SR [max. 80 %] a vlastné spolufinancovanie mesta min. 20 % [doplniť]. Po realizácii zostane objekt prístupný aj pri pravidelných kultúrnych podujatiach mesta a bude udržiavaný z rozpočtu mesta.",
-     "zdovodnenie_potreby": "Lipany sú mestom s viac ako 6 400 obyvateľmi v okrese Sabinov, ktorý patrí medzi najmenej rozvinuté okresy SR. Kultúrne objekty mesta sú často v starších budovách bez bezbariérového prístupu; osoby s obmedzenou mobilitou a seniori nemajú rovnaké možnosti účasti na kultúre. V meste žije aj marginalizovaná rómska komunita (Za traťou), pre ktorú je dostupnosť kultúrnych a komunitných služieb dôležitým nástrojom inklúzie. Mesto nemá dostatok vlastných kapitálových zdrojov na plošnú debarierizáciu bez podpory štátu. Konkrétne údaje o počte osôb so zdravotným postihnutím a návštevnosti doplniť zo štatistiky mesta [overiť].",
-     "sulad_so_strategiami": "Súlad s Programom rozvoja mesta Lipany 2016 – 2023 a prípadným novým PHRSR [overiť platnosť], s Plánom rozvoja NRO Sabinov (2022, Dodatok č. 1 2024) a so zásadami Celoštátnej stratégie ochrany a podpory ľudských práv (zameranie programu MK) [overiť citáciu]. Priority mesta: obnova verejných budov, kultúra, rozvoj cestovného ruchu.",
-     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Jozef Kanuščák, primátor mesta (údaje podľa profilu mesta)."
-    },
-    "overit": [
-     "Plné znenie Výzvy v podprograme 2.5 na rok 2027 (nie len Dodatok č. 1): presný zoznam príloh b) 1.–b) 5., oprávnení žiadatelia, oprávnené výdavky.",
-     "Max. výška dotácie (30 000 €?), počet žiadostí (max. 2?) a spolufinancovanie (min. 20 %) pre rok 2027.",
-     "Spôsob a rozhodujúci dátum podania: odoslanie vs. doručenie, elektronická schránka vs. pošta, požiadavka na kvalifikovaný elektronický podpis.",
-     "Či je projekt len na vypracovanie PD oprávnený a aké podklady sú v takom prípade povinné (obsah prílohy b) 4.).",
-     "Oprávnenosť cirkevných subjektov, OZ a škôl v ročníku 2027 (pôvodne len VÚC/obce a ich organizácie).",
-     "Či sa dá z 2.5 financovať bezbariérový vstup k národnej kultúrnej pamiatke (Kostol sv. Martina) – podľa výzvy 2021 nie obnova NKP.",
-     "Existencia projektovej dokumentácie, vlastníctvo (LV) a stav kultúrneho domu, knižnice, galérie, ZUŠ (adresa a právna subjektivita).",
-     "Limit vlastných zdrojov mesta (20 % z rozpočtu projektu) a súhlas MsZ/primátora s predložením a spolufinancovaním.",
-     "Platnosť PHRSR mesta po roku 2023.",
-     "Kedy ministerstvo rozhodne o pridelení dotácie a obdobie oprávnenosti výdavkov v roku 2027."
-    ],
-    "istota": "stredná",
-    "istota_dovod": "Overené: vyhlasovateľ MK SR, termín 15. 12. 2026, alokácia programu (980 000 € bežné + 85 000 € kapitálové) a obsah Dodatku č. 1. Parametre (obce ako žiadatelia, max. 30 000 €, max. 2 žiadosti, 20 % spolufinancovanie, štruktúra príloh) vychádzajú z výziev z rokov 2021 a 2023, nie z plného znenia výzvy 2027, ktoré sa mi nepodarilo získať. Presný zoznam príloh preto nie je potvrdený.",
-    "zdroje": [
-     {
-      "nazov": "MK SR – Dotácie 2027 (termíny, formuláre, Rukoväť debarierizácie, rozpočet)",
-      "url": "https://www.culture.gov.sk/sk/dotacie-2027"
-     },
-     {
-      "nazov": "Dodatok č. 1 k Výzve v podprograme 2.5 (2027)",
-      "url": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf"
-     },
-     {
-      "nazov": "Výzva Program 2 Kultúra znevýhodnených skupín na rok 2023 (porovnávací text – prílohy, 20 % spolufinancovanie, 30 000 €)",
-      "url": "https://www.culture.gov.sk/storage/2022/11/Vy%CC%81zva-program-c%CC%8C.-2-na%CC%81vrh-na-rok-2023-1.pdf"
-     },
-     {
-      "nazov": "TASR/teraz.sk – MK vyhlásilo dotačné výzvy na rok 2027",
-      "url": "https://www.teraz.sk/kultura/mk-vyhlasilo-dotacne-vyzvy-na-rok-20/1005171-clanok.html"
-     },
-     {
-      "nazov": "MK SR – výzva 2.5 z roku 2023 (30 000 €, 2 žiadosti)",
-      "url": "https://www.culture.gov.sk/sk/aktualita/ministerstvo-kultury-zverejnilo-novu-dotacnu-vyzvu-na-predkladanie-ziadosti-na-podporu-projektov-zameranych-na-podporu-fyzickej-debarierizacie-suvisiacej-s-oblastou-kultury-alebo-umenia"
-     },
-     {
-      "nazov": "VOV v praxi – oprávnení žiadatelia 2.5 (VÚC/obce a ich organizácie)",
-      "url": "https://www.vovpraxi.sk/sk/aktuality/nova-dotacna-vyzva-podpora-projektov-zameranych-na-fyzicku-debarierizaciu-suvisiacu-s-oblastou-kultury-alebo-umenia.a-671.html"
-     }
-    ],
-    "uzavierky": [
-     {
-      "datum": "2026-12-15",
-      "popis": "Uzávierka predkladania žiadostí v podprograme 2.5 Fyzická debarierizácia (vrátane)"
-     },
-     {
-      "datum": "2026-11-13",
-      "popis": "Vypracovanie Dodatku č. 1 (zmena prílohy b) 4. – PD, možnosť projektu len na PD)"
-     },
-     {
-      "datum": "2026-11-30",
-      "popis": "Uzávierka ostatných podprogramov programu Kultúra znevýhodnených skupín a Obnovme si svoj dom (už uplynula)"
-     },
-     {
-      "datum": "2027-12-15",
-      "popis": "Avízo – vrátenie nevyčerpaných finančných prostriedkov (ak sa vracajú do 15. 12. 2027)"
-     }
-    ],
-    "itms_api": null,
-    "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2026-12-15",
     "planovaci_termin_zdroj": "termín podania"
    }
   }
@@ -8422,10 +7717,28 @@
     "dovod": "Štipendium 10.2.1 je len pre fyzické osoby pôsobiace v tanci, nie pre obce, školy, cirkev ani OZ. Termín je 21. 12. 2026, čiže do 10 dní od dnešného dátumu, a výzva je podľa zdroja možno už zatvorená. Odporúčam len informačne preposlať túto výzvu talentovaným jednotlivcom z Lipian, ak existujú.",
     "vylucujuci_dovod": "Typ žiadateľa: oprávnený je výlučne fyzická osoba (jednotlivec) v oblasti tanca, nie obec ani organizácie. Mesto nemôže žiadať."
    }
+  },
+  {
+   "slug": "kyberneticka-bezpecnost-samosprav-do-6000-obyvatelov",
+   "nazov": "Kybernetická bezpečnosť samospráv do 6000 obyvateľov",
+   "url": "https://mapapartnerstva.gov.sk/?vyzvy=kyberneticka-bezpecnost-samosprav-do-6000-obyvatelov",
+   "datum_ukoncenia": "2027-01-15",
+   "vyhlasovatel": "",
+   "zdroj": "Mapa partnerstva",
+   "triedenie": {
+    "relevantne": false,
+    "skore": 5,
+    "kategorie": [
+     "mesto"
+    ],
+    "hlavny_ziadatel": "Mesto Lipany (nie je oprávnený)",
+    "dovod": "Výzva je určená samosprávam do 6000 obyvateľov, Lipany majú cca 6 475 obyvateľov, takže mesto nespĺňa limit. Kód NP-EFRR a názov naznačujú národný projekt, ktorý zvyčajne podáva konkrétny štátny subjekt, nie mesto.",
+    "vylucujuci_dovod": "Veľkosť obce: výzva je pre samosprávy do 6000 obyvateľov, Lipany (6 475 obyvateľov k 31. 12. 2025) limit prekračujú."
+   }
   }
  ],
  "statistika": {
-  "na_mape": 743,
+  "na_mape": 750,
   "zdroje": [
    "Mapa partnerstva",
    "Informačná poradenská linka MIRRI SR (prehľad všetkých výziev)",
@@ -8437,8 +7750,8 @@
    "Úrad splnomocnenca vlády pre rómske komunity",
    "Fond na podporu športu – športová infraštruktúra"
   ],
-  "aktivne_psk": 122,
-  "relevantne": 17,
+  "aktivne_psk": 121,
+  "relevantne": 15,
   "nove_analyzy": 0
  }
 }
