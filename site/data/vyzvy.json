@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-17T04:59+00:00",
+ "aktualizovane": "2026-12-18T04:59+00:00",
  "demo": false,
  "mesto": "Lipany",
  "kategorie": {
@@ -221,7 +221,7 @@
       "zodpovedny": "Projektový manažér mesta (prípadne externá agentúra)",
       "dni_pred_terminom": 88,
       "poznamka": "Ak obce nie sú oprávnené, výzvu odporučiť len ako informáciu (alebo hľadať prevádzkovateľa).",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -229,7 +229,7 @@
       "zodpovedny": "Primátor J. Kanuščák, prednosta MsÚ",
       "dni_pred_terminom": 85,
       "poznamka": "Zvážiť väzbu na novú MŠ s kuchyňou a ZŠ Komenského.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -237,7 +237,7 @@
       "zodpovedny": "Referát majetku a výstavby, spoločný stavebný úrad",
       "dni_pred_terminom": 80,
       "poznamka": "Zvážiť 2 varianty: novostavba vs. rekonštrukcia existujúcej budovy.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -245,7 +245,7 @@
       "zodpovedny": "Odd. sociálnych vecí, matrika, projektový manažér",
       "dni_pred_terminom": 70,
       "poznamka": "Podklad do zdôvodnenia projektu.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -253,7 +253,7 @@
       "zodpovedny": "Projektový manažér, odd. sociálnych vecí",
       "dni_pred_terminom": 70,
       "poznamka": "Písomne e-mailom alebo cez webinár/FAQ k výzve.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -261,7 +261,7 @@
       "zodpovedny": "Referát výstavby, externý projektant",
       "dni_pred_terminom": 65,
       "poznamka": "Verejné obstarávanie projektanta, ak je nad limit.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -269,7 +269,7 @@
       "zodpovedny": "Ekonóm mesta, primátor",
       "dni_pred_terminom": 45,
       "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní, ešte je čas doplniť rezervu.",
-      "termin": "2027-01-01",
+      "termin": "2027-01-02",
       "po_termine": false
      },
      {
@@ -277,7 +277,7 @@
       "zodpovedny": "Projektant, spoločný stavebný úrad, energetický audítor",
       "dni_pred_terminom": 35,
       "poznamka": "Pri nedostatku času zvážiť, či výzva umožňuje doložiť povolenie neskôr.",
-      "termin": "2027-01-11",
+      "termin": "2027-01-12",
       "po_termine": false
      },
      {
@@ -285,7 +285,7 @@
       "zodpovedny": "Ekonóm, odd. sociálnych vecí",
       "dni_pred_terminom": 30,
       "poznamka": "Vrátane poplatkov rodičov.",
-      "termin": "2027-01-16",
+      "termin": "2027-01-17",
       "po_termine": false
      },
      {
@@ -293,7 +293,7 @@
       "zodpovedny": "Mestské zastupiteľstvo, primátor",
       "dni_pred_terminom": 25,
       "poznamka": "Presná suma v eurách.",
-      "termin": "2027-01-21",
+      "termin": "2027-01-22",
       "po_termine": false
      },
      {
@@ -301,7 +301,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 12,
       "poznamka": "Overiť funkčný prístup do ITMS21+ a KEP štatutára vopred.",
-      "termin": "2027-02-03",
+      "termin": "2027-02-04",
       "po_termine": false
      },
      {
@@ -309,7 +309,7 @@
       "zodpovedny": "Primátor J. Kanuščák",
       "dni_pred_terminom": 0,
       "poznamka": "Odporúčam podať v prvom hodnotiacom kole, ak je alokácia obmedzená.",
-      "termin": "2027-02-15",
+      "termin": "2027-02-16",
       "po_termine": false
      }
     ],
@@ -384,7 +384,7 @@
     "istota_dovod": "Plné znenie výzvy ani príručku pre žiadateľa som na webe nenašiel. Údaje o dátume vyhlásenia, území a vyhlasovateľovi sú z Mapy partnerstva a harmonogramu. Zoznam príloh, spolufinancovanie, výška príspevku a okruh oprávnených žiadateľov sú odhad podľa typických výziev EFRR. Označenie „vybrané subjekty“ v harmonograme je navyše rizikom pre oprávnenosť obcí.",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -571,7 +571,7 @@
       "dni_pred_terminom": 60,
       "poznamka": "Termín podania nie je určený. Dni sú počítané od interného cieľového termínu, ktorý si mesto zvolí.",
       "zodpovedny": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
@@ -580,7 +580,7 @@
       "dni_pred_terminom": 58,
       "poznamka": "Pri písomnej otázke počítať s lehotou na odpoveď.",
       "zodpovedny": "",
-      "termin": "2026-12-19",
+      "termin": "2026-12-20",
       "po_termine": false
      },
      {
@@ -589,7 +589,7 @@
       "dni_pred_terminom": 55,
       "poznamka": "Pravdepodobný výsledok podľa dostupných údajov: mesto výzvu nepodá.",
       "zodpovedny": "",
-      "termin": "2026-12-22",
+      "termin": "2026-12-23",
       "po_termine": false
      },
      {
@@ -598,7 +598,7 @@
       "dni_pred_terminom": 50,
       "poznamka": "Ide o odporúčanie, mesto nie je žiadateľ.",
       "zodpovedny": "",
-      "termin": "2026-12-27",
+      "termin": "2026-12-28",
       "po_termine": false
      },
      {
@@ -607,7 +607,7 @@
       "dni_pred_terminom": 45,
       "poznamka": "Ide o podmienenú vetvu.",
       "zodpovedny": "",
-      "termin": "2027-01-01",
+      "termin": "2027-01-02",
       "po_termine": false
      },
      {
@@ -616,7 +616,7 @@
       "dni_pred_terminom": 40,
       "poznamka": "Dlhá príprava; typicky mesiace.",
       "zodpovedny": "",
-      "termin": "2027-01-06",
+      "termin": "2027-01-07",
       "po_termine": false
      },
      {
@@ -625,7 +625,7 @@
       "dni_pred_terminom": 15,
       "poznamka": "MsZ treba zaradiť do programu včas.",
       "zodpovedny": "",
-      "termin": "2027-01-31",
+      "termin": "2027-02-01",
       "po_termine": false
      },
      {
@@ -634,7 +634,7 @@
       "dni_pred_terminom": 3,
       "poznamka": "Poistiť sa kvalifikovaným elektronickým podpisom štatutára.",
       "zodpovedny": "",
-      "termin": "2027-02-12",
+      "termin": "2027-02-13",
       "po_termine": false
      }
     ],
@@ -719,7 +719,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -925,70 +925,70 @@
       "zodpovedny": "Projektový manažér mesta / prednosta MsÚ",
       "dni_pred_terminom": 365,
       "poznamka": "Termín podania dnes neexistuje – dni sú orientačne vzhľadom na hypotetický termín novej výzvy.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Overiť zaradenie Lipán v Atlase rómskych komunít 2019 a počet žiakov z MRK v ZŠ Komenského 113 a Hviezdoslavova 1",
       "zodpovedny": "Školský úrad Lipany, riaditelia ZŠ, komunitné centrum",
       "dni_pred_terminom": 300,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Zmapovať stav projektovej dokumentácie, stavebného povolenia a pozemkov pre novú budovu ZŠ Komenského (6 tried) a prípadné ďalšie investície",
       "zodpovedny": "Referát výstavby / spoločný stavebný úrad",
       "dni_pred_terminom": 280,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Stiahnuť kompletný text výzvy (ZIP z romovia.vlada.gov.sk) a z neho zostaviť presný zoznam príloh a podmienok",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 250,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Objednať/aktualizovať projektovú dokumentáciu a rozpočet, začať stavebné konanie",
       "zodpovedny": "Externý projektant, mesto",
       "dni_pred_terminom": 240,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Aktualizovať PHRSR mesta (aj pre MRK a školstvo) a pripraviť desegregačné zdôvodnenie",
       "zodpovedny": "Projektový manažér, primátor",
       "dni_pred_terminom": 150,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Schváliť zámer a zabezpečenie financovania v MsZ",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
       "uloha": "Zhromaždiť doklady o vlastníctve, údaje o žiakoch, čestné vyhlásenia",
       "zodpovedny": "Referát majetku, riaditelia škôl, právny referát",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-16",
+      "termin": "2027-01-17",
       "po_termine": false
      },
      {
       "uloha": "Vyplniť ŽoNFP v ITMS21+ a zrevidovať prílohy",
       "zodpovedny": "Projektový manažér / externá agentúra",
       "dni_pred_terminom": 14,
-      "termin": "2027-02-01",
+      "termin": "2027-02-02",
       "po_termine": false
      },
      {
       "uloha": "Podpísať a predložiť ŽoNFP v ITMS21+",
       "zodpovedny": "Primátor Jozef Kanuščák (štatutár)",
       "dni_pred_terminom": 3,
-      "termin": "2027-02-12",
+      "termin": "2027-02-13",
       "po_termine": false
      }
     ],
@@ -1051,7 +1051,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -1239,7 +1239,7 @@
       "zodpovedny": "Primátor, prednosta MsÚ",
       "dni_pred_terminom": 95,
       "poznamka": "Termín podania nie je určený. Dni sa počítajú od plánovaného dátumu podania žiadosti (D).",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1247,7 +1247,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 93,
       "poznamka": "Ak mesto nemá projektového manažéra, treba externú agentúru alebo konzultáciu s Envirofondom.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1255,7 +1255,7 @@
       "zodpovedny": "Ekonomické oddelenie, hlavný kontrolór",
       "dni_pred_terminom": 90,
       "poznamka": "Využiť záverečný účet 2025 a návrh rozpočtu 2027.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1263,7 +1263,7 @@
       "zodpovedny": "Majetkové oddelenie, stavebný úrad",
       "dni_pred_terminom": 88,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1271,7 +1271,7 @@
       "zodpovedny": "Externý audítor, projektant (zadá MsÚ)",
       "dni_pred_terminom": 85,
       "poznamka": "Najdlhšia položka. Ak PD existuje, stačí ju aktualizovať.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1279,7 +1279,7 @@
       "zodpovedny": "Spoločný stavebný úrad, projektant",
       "dni_pred_terminom": 70,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1287,7 +1287,7 @@
       "zodpovedny": "Projektový manažér, IT",
       "dni_pred_terminom": 45,
       "poznamka": "",
-      "termin": "2027-01-01",
+      "termin": "2027-01-02",
       "po_termine": false
      },
      {
@@ -1295,7 +1295,7 @@
       "zodpovedny": "Prednosta MsÚ",
       "dni_pred_terminom": 35,
       "poznamka": "Vzory sú na envirofond.sk/uvery.",
-      "termin": "2027-01-11",
+      "termin": "2027-01-12",
       "po_termine": false
      },
      {
@@ -1303,7 +1303,7 @@
       "zodpovedny": "Hlavný kontrolór, ekonomické oddelenie",
       "dni_pred_terminom": 28,
       "poznamka": "Stanovisko musí byť hotové pred rokovaním MsZ.",
-      "termin": "2027-01-18",
+      "termin": "2027-01-19",
       "po_termine": false
      },
      {
@@ -1311,7 +1311,7 @@
       "zodpovedny": "Mestské zastupiteľstvo, primátor",
       "dni_pred_terminom": 21,
       "poznamka": "Ak MsZ ešte nezasadá, naplánovať termín skôr. Overiť potrebu úpravy rozpočtu 2027.",
-      "termin": "2027-01-25",
+      "termin": "2027-01-26",
       "po_termine": false
      },
      {
@@ -1319,7 +1319,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 7,
       "poznamka": "",
-      "termin": "2027-02-08",
+      "termin": "2027-02-09",
       "po_termine": false
      },
      {
@@ -1327,7 +1327,7 @@
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 0,
       "poznamka": "Po podaní čakať na rozhodnutie ministra a podpísať zmluvu.",
-      "termin": "2027-02-15",
+      "termin": "2027-02-16",
       "po_termine": false
      }
     ],
@@ -1453,7 +1453,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -1675,7 +1675,7 @@
       "zodpovedny": "Projektový manažér mesta / primátor",
       "dni_pred_terminom": 180,
       "poznamka": "Bez tohto kroku nemá zmysel pokračovať.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1683,14 +1683,14 @@
       "zodpovedny": "Primátor, vedúci referátu ŽP a rozvoja",
       "dni_pred_terminom": 170,
       "poznamka": "Overiť vlastníctvo pozemkov a rozpočtový rámec.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Zabezpečiť externého spracovateľa / agentúru na prípravu projektu a PZ IÚI",
       "zodpovedny": "MsÚ – referát rozvoja, verejné obstarávanie",
       "dni_pred_terminom": 165,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1698,21 +1698,21 @@
       "zodpovedny": "Projektový manažér, primátor",
       "dni_pred_terminom": 150,
       "poznamka": "Termín PZ podľa Sekretariátu RP PSK.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Objednať projektovú dokumentáciu s hydrologickým posúdením",
       "zodpovedny": "MsÚ – verejné obstarávanie",
       "dni_pred_terminom": 140,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Požiadať o vyjadrenia (SVP, vodoprávny orgán, ochrana prírody, správcovia sietí) a zistiť potrebu zisťovacieho konania EIA",
       "zodpovedny": "Projektant, Referát ŽP",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -1720,7 +1720,7 @@
       "zodpovedny": "Spoločný stavebný úrad, projektant",
       "dni_pred_terminom": 60,
       "poznamka": "Kolízia záujmov: dodržať postup.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
@@ -1728,21 +1728,21 @@
       "zodpovedny": "Primátor, MsZ, ekonomický referát",
       "dni_pred_terminom": 50,
       "poznamka": "Využiť rokovanie o rozpočte 2027.",
-      "termin": "2026-12-27",
+      "termin": "2026-12-28",
       "po_termine": false
      },
      {
       "uloha": "Spracovať rozpočet projektu (podrobný rozpočet, položkový rozpočet, ukazovatele) a plán údržby",
       "zodpovedny": "Projektant, Technické služby, projektový manažér",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-06",
+      "termin": "2027-01-07",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť formulár ŽoNFP v ITMS21+ a všetky povinné prílohy, odoslať na kontrolu štatutárovi",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 15,
-      "termin": "2027-01-31",
+      "termin": "2027-02-01",
       "po_termine": false
      },
      {
@@ -1750,7 +1750,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák, projektový manažér",
       "dni_pred_terminom": 2,
       "poznamka": "Výzva je priebežná; podať čím skôr kvôli riziku vyčerpania alokácie.",
-      "termin": "2027-02-13",
+      "termin": "2027-02-14",
       "po_termine": false
      }
     ],
@@ -1851,7 +1851,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -2069,35 +2069,35 @@
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 180,
       "poznamka": "Urobiť okamžite (týždeň po 11. 12. 2026). Overiť aj zaradenie Lipán v Atlase 2019.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Stiahnuť a preštudovať výzvu, prílohy, príručku a FAQ (ITMS21+ a romovia.vlada.gov.sk); sprísniť zoznam príloh",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 175,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Určiť rozsah projektu (počet bytov, lokalita, rekonštrukcia vs. nová výstavba, vlastníctvo pozemkov) a odhad rozpočtu ≥ 100 000 €",
       "zodpovedny": "Primátor, referát majetku, projektant",
       "dni_pred_terminom": 165,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Zistiť stav PD a stavebného povolenia; obstarať projektanta, ak PD chýba",
       "zodpovedny": "Referát VO / referát výstavby",
       "dni_pred_terminom": 160,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Vypracovať DSP/DPS vrátane 15 % univerzálnych bytov a rozpočtu",
       "zodpovedny": "Externý projektant",
       "dni_pred_terminom": 150,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2105,42 +2105,42 @@
       "zodpovedny": "Projektant + príslušný stavebný úrad",
       "dni_pred_terminom": 60,
       "poznamka": "Povinné k termínu podania – kritická cesta.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť VZN/koncepciu prideľovania, kvóty MRK a zdravotne znevýhodnení, fond opráv 0,5 %",
       "zodpovedny": "Právnik MsÚ, sociálny referát",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
       "uloha": "Spracovať analýzu potrieb, súlad s PHRSR a plán asistencie bývania",
       "zodpovedny": "Projektový manažér, sociálny referát",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-06",
+      "termin": "2027-01-07",
       "po_termine": false
      },
      {
       "uloha": "Podrobný rozpočet, HzP a harmonogram",
       "zodpovedny": "Rozpočtár + projektový manažér",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-16",
+      "termin": "2027-01-17",
       "po_termine": false
      },
      {
       "uloha": "Schváliť zámer a spolufinancovanie/predfinancovanie v MsZ",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 21,
-      "termin": "2027-01-25",
+      "termin": "2027-01-26",
       "po_termine": false
      },
      {
       "uloha": "Vyplniť ŽoNFP v ITMS21+ a nahrať prílohy",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 10,
-      "termin": "2027-02-05",
+      "termin": "2027-02-06",
       "po_termine": false
      },
      {
@@ -2148,7 +2148,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 2,
       "poznamka": "Rezerva pre technické problémy ITMS21+.",
-      "termin": "2027-02-13",
+      "termin": "2027-02-14",
       "po_termine": false
      }
     ],
@@ -2242,7 +2242,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -2465,7 +2465,7 @@
       "zodpovedny": "Primátor J. Kanuščák + prednosta MsÚ",
       "dni_pred_terminom": 84,
       "poznamka": "Ak Lipany nie sú oprávnené, ďalšiu prácu zastaviť a presmerovať sily.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2473,7 +2473,7 @@
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 82,
       "poznamka": "Zdroje: eeagrants.org/sk/slovakia/programmes/green-transition, mapapartnerstva.gov.sk.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2884,7 +2884,7 @@
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 150,
       "poznamka": "Termín podania nie je určený – dni sú počítané od cieľového dátumu podania ŽoNFP (T).",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2892,7 +2892,7 @@
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 148,
       "poznamka": "Rozhodujúci krok – bez schváleného PZ nie je možné podať ŽoNFP.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2900,7 +2900,7 @@
       "zodpovedny": "Primátor, projektový manažér",
       "dni_pred_terminom": 140,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2908,7 +2908,7 @@
       "zodpovedny": "Referát majetku, stavebný úrad",
       "dni_pred_terminom": 135,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2916,7 +2916,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 120,
       "poznamka": "Schválenie RP môže trvať ďalšie týždne.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2924,7 +2924,7 @@
       "zodpovedny": "Projektant, stavebný úrad",
       "dni_pred_terminom": 100,
       "poznamka": "Len ak sú stavebné práce.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2932,7 +2932,7 @@
       "zodpovedny": "Sociálny referát, externý spracovateľ",
       "dni_pred_terminom": 80,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -2940,7 +2940,7 @@
       "zodpovedny": "Právnik mesta, primátor",
       "dni_pred_terminom": 60,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
@@ -2948,7 +2948,7 @@
       "zodpovedny": "Primátor, MsZ, ekonomický referát",
       "dni_pred_terminom": 45,
       "poznamka": "Zosúladiť s rozpočtom na 2027.",
-      "termin": "2027-01-01",
+      "termin": "2027-01-02",
       "po_termine": false
      },
      {
@@ -2956,7 +2956,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 20,
       "poznamka": "",
-      "termin": "2027-01-26",
+      "termin": "2027-01-27",
       "po_termine": false
      },
      {
@@ -2964,7 +2964,7 @@
       "zodpovedny": "Ekonomický referát, právnik, primátor",
       "dni_pred_terminom": 7,
       "poznamka": "",
-      "termin": "2027-02-08",
+      "termin": "2027-02-09",
       "po_termine": false
      },
      {
@@ -2972,7 +2972,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 0,
       "poznamka": "",
-      "termin": "2027-02-15",
+      "termin": "2027-02-16",
       "po_termine": false
      }
     ],
@@ -3057,7 +3057,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -3291,7 +3291,7 @@
       "zodpovedny": "Primátor / projektový manažér mesta",
       "dni_pred_terminom": 90,
       "poznamka": "Bez tohto kroku je ďalší postup neistý; podať ŽoNFP sa dá len k schválenému zámeru.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -3299,21 +3299,21 @@
       "zodpovedny": "Projektový manažér / externá agentúra",
       "dni_pred_terminom": 85,
       "poznamka": "Tento zoznam príloh je predbežný – dokumenty výzvy nebolo možné stiahnuť priamo.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Ak PZ nie je schválený alebo vypršal: požiadať RP PSK o predĺženie/nové schválenie alebo sledovať otvorenie nového okna námetov v RISK",
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 80,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Overiť stav projektovej dokumentácie, stavebného povolenia a vlastníctva pozemkov",
       "zodpovedny": "Referát výstavby / spoločný stavebný úrad / referát majetku",
       "dni_pred_terminom": 75,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -3321,42 +3321,42 @@
       "zodpovedny": "Projektant / spoločný stavebný úrad",
       "dni_pred_terminom": 60,
       "poznamka": "Najdlhšia položka; bez právoplatného povolenia ŽoNFP nepodať.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
       "uloha": "Aktualizovať rozpočet, prieskum trhu/PHZ a finančný plán so spolufinancovaním 8 %",
       "zodpovedny": "Ekonóm mesta + rozpočtár",
       "dni_pred_terminom": 45,
-      "termin": "2027-01-01",
+      "termin": "2027-01-02",
       "po_termine": false
      },
      {
       "uloha": "Rozhodnúť o prevádzkovom modeli a pripraviť vyhlásenie o využití infraštruktúry (hospodárska vs. nehospodárska činnosť)",
       "zodpovedny": "Projektový manažér + referát športu/kultúry",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-06",
+      "termin": "2027-01-07",
       "po_termine": false
      },
      {
       "uloha": "Získať súhlasy vlastníkov pozemkov, partnerov (PSK, Združenie obcí Hornej Torysy, SÚC PSK, Thermalpark ako užívateľ) a stanoviská dotknutých orgánov",
       "zodpovedny": "Primátor / referát majetku",
       "dni_pred_terminom": 35,
-      "termin": "2027-01-11",
+      "termin": "2027-01-12",
       "po_termine": false
      },
      {
       "uloha": "Schváliť v MsZ projekt, spolufinancovanie a udržateľnosť (aj v rozpočte na 2027)",
       "zodpovedny": "Mestské zastupiteľstvo",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-16",
+      "termin": "2027-01-17",
       "po_termine": false
      },
      {
       "uloha": "Spracovať formulár ŽoNFP a opis projektu v ITMS21+ (využiť predpripravený text)",
       "zodpovedny": "Projektový manažér / externý spracovateľ",
       "dni_pred_terminom": 20,
-      "termin": "2027-01-26",
+      "termin": "2027-01-27",
       "po_termine": false
      },
      {
@@ -3364,14 +3364,14 @@
       "zodpovedny": "Ekonomický odbor / sekretariát",
       "dni_pred_terminom": 15,
       "poznamka": "Potvrdenia nie staršie ako 3 mesiace.",
-      "termin": "2027-01-31",
+      "termin": "2027-02-01",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola ŽoNFP (kritériá, prílohy, rozpočet, súlad s PZ IÚI a uznesením RP PSK)",
       "zodpovedny": "Primátor / prednosta / externý hodnotiteľ",
       "dni_pred_terminom": 7,
-      "termin": "2027-02-08",
+      "termin": "2027-02-09",
       "po_termine": false
      },
      {
@@ -3379,7 +3379,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 2,
       "poznamka": "Overiť funkčnosť kvalifikovaného elektronického podpisu.",
-      "termin": "2027-02-13",
+      "termin": "2027-02-14",
       "po_termine": false
      }
     ],
@@ -3467,7 +3467,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -3703,70 +3703,70 @@
       "zodpovedny": "Primátor / prednosta MsÚ",
       "dni_pred_terminom": 180,
       "poznamka": "Urobiť okamžite – určuje, či sa dá podať ŽoNFP alebo treba nový PZ.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Stiahnuť z ITMS21+/eurofondy.gov.sk výzvu s prílohami (zoznam povinných príloh, príručka pre žiadateľa, ukazovatele) a pripraviť kontrolný zoznam",
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 175,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnúť o projekte (autocamping / kultúrny priestor / okolie kostola / Archeopark) a o partneroch; vypracovať/aktualizovať PZ IÚI v RISK, ak uznesenie už nie je platné",
       "zodpovedny": "Primátor, projektový manažér",
       "dni_pred_terminom": 170,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Zistiť stav projektovej dokumentácie, stavebného povolenia a vlastníctva pozemkov",
       "zodpovedny": "Referát výstavby/majetku, Spoločný stavebný úrad",
       "dni_pred_terminom": 160,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Objednať/aktualizovať projektovú dokumentáciu a rozpočet stavby (ak chýba)",
       "zodpovedny": "Projektant (externe) – objedná MsÚ",
       "dni_pred_terminom": 150,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Vybaviť stanoviská (pamiatkový úrad, ochrana prírody, EIA) a stavebné povolenie",
       "zodpovedny": "Projektant, Spoločný stavebný úrad",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Pripraviť finančnú analýzu/CBA, ak ju výzva vyžaduje",
       "zodpovedny": "Externý spracovateľ",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
       "uloha": "Zapracovať vlastný podiel do rozpočtu 2027 a pripraviť podklady o finančnej spôsobilosti",
       "zodpovedny": "Ekonomický referát, primátor",
       "dni_pred_terminom": 55,
-      "termin": "2026-12-22",
+      "termin": "2026-12-23",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť text žiadosti, rozpočet a ukazovatele v ITMS21+",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-06",
+      "termin": "2027-01-07",
       "po_termine": false
      },
      {
       "uloha": "Zmluvy o partnerstve a súhlasy partnerov (farnosť, Thermalpark, Združenie obcí)",
       "zodpovedny": "Právnik mesta, primátor",
       "dni_pred_terminom": 35,
-      "termin": "2027-01-11",
+      "termin": "2027-01-12",
       "po_termine": false
      },
      {
@@ -3774,21 +3774,21 @@
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 25,
       "poznamka": "Naplánovať podľa harmonogramu MsZ.",
-      "termin": "2027-01-21",
+      "termin": "2027-01-22",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola prílohy-podmienky-ukazovatele, podpis štatutára KEP",
       "zodpovedny": "Projektový manažér, primátor",
       "dni_pred_terminom": 7,
-      "termin": "2027-02-08",
+      "termin": "2027-02-09",
       "po_termine": false
      },
      {
       "uloha": "Podanie ŽoNFP cez ITMS21+ (najneskôr do 6 mesiacov od schválenia PZ IÚI)",
       "zodpovedny": "Primátor (štatutár) / projektový manažér",
       "dni_pred_terminom": 0,
-      "termin": "2027-02-15",
+      "termin": "2027-02-16",
       "po_termine": false
      }
     ],
@@ -3876,7 +3876,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4109,7 +4109,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 260,
       "poznamka": "Termín = lehota na podanie ŽoNFP (6 mesiacov po schválení zámeru RP PSK). Čísla sú orientačné.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4117,7 +4117,7 @@
       "zodpovedny": "Projektový manažér MsÚ",
       "dni_pred_terminom": 255,
       "poznamka": "Ak je alokácia vyčerpaná alebo výzva uzavretá, projekt sa nedá podať (hľadať alternatívy).",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4125,7 +4125,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 250,
       "poznamka": "Tu doplniť presný zoznam príloh podľa výzvy.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4133,7 +4133,7 @@
       "zodpovedny": "Referent ŽP + Technické služby",
       "dni_pred_terminom": 245,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4141,7 +4141,7 @@
       "zodpovedny": "Referent majetku MsÚ",
       "dni_pred_terminom": 240,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4149,7 +4149,7 @@
       "zodpovedny": "Projektový manažér + externý projektant",
       "dni_pred_terminom": 235,
       "poznamka": "PD trvá cca 60–90 dní.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4157,7 +4157,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 230,
       "poznamka": "Použiť predpripravené texty nižšie.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4165,7 +4165,7 @@
       "zodpovedny": "Primátor + MsZ + ekonomický úsek",
       "dni_pred_terminom": 225,
       "poznamka": "Overiť dátum nasledujúceho MsZ.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4173,7 +4173,7 @@
       "zodpovedny": "Projektový manažér, podpis primátor",
       "dni_pred_terminom": 222,
       "poznamka": "Overiť, či platí pôvodná lehota 30 pracovných dní.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4181,7 +4181,7 @@
       "zodpovedny": "Rada partnerstva PSK (Lipany: primátor/projektový manažér prezentuje, ak treba)",
       "dni_pred_terminom": 180,
       "poznamka": "Dátum zasadnutia je mimo kontroly mesta.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4189,7 +4189,7 @@
       "zodpovedny": "Spoločný stavebný úrad + referent ŽP",
       "dni_pred_terminom": 120,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4197,7 +4197,7 @@
       "zodpovedny": "Projektant + projektový manažér",
       "dni_pred_terminom": 75,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4205,7 +4205,7 @@
       "zodpovedny": "Primátor + IT správca",
       "dni_pred_terminom": 60,
       "poznamka": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
@@ -4213,7 +4213,7 @@
       "zodpovedny": "Referent ŽP, majetku, ekonomický úsek",
       "dni_pred_terminom": 45,
       "poznamka": "",
-      "termin": "2027-01-01",
+      "termin": "2027-01-02",
       "po_termine": false
      },
      {
@@ -4221,7 +4221,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 30,
       "poznamka": "",
-      "termin": "2027-01-16",
+      "termin": "2027-01-17",
       "po_termine": false
      },
      {
@@ -4229,7 +4229,7 @@
       "zodpovedny": "Prednosta MsÚ + ekonóm",
       "dni_pred_terminom": 10,
       "poznamka": "Ak MsZ potrebuje schváliť samotné podanie, zabezpečiť to už skôr.",
-      "termin": "2027-02-05",
+      "termin": "2027-02-06",
       "po_termine": false
      },
      {
@@ -4237,7 +4237,7 @@
       "zodpovedny": "Štatutár – primátor mesta",
       "dni_pred_terminom": 3,
       "poznamka": "",
-      "termin": "2027-02-12",
+      "termin": "2027-02-13",
       "po_termine": false
      }
     ],
@@ -4291,7 +4291,7 @@
     "zdroje": [],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4437,42 +4437,42 @@
       "zodpovedny": "Projektový manažér MsÚ",
       "dni_pred_terminom": 120,
       "poznamka": "Rozhodujúci krok – ak Lipany nie sú v zozname, výzvu uzavrieť a pokračovať alternatívami.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Zistiť zaradenie Lipán (EO aglomerácie, kanalizačný systém, ČOV) podľa Národného programu pre aglomerácie a PRVVK 2021–2027; zistiť vlastníka a prevádzkovateľa siete",
       "zodpovedny": "Referát ŽP/majetku MsÚ, prevádzkovateľ siete",
       "dni_pred_terminom": 115,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Konzultácia so sekretariátom Rady partnerstva PSK a RO (MIRRI): zaradenie Lipán do územnej stratégie, stav výzvy 012 vs. 030-2026, voľná alokácia, termíny PZ IÚI",
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 110,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnutie primátora o pokračovaní (GO/NO-GO) a určenie žiadateľa",
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 105,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Aktualizácia/overenie PHRSR a zosúladenie s projektom",
       "zodpovedny": "MsÚ, MsZ",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Zabezpečiť projektovú dokumentáciu a stavebné povolenie, vyriešiť vlastnícke vzťahy",
       "zodpovedny": "Projektant, stavebný úrad, referát majetku",
       "dni_pred_terminom": 90,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4480,21 +4480,21 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 60,
       "poznamka": "Bez schváleného PZ nie je možné podať ŽoNFP.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
       "uloha": "Schválenie projektu a spolufinancovania v MsZ",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-16",
+      "termin": "2027-01-17",
       "po_termine": false
      },
      {
       "uloha": "Príprava ŽoNFP v ITMS21+, rozpočet, ukazovatele, finančné doklady",
       "zodpovedny": "Projektový manažér, ekonomický referát",
       "dni_pred_terminom": 14,
-      "termin": "2027-02-01",
+      "termin": "2027-02-02",
       "po_termine": false
      },
      {
@@ -4502,7 +4502,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 1,
       "poznamka": "Dni sú orientačné, výzva nemá termín uzavretia – závisia od harmonogramu PZ IÚI.",
-      "termin": "2027-02-14",
+      "termin": "2027-02-15",
       "po_termine": false
      }
     ],
@@ -4602,7 +4602,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4827,21 +4827,21 @@
       "zodpovedny": "Projektový manažér mesta / primátor",
       "dni_pred_terminom": 270,
       "poznamka": "Termín = plánovaný deň podania ŽoNFP (T). Pevný termín výzva nemá.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnutie o projekte (prestupný bod pri stanici / zastávky / predprípravná štúdia) a o rozpočte; konzultácia s ŽSR, SAD a SÚC PSK",
       "zodpovedny": "Primátor, prednosta, MsÚ",
       "dni_pred_terminom": 260,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Overenie vlastníckych vzťahov k pozemkom, stavu PD a stavebného povolenia",
       "zodpovedny": "Referát majetku, stavebný úrad",
       "dni_pred_terminom": 250,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4849,28 +4849,28 @@
       "zodpovedny": "Referát rozvoja, externý spracovateľ",
       "dni_pred_terminom": 240,
       "poznamka": "Môže byť najdlhšia položka.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Vypracovanie formulára projektového zámeru IÚI (názov, rozpočet, aktivity, ukazovatele, súlad s IÚS PSK – IPB C Rozvoj dopravnej obslužnosti v SPR Šariš)",
       "zodpovedny": "Projektový manažér / externá agentúra",
       "dni_pred_terminom": 200,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Uznesenie MsZ o PZ a spolufinancovaní (aj pre RP)",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 190,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Doručiť PZ na sekretariát RP PSK – najneskôr 45 pracovných dní (cca 65 kal. dní) pred zasadnutím RP",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 180,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -4878,49 +4878,49 @@
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 120,
       "poznamka": "Získať uznesenie RP – nutná príloha ŽoNFP.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Objednať/dokončiť projektovú dokumentáciu a vydanie stavebného povolenia (ak PD chýba)",
       "zodpovedny": "Projektant, stavebný úrad",
       "dni_pred_terminom": 110,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
       "uloha": "Rozpočet stavby, výkaz výmer, kontrola cien",
       "zodpovedny": "Projektant/rozpočtár",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": false
      },
      {
       "uloha": "Doklady k pozemkom, zmluvy o partnerstve, súhlasy ŽSR/SÚC PSK/SAD",
       "zodpovedny": "Referát majetku, právnik",
       "dni_pred_terminom": 50,
-      "termin": "2026-12-27",
+      "termin": "2026-12-28",
       "po_termine": false
      },
      {
       "uloha": "EIA/DNSH, ACB/štúdia uskutočniteľnosti (ak je potrebná)",
       "zodpovedny": "Externý odborník",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-06",
+      "termin": "2027-01-07",
       "po_termine": false
      },
      {
       "uloha": "Vyplnenie ŽoNFP v ITMS21+, rozpočet, harmonogram, ukazovatele",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 20,
-      "termin": "2027-01-26",
+      "termin": "2027-01-27",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola a podpis štatutára; nahratie príloh",
       "zodpovedny": "Primátor, prednosta",
       "dni_pred_terminom": 5,
-      "termin": "2027-02-10",
+      "termin": "2027-02-11",
       "po_termine": false
      },
      {
@@ -4928,7 +4928,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 0,
       "poznamka": "Priebežná výzva – podať čím skôr (dátum podania rozhoduje pri vyčerpávaní alokácie).",
-      "termin": "2027-02-15",
+      "termin": "2027-02-16",
       "po_termine": false
      }
     ],
@@ -5025,7 +5025,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-15",
+    "planovaci_termin": "2027-02-16",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -5194,7 +5194,7 @@
       "zodpovedny": "Primátor + prednosta/vedúci školského úradu",
       "dni_pred_terminom": 29,
       "poznamka": "Hneď. Termín je krátky a zahŕňa sviatky.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -5202,7 +5202,7 @@
       "zodpovedny": "Projektový manažér MsÚ / externý konzultant",
       "dni_pred_terminom": 28,
       "poznamka": "Môj výpis sa nezhoduje s celým textom 8.2, preto je to kľúčový krok.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -5210,7 +5210,7 @@
       "zodpovedny": "Riaditeľ/ka školy",
       "dni_pred_terminom": 27,
       "poznamka": "Ak škola nie je registrovaná, urobiť hneď.",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -5622,7 +5622,7 @@
       "dni_pred_terminom": 29,
       "poznamka": "Do 14. 12. Treba rozhodnúť rýchlo, rozpätie je len 30 dní.",
       "zodpovedny": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -5631,7 +5631,7 @@
       "dni_pred_terminom": 28,
       "poznamka": "Dodaný dokument končí pred kap. 8.7. Zistenia z 2026 treba potvrdiť.",
       "zodpovedny": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -5640,7 +5640,7 @@
       "dni_pred_terminom": 27,
       "poznamka": "Registrácia môže trvať niekoľko dní.",
       "zodpovedny": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -5649,7 +5649,7 @@
       "dni_pred_terminom": 26,
       "poznamka": "Posudok bude mať odhadom 5 – 7 dní, zadajte pred sviatkami.",
       "zodpovedny": "",
-      "termin": "2026-12-17",
+      "termin": "2026-12-18",
       "po_termine": true
      },
      {
@@ -5658,8 +5658,8 @@
       "dni_pred_terminom": 25,
       "poznamka": "Ak ide o prvý ročník, príloha sa nepredkladá.",
       "zodpovedny": "",
-      "termin": "2026-12-17",
-      "po_termine": false
+      "termin": "2026-12-18",
+      "po_termine": true
      },
      {
       "uloha": "Spracovať koncept projektu: ciele, program, termín, miesto, účinkujúci, harmonogram. Využiť predpripravený text.",
@@ -7735,10 +7735,28 @@
     "dovod": "Výzva je určená samosprávam do 6000 obyvateľov, Lipany majú cca 6 475 obyvateľov, takže mesto nespĺňa limit. Kód NP-EFRR a názov naznačujú národný projekt, ktorý zvyčajne podáva konkrétny štátny subjekt, nie mesto.",
     "vylucujuci_dovod": "Veľkosť obce: výzva je pre samosprávy do 6000 obyvateľov, Lipany (6 475 obyvateľov k 31. 12. 2025) limit prekračujú."
    }
+  },
+  {
+   "slug": "podpora-zodpovedneho-a-pedagogicky-zmysluplneho-vyuzivania-umelej-inteligencie-v-regionalnom-skolstve",
+   "nazov": "Podpora zodpovedného a pedagogicky zmysluplného využívania umelej inteligencie v regionálnom školstve",
+   "url": "https://mapapartnerstva.gov.sk/?vyzvy=podpora-zodpovedneho-a-pedagogicky-zmysluplneho-vyuzivania-umelej-inteligencie-v-regionalnom-skolstve",
+   "datum_ukoncenia": "2027-02-17",
+   "vyhlasovatel": "",
+   "zdroj": "Mapa partnerstva",
+   "triedenie": {
+    "relevantne": false,
+    "skore": 8,
+    "kategorie": [
+     "skoly"
+    ],
+    "hlavny_ziadatel": "Nie je jasné z výzvy – žiadatelia nie sú uvedení; pri kóde NP ide pravdepodobne o národný projekt konkrétneho štátneho subjektu (nie mesto ani školy v Lipanoch)",
+    "vylucujuci_dovod": "Kód výzvy má označenie „NP“ (národný projekt), ktoré je zvyčajne určené pre konkrétny štátny subjekt; mesto ani jeho školy ho nemôžu podať priamo. Výzva navyše nemá uvedený vyhlasovateľa, typ ani žiadateľov, takže oprávnenosť nie je možné overiť.",
+    "dovod": "Výzva je zameraná na využívanie AI v regionálnom školstve a územie zahŕňa PSK, takže teoreticky súvisí so školami v Lipanoch. Ide však o národný projekt s kódom NP a neuvedeným vyhlasovateľom, preto ju mesto ani ZŠ/MŠ v Lipanoch pravdepodobne nemôžu podať; odporúčam len informatívne overiť u Úradu PSK, či nejde o výzvu pre regionálne školy a či nebude existovať možnosť zapojenia."
+   }
   }
  ],
  "statistika": {
-  "na_mape": 791,
+  "na_mape": 798,
   "zdroje": [
    "Mapa partnerstva",
    "Informačná poradenská linka MIRRI SR (prehľad všetkých výziev)",
@@ -7750,7 +7768,7 @@
    "Úrad splnomocnenca vlády pre rómske komunity",
    "Fond na podporu športu – športová infraštruktúra"
   ],
-  "aktivne_psk": 121,
+  "aktivne_psk": 122,
   "relevantne": 15,
   "nove_analyzy": 0
  }

@@ -10438,6 +10438,50 @@
     "vylucujuci_dovod": "Veľkosť obce: výzva je pre samosprávy do 6000 obyvateľov, Lipany (6 475 obyvateľov k 31. 12. 2025) limit prekračujú."
    },
    "treba_analyzu": true
+  },
+  "podpora-zodpovedneho-a-pedagogicky-zmysluplneho-vyuzivania-umelej-inteligencie-v-regionalnom-skolstve": {
+   "data": {
+    "slug": "podpora-zodpovedneho-a-pedagogicky-zmysluplneho-vyuzivania-umelej-inteligencie-v-regionalnom-skolstve",
+    "nazov": "Podpora zodpovedného a pedagogicky zmysluplného využívania umelej inteligencie v regionálnom školstve",
+    "url": "https://mapapartnerstva.gov.sk/?vyzvy=podpora-zodpovedneho-a-pedagogicky-zmysluplneho-vyuzivania-umelej-inteligencie-v-regionalnom-skolstve",
+    "stav": "Vyhlásená",
+    "datum_vyhlasenia": "2026-12-17",
+    "datum_ukoncenia": "2027-02-17",
+    "uzemia": [
+     "BSK",
+     "TTSK",
+     "ŽSK",
+     "TSK",
+     "BBSK",
+     "NSK",
+     "PSK",
+     "KSK"
+    ],
+    "vyhlasovatel": "",
+    "program": "",
+    "temy": [],
+    "typ": "",
+    "kod": "PSK-MSVVM-058-2026-NP-ESF+",
+    "ziadatelia": "",
+    "oficialny_odkaz": "",
+    "zdroj": "Mapa partnerstva"
+   },
+   "odtlacok_zoznam": "049921a67e0c4074",
+   "odtlacok_detail": "e162c229c402d38b",
+   "prvykrat_videne": "2026-12-18T04:59+00:00",
+   "naposledy_zmenene": "2026-12-18T04:59+00:00",
+   "text_detail": "Kód výzvy:\nPSK-MSVVM-058-2026-NP-ESF+\nDátum vyhlásenia:\n17/12/2026\nDátum ukončenia:\n17/02/2027",
+   "triedenie": {
+    "relevantne": false,
+    "skore": 8,
+    "kategorie": [
+     "skoly"
+    ],
+    "hlavny_ziadatel": "Nie je jasné z výzvy – žiadatelia nie sú uvedení; pri kóde NP ide pravdepodobne o národný projekt konkrétneho štátneho subjektu (nie mesto ani školy v Lipanoch)",
+    "vylucujuci_dovod": "Kód výzvy má označenie „NP“ (národný projekt), ktoré je zvyčajne určené pre konkrétny štátny subjekt; mesto ani jeho školy ho nemôžu podať priamo. Výzva navyše nemá uvedený vyhlasovateľa, typ ani žiadateľov, takže oprávnenosť nie je možné overiť.",
+    "dovod": "Výzva je zameraná na využívanie AI v regionálnom školstve a územie zahŕňa PSK, takže teoreticky súvisí so školami v Lipanoch. Ide však o národný projekt s kódom NP a neuvedeným vyhlasovateľom, preto ju mesto ani ZŠ/MŠ v Lipanoch pravdepodobne nemôžu podať; odporúčam len informatívne overiť u Úradu PSK, či nejde o výzvu pre regionálne školy a či nebude existovať možnosť zapojenia."
+   },
+   "treba_analyzu": true
   }
  },
  "zdroje": {
@@ -10750,124 +10794,124 @@
    ]
   },
   "https://www.culture.gov.sk/sk/dotacie-2027": {
-   "odtlacok": "ca49f9a350c061bd",
+   "odtlacok": "344516a6c1f7c159",
    "vyzvy": [
     {
      "nazov": "Obnovme si svoj dom – Podprogram 1.1 Obnova kultúrnych pamiatok",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Obnovme si svoj dom (ochrana pamiatkového fondu). Termín predkladania žiadostí do 30.11.2026 (vrátane); termín uverejnenia výziev 28.10.2026. Rozpočet programu: 4 500 000 € bežné, 3 825 000 € kapitálové výdavky.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61ERETC58VZQF002VDM8280.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Obnovme si svoj dom; účel: obnova, ochrana a rozvoj kultúrneho dedičstva v oblasti pamiatkového fondu. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 4 500 000 € bežné a 3 825 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61ERETC58VZQF002VDM8280.pdf"
     },
     {
      "nazov": "Obnovme si svoj dom – Podprogram 1.4 Obnova historických parkov a architektonických areálov v kritickom stavebno-technickom stave",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Obnovme si svoj dom. Termín predkladania žiadostí do 30.11.2026 (vrátane); termín uverejnenia výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61EWEN3BS9EGHDAA76XRSS5.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Obnovme si svoj dom; účel: obnova, ochrana a rozvoj kultúrneho dedičstva v oblasti pamiatkového fondu. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 4 500 000 € bežné a 3 825 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61EWEN3BS9EGHDAA76XRSS5.pdf"
     },
     {
      "nazov": "Obnovme si svoj dom – Podprogram 1.2 Obnova kultúrnych pamiatok v lokalitách svetového kultúrneho dedičstva",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Obnovme si svoj dom. Termín predkladania žiadostí do 30.11.2026 (vrátane); termín uverejnenia výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61ESNYMQXPY44TV9B2SS593.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Obnovme si svoj dom; účel: obnova, ochrana a rozvoj kultúrneho dedičstva v oblasti pamiatkového fondu. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 4 500 000 € bežné a 3 825 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61ESNYMQXPY44TV9B2SS593.pdf"
     },
     {
      "nazov": "Obnovme si svoj dom – Podprogram 1.5 Komplexná obnova národných kultúrnych pamiatok s prioritou ochrany a obnovy",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Obnovme si svoj dom. Termín predkladania žiadostí do 30.11.2026 (vrátane); termín uverejnenia výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61EXP7YVNTZWZD6D6SPWY3C.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Obnovme si svoj dom; účel: obnova, ochrana a rozvoj kultúrneho dedičstva v oblasti pamiatkového fondu. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 4 500 000 € bežné a 3 825 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61EXP7YVNTZWZD6D6SPWY3C.pdf"
     },
     {
      "nazov": "Obnovme si svoj dom – Podprogram 1.3 Aktivity kultúrnej politiky a edičnej činnosti v oblasti ochrany pamiatkového fondu",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Obnovme si svoj dom. Termín predkladania žiadostí do 30.11.2026 (vrátane); termín uverejnenia výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61ETSJRP6DFHPZJT7630Z5H.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Obnovme si svoj dom; účel: obnova, ochrana a rozvoj kultúrneho dedičstva v oblasti pamiatkového fondu. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 4 500 000 € bežné a 3 825 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61ETSJRP6DFHPZJT7630Z5H.pdf"
     },
     {
      "nazov": "Obnovme si svoj dom – Podprogram 1.6 Reštaurovanie národných kultúrnych pamiatok",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Obnovme si svoj dom. Termín predkladania žiadostí do 30.11.2026 (vrátane); termín uverejnenia výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61EYKARQAFZZ5S1MW197BCJ.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Obnovme si svoj dom; účel: obnova, ochrana a rozvoj kultúrneho dedičstva v oblasti pamiatkového fondu. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 4 500 000 € bežné a 3 825 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61EYKARQAFZZ5S1MW197BCJ.pdf"
     },
     {
      "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.1 Živá kultúra",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Kultúra znevýhodnených skupín (podpora kultúry osôb so zdravotným postihnutím alebo inak znevýhodnených skupín). Termín predkladania do 30.11.2026 (vrátane); uverejnenie výziev 28.10.2026. Rozpočet programu: 980 000 € bežné, 85 000 € kapitálové.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FPHAXPK1R1HZBDXKZ3R67.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Kultúra znevýhodnených skupín; účel: podpora kultúry osôb so zdravotným postihnutím alebo inak znevýhodnených skupín obyvateľstva. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 980 000 € bežné a 85 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FPHAXPK1R1HZBDXKZ3R67.pdf"
     },
     {
      "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.4 Neformálne vzdelávanie a výskum",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Kultúra znevýhodnených skupín. Termín predkladania do 30.11.2026 (vrátane); uverejnenie výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FS560JQPS25ASWVZ5Q4EF.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Kultúra znevýhodnených skupín; účel: podpora kultúry osôb so zdravotným postihnutím alebo inak znevýhodnených skupín obyvateľstva. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 980 000 € bežné a 85 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FS560JQPS25ASWVZ5Q4EF.pdf"
     },
     {
      "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.2 Vydavateľská a publikačná činnosť",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Kultúra znevýhodnených skupín. Termín predkladania do 30.11.2026 (vrátane); uverejnenie výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FQE9GNF9ANN96E6P5RPNA.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Kultúra znevýhodnených skupín; účel: podpora kultúry osôb so zdravotným postihnutím alebo inak znevýhodnených skupín obyvateľstva. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 980 000 € bežné a 85 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FQE9GNF9ANN96E6P5RPNA.pdf"
     },
     {
      "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.5 Fyzická debarierizácia",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-12-15",
-     "poznamka": "Program Kultúra znevýhodnených skupín. Termín predkladania žiadostí v tomto podprograme do 15.12.2026 (vrátane); uverejnenie výziev 28.10.2026. Zdroj uvádza aj dodatok č. 1 k tomuto podprogramu.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-12-15",
+     "poznamka": "Program Kultúra znevýhodnených skupín; účel: podpora kultúry osôb so zdravotným postihnutím alebo inak znevýhodnených skupín obyvateľstva. Termín na predkladanie žiadostí v tomto podprograme: 15.12.2026 (vrátane). Termín uverejnenia výzvy 28.10.2026. Rozpočet programu spolu: 980 000 € bežné a 85 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf"
     },
     {
      "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.5 Fyzická debarierizácia – dodatok č. 1",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-12-15",
-     "poznamka": "Dodatok č. 1 k podprogramu 2.5 Fyzická debarierizácia. Termín predkladania do 15.12.2026 (vrátane).",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-12-15",
+     "poznamka": "Dodatok č. 1 k podprogramu 2.5 Fyzická debarierizácia; termín na predkladanie žiadostí 15.12.2026 (vrátane). Program Kultúra znevýhodnených skupín; rozpočet programu spolu: 980 000 € bežné a 85 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf"
     },
     {
      "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.3 Periodická tlač (noviny a časopisy)",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Kultúra znevýhodnených skupín. Termín predkladania do 30.11.2026 (vrátane); uverejnenie výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FRBQ488EZDZJTD61EGBVP.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Kultúra znevýhodnených skupín; účel: podpora kultúry osôb so zdravotným postihnutím alebo inak znevýhodnených skupín obyvateľstva. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 980 000 € bežné a 85 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FRBQ488EZDZJTD61EGBVP.pdf"
     },
     {
      "nazov": "Kultúra znevýhodnených skupín – Podprogram 2.6 Informačná debarierizácia",
      "stav": "otvorená",
-     "datum_ukoncenia": "2026-11-30",
-     "poznamka": "Program Kultúra znevýhodnených skupín. Termín predkladania do 30.11.2026 (vrátane); uverejnenie výziev 28.10.2026.",
-     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FTCBDSZZTM9PWBGD33HJC.pdf",
      "vyhlasovatel": "Ministerstvo kultúry SR",
-     "ziadatelia": "Neuvedené v zdroji (podrobnosti v dokumente výzvy)"
+     "ziadatelia": "",
+     "datum_ukoncenia": "2026-11-30",
+     "poznamka": "Program Kultúra znevýhodnených skupín; účel: podpora kultúry osôb so zdravotným postihnutím alebo inak znevýhodnených skupín obyvateľstva. Termín uverejnenia výzvy 28.10.2026, termín na predkladanie žiadostí 30.11.2026 (vrátane). Rozpočet programu spolu: 980 000 € bežné a 85 000 € kapitálové výdavky.",
+     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FTCBDSZZTM9PWBGD33HJC.pdf"
     }
    ]
   },
