@@ -10482,6 +10482,94 @@
     "dovod": "Výzva je zameraná na využívanie AI v regionálnom školstve a územie zahŕňa PSK, takže teoreticky súvisí so školami v Lipanoch. Ide však o národný projekt s kódom NP a neuvedeným vyhlasovateľom, preto ju mesto ani ZŠ/MŠ v Lipanoch pravdepodobne nemôžu podať; odporúčam len informatívne overiť u Úradu PSK, či nejde o výzvu pre regionálne školy a či nebude existovať možnosť zapojenia."
    },
    "treba_analyzu": true
+  },
+  "produktivne-investicie-do-rekonstrukcie-a-modernizacie-existujucej-infrastruktury-zavlah-2": {
+   "data": {
+    "slug": "produktivne-investicie-do-rekonstrukcie-a-modernizacie-existujucej-infrastruktury-zavlah-2",
+    "nazov": "Produktívne investície do rekonštrukcie a modernizácie existujúcej infraštruktúry závlah",
+    "url": "https://mapapartnerstva.gov.sk/?vyzvy=produktivne-investicie-do-rekonstrukcie-a-modernizacie-existujucej-infrastruktury-zavlah-2",
+    "stav": "Vyhlásená",
+    "datum_vyhlasenia": "2026-12-17",
+    "datum_ukoncenia": "2027-06-21",
+    "uzemia": [
+     "BSK",
+     "TTSK",
+     "ŽSK",
+     "TSK",
+     "BBSK",
+     "NSK",
+     "PSK",
+     "KSK"
+    ],
+    "vyhlasovatel": "",
+    "program": "",
+    "temy": [],
+    "typ": "",
+    "kod": "22/SP/2026-73.11",
+    "ziadatelia": "",
+    "oficialny_odkaz": "",
+    "zdroj": "Mapa partnerstva"
+   },
+   "odtlacok_zoznam": "7f257ffe32f88924",
+   "odtlacok_detail": "af634cffcfe0e6a5",
+   "prvykrat_videne": "2026-12-19T04:53+00:00",
+   "naposledy_zmenene": "2026-12-19T04:53+00:00",
+   "text_detail": "Kód výzvy:\n22/SP/2026-73.11\nDátum vyhlásenia:\n17/12/2026\nDátum ukončenia:\n21/06/2027",
+   "triedenie": {
+    "relevantne": false,
+    "skore": 8,
+    "kategorie": [
+     "ine"
+    ],
+    "hlavny_ziadatel": "",
+    "dovod": "Výzva je zameraná na závlahové systémy v poľnohospodárstve (rekonštrukcia a modernizácia závlah pre produktívne investície, typicky pre poľnohospodárske subjekty), čo nezodpovedá kompetenciám mesta ani jeho organizácií (škôl, cirkvi, OZ). Územie PSK je síce zahrnuté, no profil Lipian neobsahuje žiadny závlahový projekt ani poľnohospodársky subjekt vo vlastníctve mesta.",
+    "vylucujuci_dovod": "Predmet podpory (závlahy, produktívne investície v poľnohospodárstve) nie je v kompetencii mesta ani jeho organizácií; oprávnení žiadatelia sú pravdepodobne poľnohospodárski podnikatelia. Podmienky a okruh oprávnených žiadateľov je potrebné overiť vo výzve."
+   },
+   "treba_analyzu": true
+  },
+  "nakup-hw-pre-zalozne-datove-centrum": {
+   "data": {
+    "slug": "nakup-hw-pre-zalozne-datove-centrum",
+    "nazov": "Nákup HW pre záložné dátové centrum",
+    "url": "https://mapapartnerstva.gov.sk/?vyzvy=nakup-hw-pre-zalozne-datove-centrum",
+    "stav": "Vyhlásená",
+    "datum_vyhlasenia": null,
+    "datum_ukoncenia": null,
+    "uzemia": [
+     "BSK",
+     "TTSK",
+     "ŽSK",
+     "TSK",
+     "BBSK",
+     "NSK",
+     "PSK",
+     "KSK"
+    ],
+    "vyhlasovatel": "",
+    "program": "",
+    "temy": [],
+    "typ": "",
+    "kod": "16I04-01-P28",
+    "ziadatelia": "",
+    "oficialny_odkaz": "",
+    "zdroj": "Mapa partnerstva"
+   },
+   "odtlacok_zoznam": "c5eb18f75cb8d36e",
+   "odtlacok_detail": "a282bda1c5721bfb",
+   "prvykrat_videne": "2026-12-19T04:53+00:00",
+   "naposledy_zmenene": "2026-12-19T04:53+00:00",
+   "text_detail": "Kód výzvy:\n16I04-01-P28\nDátum vyhlásenia:\nDátum ukončenia:",
+   "triedenie": {
+    "relevantne": false,
+    "skore": 8,
+    "kategorie": [
+     "ine"
+    ],
+    "hlavny_ziadatel": "",
+    "dovod": "Výzva na nákup HW pre záložné dátové centrum je určená na IT infraštruktúru (pravdepodobne pre štátnu správu alebo subjekty s dátovým centrom, kód 16I04 patrí do komponentu digitalizácie). Mesto Lipany nemá v profile záložné dátové centrum ani plánovaný IT projekt tohto typu; typ žiadateľa, vyhlasovateľ ani podmienky výzvy nie sú v dátach uvedené.",
+    "vylucujuci_dovod": "Nie je jasné, či je oprávneným žiadateľom samospráva (obec); výzva je zjavne zameraná na dátové centrá, ktoré mesto nemá. Chýbajú údaje o vyhlasovateľovi, type výzvy, termíne a oprávnených žiadateľoch."
+   },
+   "treba_analyzu": true
   }
  },
  "zdroje": {
