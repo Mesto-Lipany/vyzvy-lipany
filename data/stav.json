@@ -2488,7 +2488,7 @@
     "url": "https://mapapartnerstva.gov.sk/?vyzvy=vybudovanie-katalogu-poplatkov",
     "stav": "Vyhlásená",
     "datum_vyhlasenia": "2026-08-18",
-    "datum_ukoncenia": "2026-12-18",
+    "datum_ukoncenia": "2027-02-18",
     "uzemia": [
      "BSK",
      "TTSK",
@@ -2508,20 +2508,22 @@
     "oficialny_odkaz": "",
     "zdroj": "Mapa partnerstva"
    },
-   "odtlacok_zoznam": "3a005c77f86d27a6",
-   "odtlacok_detail": "dfb0d82ae8a1b41a",
+   "odtlacok_zoznam": "f77919aa74892c0a",
+   "odtlacok_detail": "fb382041390311b6",
    "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "naposledy_zmenene": "2026-12-11T18:28+00:00",
+   "naposledy_zmenene": "2026-12-22T05:05+00:00",
    "triedenie": {
     "relevantne": false,
-    "skore": 3,
+    "skore": 5,
     "kategorie": [
      "ine"
     ],
     "hlavny_ziadatel": "",
-    "dovod": "Výzva je národný projekt (kód NP, vyhlasovateľ MIRRI), ktorý je určený pre konkrétny štátny subjekt zodpovedný za vybudovanie katalógu poplatkov, nie pre mesto. Územie síce zahŕňa PSK, ale typ výzvy mesto nepodáva; údaje o žiadateľovi, type výzvy a programe sú v zdroji prázdne.",
-    "vylucujuci_dovod": "Národný projekt (NP) – mesto Lipany nie je oprávneným žiadateľom; výzva je zjavne cielená na centrálny štátny subjekt."
-   }
+    "dovod": "Výzva je národný projekt (kód NP, MIRRI) s názvom „Vybudovanie katalógu poplatkov“, ktorý je určený pre konkrétny štátny subjekt, nie pre mesto. Mesto Lipany ju nemôže podať a nemá s ňou súvis; výzva nesúvisí s investíciami do budov, energetikou, cestovným ruchom ani inými prioritami mesta.",
+    "vylucujuci_dovod": "Národný projekt (NP) – žiadateľom nie je mesto ani iná oprávnená organizácia z Lipian; typ výzvy nie je pre obec oprávnený. Mapa partnerstva neuvádza vyhlasovateľa ani žiadateľov, takže oprávnený subjekt treba overiť priamo vo výzve."
+   },
+   "text_detail": "Kód výzvy:\nPSK-MIRRI-638-2026-NP-EFRR\nDátum vyhlásenia:\n18/08/2026\nDátum ukončenia:\n18/02/2027",
+   "treba_analyzu": true
   },
   "podpora-infrastruktury-pre-vyskum-v-ramci-projektov-spolocneho-europskeho-zaujmu-v-domene-zdrava-spolocnost-ipcei-tech4cure": {
    "data": {
@@ -10570,6 +10572,44 @@
     "vylucujuci_dovod": "Nie je jasné, či je oprávneným žiadateľom samospráva (obec); výzva je zjavne zameraná na dátové centrá, ktoré mesto nemá. Chýbajú údaje o vyhlasovateľovi, type výzvy, termíne a oprávnených žiadateľoch."
    },
    "treba_analyzu": true
+  },
+  "ext-b060eb8aa683": {
+   "data": {
+    "slug": "ext-b060eb8aa683",
+    "nazov": "Výzva č. 5/2027",
+    "url": "https://www.fpu.sk/sk/vyzvy/",
+    "stav": "otvorená",
+    "datum_vyhlasenia": null,
+    "datum_ukoncenia": "2027-01-11",
+    "uzemia": [],
+    "vyhlasovatel": "Fond na podporu umenia",
+    "program": "",
+    "temy": [],
+    "typ": "",
+    "kod": "",
+    "ziadatelia": "",
+    "oficialny_odkaz": "https://www.fpu.sk/sk/vyzvy/",
+    "zdroj": "Fond na podporu umenia"
+   },
+   "odtlacok_zoznam": "f67c341abc64ce41",
+   "odtlacok_detail": "6c2fe6176260a238",
+   "prvykrat_videne": "2026-12-22T05:05+00:00",
+   "naposledy_zmenene": "2026-12-22T05:05+00:00",
+   "text_detail": "[Fond na podporu umenia]\nnazov: Výzva č. 5/2027\nvyhlasovatel: Fond na podporu umenia\nstav: otvorená\ndatum_ukoncenia: 2027-01-11\npoznamka: Termín predkladania žiadostí 07.12.2026 – 11.01.2027. Programy: 1.5.1 Tvorba pôvodnej slovenskej umeleckej literatúry; 1.5.2 Vydávanie pôvodnej slovenskej umeleckej literatúry; 1.5.5 Odborné vydávanie slovenskej literárnej klasiky; 1.5.7 Tvorba, vydávanie a šírenie audiokníh slovenských autorov; 8.1 Podpora detí a mládeže – divadlo; 8.2 Podpora detí a mládeže – tanec; 8.3 Podpora detí a mládeže – hudba; 8.4 Podpora detí a mládeže – výtvarné a vizuálne umenie; 8.5 Podpora detí a mládeže – literatúra; 8.6 Podpora detí a mládeže – tradičná ľudová kultúra a folklór; 8.7 Podpora detí a mládeže – prehliadky, súťaže, festivaly. Typ: dotácia.\n\nSTRÁNKA VÝZVY:\nVýzvy\nbeenhere\nHarmonogram výziev na rok 2027 [https://www.fpu.sk/wp-content/uploads/harmonogram-web-2027.pdf]\nDôležité upozornenie pre žiadateľov\nPred podaním žiadosti je potrebné oboznámiť sa s dokumentom\nZásady a priority podpornej činnosti na rok 2027\n, ktorý obsahuje podrobné informácie o všetkých programoch a podprogramoch vrátane podmienok poskytnutia podpory.\nZásady a priority podpornej činnosti na rok 2027 [https://www.fpu.sk/wp-content/uploads/zppc-2027-definitivne-znenie-23112026.pdf]\nVýzvy na rok 2027\nČíslo výzvy\nTermín predkladania žiadostí\nDotácia/Štipendium\nStav\nVýzva č. 1/2027 [https://www.fpu.sk/sk/vyzvy/vyzva-c-1-2027/]\n19.10.2026 – 16.11.2026\n1.5.6,\n2.1,\n2.2,\n2.3.1,\n2.4,\n2.5,\n2.6,\n7.3.1,\n7.3.2,\n7.3.4,\n7.3.5,\n7.3.6,\nVýzva na stiahnutie vo formáte PDF [https://www.fpu.sk/wp-content/uploads/vyzva-c12027.pdf]\n1.5.6 Vydávanie tlačených a internetových periodických publikácií Dotácia [https://www.fpu.sk/sk/podpora/1-5-6-vydavanie-tlacenych-a-internetovych-periodickych-publikacii/]\n2.1 Prehliadky, festivaly, súťaže – divadlo Dotácia [https://www.fpu.sk/sk/podpora/1-1-4-prehliadky-festivaly-sutaze-divadlo/]\n2.2 Prehliadky, festivaly, súťaže, koncerty – tanec Dotácia [https://www.fpu.sk/sk/podpora/1-2-3-prehliadky-festivaly-sutaze-koncerty-tanec/]\n2.3.1 Festivaly, súťaže, koncerty – klasická hudba Dotácia [https://www.fpu.sk/sk/podpora/1-3-3-festivaly-sutaze-koncerty-klasicka-a-experimentalna-hudba/]\n2.4 Festivaly, výstavy, súťaže – výtvarné a vizuálne umenie Dotácia [https://www.fpu.sk/sk/podpora/2-4-festivaly-vystavy-sutaze-vytvarne-umenie/]\n2.5 Prehliadky, festivaly, súťaže – literatúra Dotácia [https://www.fpu.sk/sk/podpora/2-5-prehliadky-festivaly-sutaze-literatura/]\n2.6 Prehliadky, festivaly, súťaže – tradičná ľudová kultúra a folklór Dotácia [https://www.fpu.sk/sk/podpora/2-6-prehliadky-festivaly-sutaze-tradicna-ludova-kultura-a-folklor/]\n7.3.1 Podpora slovenskej kultúrnej reprezentácie v zahraničí – divadlo Dotácia [https://www.fpu.sk/sk/podpora/7-3-1-podpora-slovenskej-kulturnej-reprezentacie-v-zahranici-divadlo/]\n7.3.2 Podpora slovenskej kultúrnej reprezentácie v zahraničí – tanec Dotácia [https://www.fpu.sk/sk/podpora/7-3-2-podpora-slovenskej-kulturnej-reprezentacie-v-zahranici-tanec/]\n7.3.4 Podpora slovenskej kultúrnej reprezentácie v zahraničí – výtvarné a vizuálne umenie Dotácia [https://www.fpu.sk/sk/podpora/7-3-4-podpora-slovenskej-kulturnej-reprezentacie-v-zahranici-vytvarne-a-vizualne-umenie/]\n7.3.5 Podpora slovenskej kultúrnej reprezentácie v zahraničí – literatúra Dotácia [https://www.fpu.sk/sk/podpora/7-3-4-podpora-slovenskej-kulturnej-reprezentacie-v-zahranici-literatura/]\n7.3.6 Podpora slovenskej kultúrnej reprezentácie v zahraničí – tradičná ľudová kultúra a kultúrno-osvetová činnosť Dotácia [https://www.fpu.sk/sk/podpora/7-3-6-podpora-slovenskej-kulturnej-reprezentacie-v-zahranici-tradicna-ludova-kultura-a-kulturno-osvetova-cinnost/]\nZatvorená\nVýzva č. 2/2027 [https://www.fpu.sk/sk/vyzvy/vyzva-c-2-2027/]\n26.10.2026 – 23.11.2026\n3.2,\n6.1,\n6.3,\n7.1,\n7.2 ,\n7.4,\n7.5,\nVýzva na stiahnutie vo formáte PDF [https://www.fpu.sk/wp-content/uploads/vyzva-02-2027.pdf]\n3.2 Kultúrno-osvetová činnosť Dotácia [https://www.fpu.sk/sk/podpora/3-2-kulturno-osvetova-cinnost/]\n6.1 Projektová dokumentácia ku kultúrnej infraštruktúre Dotácia [https://www.fpu.sk/sk/podpora/6-1-projektova-dokumentacia-ku-kulturnej-infrastrukture/]\n6.3 Podpora modernizácie – technické a technologické zhodnotenia Dotácia [https://www.fpu.sk/sk/podpora/6-3-podpora-modernizacie-technicke-a-technologicke-zhodnotenia/]\n7.1 Významné kultúrne podujatia regionálneho, nadregionálneho a celoslovenského významu Dotácia [https://www.fpu.sk/sk/podpora/7-1-vyznamne-kulturne-podujatia-regionalneho-nadregionalneho-a-celoslovenskeho-vyznamu/]\n7.2 Významné výročia slovenských národných dejín a osobností slovenského národa – podujatia a diela Dotácia [https://www.fpu.sk/sk/podpora/7-2-vyznamne-vyrocia-slovenskych-narodnych-dejin-a-osobnosti-slovenskeho-naroda-podujatia-a-diela/]\n7.4 Rozvoj nehmotného kultúrneho dedičstva zapísaného v zoznamoch  nehmotného kultúrneho dedičstva UNESCO a Slovenskej republiky Dotácia [https://www.fpu.sk/sk/podpora/7-4-rozvoj-nehmotneho-kulturneho-dedicstva-zapisaneho-v-zoznamoch-nehmotneho-kulturneho-dedicstva-unesco-a-slovenskej-republiky/]\n7.5 Projekty vzájomnej kultúrnej výmeny Slovákov a komunít Slovákov žijúcich v zahraničí Dotácia [https://www.fpu.sk/sk/podpora/7-5-projekty-vzajomnej-kulturnej-vymeny-slovakov-a-komunit-slovakov-zijucich-v-zahranici/]\nZatvorená\nVýzva č. 3/2027 [https://www.fpu.sk/sk/vyzvy/vyzva-c-3-2027/]\n09.11.2026 – 07.12.2026\n2.3.2,\n4.1.1,\n4.2.1,\n4.3.1,\n7.3.3,\n7.6,\n7.7,\n7.8,\nVýzva na stiahnutie vo formáte PDF [https://www.fpu.sk/wp-content/uploads/vyzva-03-2027.pdf]\n2.3.2 Podpora prehliadok, festivalov, súťaží, výstav a koncertov – populárna hudba Dotácia [https://www.fpu.sk/sk/podpora/2-3-2-festivaly-sutaze-koncerty-popularna-hudba/]\n4.1.1 Vybavenie knižníc a menšia knižničná infraštruktúra Dotácia [https://www.fpu.sk/sk/podpora/4-1-1-vybavenie-kniznic-a-mensia-kniznicna-infrastruktura/]\n4.2.1 Vedecko výskumná a prezentačná činnosť – múzeá Dotácia [https://www.fpu.sk/sk/podpora/4-2-1-vedecko-vyskumna-a-prezentacna-cinnost/]\n4.3.1 Vedecko-výskumná a prezentačná činnosť – galérie Dotácia [https://www.fpu.sk/sk/podpora/4-3-1-vedecko-vyskumna-a-prezentacna-cinnost-galerie4-2-3-akvizicia-muzei/]\n7.3.3 Podpora slovenskej kultúrnej reprezentácie v zahraničí – hudba Dotácia [https://www.fpu.sk/sk/podpora/7-3-3-podpora-slovenskej-kulturnej-reprezentacie-v-zahranici-hudba/]\n7.6 Tvorba, realizácia a trvalá verejná prezentácia umeleckých diel Dotácia [https://www.fpu.sk/sk/podpora/7-6-tvorba-realizacia-a-trvala-verejna-prezentacia-umeleckych-diel/]\n7.7 Príprava, realizácia a verejná prezentácia dočasných expozícií umeleckých diel a zbierkových predmetov Dotácia [https://www.fpu.sk/sk/podpora/7-7-priprava-realizacia-a-verejna-prezentacia-docasnych-expozicii-umeleckych-diel-a-zbierkovych-predmetov/]\n7.8 Podpora kultúry znevýhodnených skupín Dotácia [https://www.fpu.sk/sk/podpora/7-8-podpora-kultury-znevyhodnenych-skupin/]\nZatvorená\nVýzva č. 4/2027 [https://www.fpu.sk/sk/vyzvy/vyzva-c-4-2027/]\n23.11.2026 – 21.12.2026\n10.1.1 ,\n10.1.2 ,\n10.1.3 ,\n10.1.4 ,\n10.1.5,\n10.1.6 ,\n10.2.1,\n10.2.2 ,\n10.2.3 ,\n10.2.4 ,\n10.2.5,\n10.3,\n3.3,\n4.1.2 ,\n5.1 ,\n5.2,\nVýzva na stiahnutie vo formáte PDF [https://www.fpu.sk/wp-content/uploads/vyzva-4-2027-1.pdf]\n10.1.1 Veda a výskum – divadlo Dotácia [https://www.fpu.sk/sk/podpora/10-1-1-veda-a-vyskum-divadlo/]\n10.1.2 Veda a výskum – tanec Dotácia [https://www.fpu.sk/sk/podpora/10-1-2-veda-a-vyskum-tanec/]\n10.1.3 Veda a výskum – hudba Dotácia [https://www.fpu.sk/sk/podpora/10-1-3-veda-a-vyskum-hudba/]\n10.1.4 Veda a výskum – výtvarné a vizuálne umenie Dotácia [https://www.fpu.sk/sk/podpora/10-1-4-veda-a-vyskum-vytvarne-a-vizualne-umenie/]\n10.1.5 Veda a výskum – literatúra Dotácia [https://www.fpu.sk/sk/podpora/10-1-5-veda-a-vyskum-literatura/]\n10.1.6 Veda a výskum – tradičná ľudová kultúra Dotácia [https://www.fpu.sk/sk/podpora/10-1-6-veda-a-vyskum-tradicna-ludova-kultura/]\n10.2.1 Štipendiá v oblasti tanca Štipendium [https://www.fpu.sk",
+   "triedenie": {
+    "relevantne": true,
+    "skore": 45,
+    "kategorie": [
+     "mesto",
+     "skoly",
+     "cirkev",
+     "oz"
+    ],
+    "hlavny_ziadatel": "Mesto Lipany nie je v tejto výzve uvedené ako oprávnený žiadateľ (výzva sa zatiaľ nedá priradiť k žiadnemu konkrétnemu subjektu). Pre mesto by bol relevantný program 8.x (Podpora detí a mládeže), ak ho FPU v zásadach pre mesto otvorí. Pre ZUŠ, školy alebo OZ (folklórny súbor, tanečný klub) ide o odporúčanie.",
+    "dovod": "Výzva č. 5/2027 je dotačná výzva Fondu na podporu umenia s termínom do 11. 1. 2027, ktorý je o 20 dní. Relevantné sú najmä programy 8.1–8.7 pre deti a mládež (divadlo, tanec, hudba, výtvarné umenie, folklór) a 1.5.x pre literatúru; ide však o kultúrne programy bez priameho vzťahu k investíciám mesta. Pre mesto je to skôr odporúčanie pre ZUŠ, ZŠ, folklórny súbor Šarišská Lipa alebo tanečný klub Tília. Podanie ide výhradne cez portál FPU, nie cez ITMS21+, a oprávnenosť žiadateľa (napr. mesto ako žiadateľ, obec nad 1 000 obyvateľov) treba overiť v Zásadách a prioritách na rok 2027.",
+    "vylucujuci_dovod": null
+   },
+   "treba_analyzu": true
   }
  },
  "zdroje": {
@@ -10769,115 +10809,16 @@
    ]
   },
   "https://www.fpu.sk/sk/vyzvy/": {
-   "odtlacok": "76ff88d008c8b335",
+   "odtlacok": "809a8195a09918c2",
    "vyzvy": [
     {
-     "nazov": "Výzva č. 5/2027 – 1.5.1 Tvorba pôvodnej slovenskej umeleckej literatúry",
+     "nazov": "Výzva č. 5/2027",
      "stav": "otvorená",
      "vyhlasovatel": "Fond na podporu umenia",
      "datum_ukoncenia": "2027-01-11",
      "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027. Oblasť: literatúra.",
-     "url": "https://www.fpu.sk/sk/podpora/1-5-1-tvorba-povodnej-slovenskej-umeleckej-literatury/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 1.5.2 Vydávanie pôvodnej slovenskej umeleckej literatúry",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027. Oblasť: literatúra.",
-     "url": "https://www.fpu.sk/sk/podpora/1-5-2-vydavanie-povodnej-slovenskej-umeleckej-literatury/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 1.5.5 Odborné vydávanie slovenskej literárnej klasiky",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/1-5-5-odborne-vydavanie-slovenskej-literarnej-klasiky/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 1.5.7 Tvorba, vydávanie a šírenie audiokníh slovenských autorov",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/1-5-7-tvorba-vydavanie-a-sirenie-audioknih-slovenskych-autorov/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 8.1 Podpora detí a mládeže – divadlo",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/8-1-divadlo/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 8.2 Podpora detí a mládeže – tanec",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/8-2-tanec/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 8.3 Podpora detí a mládeže – hudba",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/8-3-hudba/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 8.4 Podpora detí a mládeže – výtvarné a vizuálne umenie",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/8-4-podpora-deti-a-mladeze-vytvarne-a-vizualne-umenie/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 8.5 Podpora detí a mládeže – literatúra",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/8-5-podpora-deti-a-mladeze-literatura/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 8.6 Podpora detí a mládeže – tradičná ľudová kultúra a folklór",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/8-6-podpora-deti-a-mladeze-tradicna-ludova-kultura-a-folklor/"
-    },
-    {
-     "nazov": "Výzva č. 5/2027 – 8.7 Podpora detí a mládeže – prehliadky, súťaže, festivaly",
-     "stav": "otvorená",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2027-01-11",
-     "ziadatelia": "",
-     "poznamka": "Dotácia. Termín predkladania žiadostí: 07.12.2026 – 11.01.2027.",
-     "url": "https://www.fpu.sk/sk/podpora/8-7-podpora-deti-a-mladeze-prehliadky-sutaze-festivaly/"
-    },
-    {
-     "nazov": "Výzva č. 4/2027 – 10.2.1 Štipendiá v oblasti tanca",
-     "stav": "neznámy",
-     "vyhlasovatel": "Fond na podporu umenia",
-     "datum_ukoncenia": "2026-12-21",
-     "ziadatelia": "",
-     "poznamka": "Štipendium. Termín predkladania: 23.11.2026 – 21.12.2026. Zdroj uvádza výzvu ako Zatvorenú v čase snímky, no dnes je 2026-12-11, takže stav je nejasný.",
-     "url": "https://www.fpu.sk/sk/podpora/10-2-1-stipendia-v-oblasti-tanca/"
+     "poznamka": "Termín predkladania žiadostí 07.12.2026 – 11.01.2027. Programy: 1.5.1 Tvorba pôvodnej slovenskej umeleckej literatúry; 1.5.2 Vydávanie pôvodnej slovenskej umeleckej literatúry; 1.5.5 Odborné vydávanie slovenskej literárnej klasiky; 1.5.7 Tvorba, vydávanie a šírenie audiokníh slovenských autorov; 8.1 Podpora detí a mládeže – divadlo; 8.2 Podpora detí a mládeže – tanec; 8.3 Podpora detí a mládeže – hudba; 8.4 Podpora detí a mládeže – výtvarné a vizuálne umenie; 8.5 Podpora detí a mládeže – literatúra; 8.6 Podpora detí a mládeže – tradičná ľudová kultúra a folklór; 8.7 Podpora detí a mládeže – prehliadky, súťaže, festivaly. Typ: dotácia.",
+     "url": "https://www.fpu.sk/sk/vyzvy/"
     }
    ]
   },
@@ -11004,7 +10945,7 @@
    ]
   },
   "https://www.romovia.vlada.gov.sk/": {
-   "odtlacok": "4ca79b0bbacafd6c",
+   "odtlacok": "1fac14a0e231606c",
    "vyzvy": []
   },
   "https://www.fnps.sk/moznosti-podpory/sportova-infrastruktura": {

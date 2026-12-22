@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-21T05:14+00:00",
+ "aktualizovane": "2026-12-22T05:05+00:00",
  "demo": false,
  "mesto": "Lipany",
  "kategorie": {
@@ -221,7 +221,7 @@
       "zodpovedny": "Projektový manažér mesta (prípadne externá agentúra)",
       "dni_pred_terminom": 88,
       "poznamka": "Ak obce nie sú oprávnené, výzvu odporučiť len ako informáciu (alebo hľadať prevádzkovateľa).",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -229,7 +229,7 @@
       "zodpovedny": "Primátor J. Kanuščák, prednosta MsÚ",
       "dni_pred_terminom": 85,
       "poznamka": "Zvážiť väzbu na novú MŠ s kuchyňou a ZŠ Komenského.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -237,7 +237,7 @@
       "zodpovedny": "Referát majetku a výstavby, spoločný stavebný úrad",
       "dni_pred_terminom": 80,
       "poznamka": "Zvážiť 2 varianty: novostavba vs. rekonštrukcia existujúcej budovy.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -245,7 +245,7 @@
       "zodpovedny": "Odd. sociálnych vecí, matrika, projektový manažér",
       "dni_pred_terminom": 70,
       "poznamka": "Podklad do zdôvodnenia projektu.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -253,7 +253,7 @@
       "zodpovedny": "Projektový manažér, odd. sociálnych vecí",
       "dni_pred_terminom": 70,
       "poznamka": "Písomne e-mailom alebo cez webinár/FAQ k výzve.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -261,7 +261,7 @@
       "zodpovedny": "Referát výstavby, externý projektant",
       "dni_pred_terminom": 65,
       "poznamka": "Verejné obstarávanie projektanta, ak je nad limit.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -269,7 +269,7 @@
       "zodpovedny": "Ekonóm mesta, primátor",
       "dni_pred_terminom": 45,
       "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní, ešte je čas doplniť rezervu.",
-      "termin": "2027-01-05",
+      "termin": "2027-01-06",
       "po_termine": false
      },
      {
@@ -277,7 +277,7 @@
       "zodpovedny": "Projektant, spoločný stavebný úrad, energetický audítor",
       "dni_pred_terminom": 35,
       "poznamka": "Pri nedostatku času zvážiť, či výzva umožňuje doložiť povolenie neskôr.",
-      "termin": "2027-01-15",
+      "termin": "2027-01-16",
       "po_termine": false
      },
      {
@@ -285,7 +285,7 @@
       "zodpovedny": "Ekonóm, odd. sociálnych vecí",
       "dni_pred_terminom": 30,
       "poznamka": "Vrátane poplatkov rodičov.",
-      "termin": "2027-01-20",
+      "termin": "2027-01-21",
       "po_termine": false
      },
      {
@@ -293,7 +293,7 @@
       "zodpovedny": "Mestské zastupiteľstvo, primátor",
       "dni_pred_terminom": 25,
       "poznamka": "Presná suma v eurách.",
-      "termin": "2027-01-25",
+      "termin": "2027-01-26",
       "po_termine": false
      },
      {
@@ -301,7 +301,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 12,
       "poznamka": "Overiť funkčný prístup do ITMS21+ a KEP štatutára vopred.",
-      "termin": "2027-02-07",
+      "termin": "2027-02-08",
       "po_termine": false
      },
      {
@@ -309,7 +309,7 @@
       "zodpovedny": "Primátor J. Kanuščák",
       "dni_pred_terminom": 0,
       "poznamka": "Odporúčam podať v prvom hodnotiacom kole, ak je alokácia obmedzená.",
-      "termin": "2027-02-19",
+      "termin": "2027-02-20",
       "po_termine": false
      }
     ],
@@ -384,7 +384,7 @@
     "istota_dovod": "Plné znenie výzvy ani príručku pre žiadateľa som na webe nenašiel. Údaje o dátume vyhlásenia, území a vyhlasovateľovi sú z Mapy partnerstva a harmonogramu. Zoznam príloh, spolufinancovanie, výška príspevku a okruh oprávnených žiadateľov sú odhad podľa typických výziev EFRR. Označenie „vybrané subjekty“ v harmonograme je navyše rizikom pre oprávnenosť obcí.",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -571,7 +571,7 @@
       "dni_pred_terminom": 60,
       "poznamka": "Termín podania nie je určený. Dni sú počítané od interného cieľového termínu, ktorý si mesto zvolí.",
       "zodpovedny": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
@@ -580,7 +580,7 @@
       "dni_pred_terminom": 58,
       "poznamka": "Pri písomnej otázke počítať s lehotou na odpoveď.",
       "zodpovedny": "",
-      "termin": "2026-12-23",
+      "termin": "2026-12-24",
       "po_termine": false
      },
      {
@@ -589,7 +589,7 @@
       "dni_pred_terminom": 55,
       "poznamka": "Pravdepodobný výsledok podľa dostupných údajov: mesto výzvu nepodá.",
       "zodpovedny": "",
-      "termin": "2026-12-26",
+      "termin": "2026-12-27",
       "po_termine": false
      },
      {
@@ -598,7 +598,7 @@
       "dni_pred_terminom": 50,
       "poznamka": "Ide o odporúčanie, mesto nie je žiadateľ.",
       "zodpovedny": "",
-      "termin": "2026-12-31",
+      "termin": "2027-01-01",
       "po_termine": false
      },
      {
@@ -607,7 +607,7 @@
       "dni_pred_terminom": 45,
       "poznamka": "Ide o podmienenú vetvu.",
       "zodpovedny": "",
-      "termin": "2027-01-05",
+      "termin": "2027-01-06",
       "po_termine": false
      },
      {
@@ -616,7 +616,7 @@
       "dni_pred_terminom": 40,
       "poznamka": "Dlhá príprava; typicky mesiace.",
       "zodpovedny": "",
-      "termin": "2027-01-10",
+      "termin": "2027-01-11",
       "po_termine": false
      },
      {
@@ -625,7 +625,7 @@
       "dni_pred_terminom": 15,
       "poznamka": "MsZ treba zaradiť do programu včas.",
       "zodpovedny": "",
-      "termin": "2027-02-04",
+      "termin": "2027-02-05",
       "po_termine": false
      },
      {
@@ -634,7 +634,7 @@
       "dni_pred_terminom": 3,
       "poznamka": "Poistiť sa kvalifikovaným elektronickým podpisom štatutára.",
       "zodpovedny": "",
-      "termin": "2027-02-16",
+      "termin": "2027-02-17",
       "po_termine": false
      }
     ],
@@ -719,339 +719,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
-    "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
-   }
-  },
-  {
-   "slug": "kvalitne-a-dostupne-vzdelavanie-pre-ziakov-z-mrk-prostrednictvom-investicii-do-infrastruktury-zakladnych-skol",
-   "nazov": "Kvalitné a dostupné vzdelávanie pre žiakov z MRK prostredníctvom investícií do infraštruktúry základných škôl",
-   "url": "https://mapapartnerstva.gov.sk/?vyzvy=kvalitne-a-dostupne-vzdelavanie-pre-ziakov-z-mrk-prostrednictvom-investicii-do-infrastruktury-zakladnych-skol",
-   "stav": "Vyhlásená",
-   "datum_vyhlasenia": "2024-12-12",
-   "datum_ukoncenia": null,
-   "uzemia": [
-    "BBSK",
-    "PSK",
-    "KSK"
-   ],
-   "vyhlasovatel": "",
-   "program": "",
-   "temy": [],
-   "typ": "",
-   "kod": "PSK-UV-010-2024-DV-EFRR",
-   "ziadatelia": "",
-   "oficialny_odkaz": "",
-   "zdroj": "Mapa partnerstva",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 72,
-    "kategorie": [
-     "skoly",
-     "mesto"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany ako zriaďovateľ ZŠ Komenského 113 a ZŠ Hviezdoslavova 1 (podľa toho, ktorá škola má žiakov z MRK a ktorej budova potrebuje investíciu); Základné školy sú v zriaďovateľskej pôsobnosti mesta, takže mesto ako zriaďovateľ/vlastník budovy je žiadateľ, nie škola sama.",
-    "vylucujuci_dovod": null,
-    "dovod": "Výzva je zameraná na infraštruktúru základných škôl pre žiakov z MRK v Prešovskom kraji (PSK), čo zodpovedá Lipanom (ZŠ v meste, marginalizovaná komunita Za traťou, okres Sabinov ako NRO). Dôvodom na nižšie skóre je, že výzva bola vyhlásená 12. 12. 2024 a dnes je 11. 12. 2026, takže je pravdepodobne už uzavretá alebo uzatvára príjem; chýba typ, vyhlasovateľ, termín ukončenia a presné oprávnené aktivity – treba overiť v ITMS21+ alebo na webe PSK/Mapy partnerstva."
-   },
-   "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "analyzovane": "2026-12-12T05:50+00:00",
-   "analyza": {
-    "zhrnutie": "Výzva ÚSVRK (Program Slovensko, EFRR, kód PSK-UV-010-2024-DV-EFRR) podporuje investície do infraštruktúry základných škôl v obciach s prítomnosťou MRK (Atlas rómskych komunít 2019) na území menej rozvinutého regiónu: stavebné úpravy, rekonštrukcie, prístavby, nadstavby, debarierizácia, učebne, vybavenie, školské jedálne a športoviská, desegregácia. VÝZVA JE UZAVRETÁ: dátum uzatvorenia bol 9. 9. 2025 (2. hodnotiace kolo), aktuálne sa už len schvaľujú/dopĺňajú projekty (ÚSVRK schválil 16 žiadostí za 12,5 mil. € a ďalšie 4 za ~3,7 mil. €). Mesto Lipany teda v tejto výzve už žiadosť podať nemôže. Odporúčanie: nepripravovať podanie, ale využiť analýzu ako podklad pre prípadnú opakovanú/novú výzvu ÚSVRK alebo MIRRI (školstvo) a zistiť, či Lipany boli v dobe výzvy zaradené do Atlasu 2019.",
-    "kto_ma_podat": "Mesto Lipany (primátor Jozef Kanuščák) ako zriaďovateľ ZŠ Komenského 113 (prípadne ZŠ Hviezdoslavova 1) a vlastník budovy by bolo hlavným žiadateľom – škola sama žiadateľom nie je; no výzva je od 9. 9. 2025 uzavretá, takže teraz nie je kto podávať.",
-    "ziadatelia_v_lipanoch": [
-     {
-      "kategoria": "mesto",
-      "subjekt": "Mesto Lipany ako zriaďovateľ ZŠ Komenského 113 (CVČ, dvojzmenná prevádzka)",
-      "rola": "hlavný žiadateľ",
-      "preco": "Oprávnení žiadatelia sú obce ako zriaďovatelia ZŠ / ZŠ s MŠ s prítomnosťou MRK v menej rozvinutom regióne. Škola má dvojzmennú prevádzku a mesto plánuje novú budovu so 6 triedami – najvhodnejší zámer (kapacita, inklúzia). Platí len pre prípadnú novú/opakovanú výzvu."
-     },
-     {
-      "kategoria": "mesto",
-      "subjekt": "Mesto Lipany ako zriaďovateľ ZŠ Hviezdoslavova 1 (IČO 37876813)",
-      "rola": "hlavný žiadateľ",
-      "preco": "Alternatíva podľa toho, ktorá škola má žiakov z MRK a potrebuje modernizáciu učební, debarierizáciu, vybavenie alebo športovisko. Podáva mesto, nie škola."
-     }
-    ],
-    "termin_podania": null,
-    "termin_poznamka": "Výzva je uzavretá. Mapa partnerstva uvádza dátum ukončenia 9. 9. 2025; ÚSVRK uvádza hodnotiace kolá: 1. HK uzávierka 6. 6. 2025 (pôvodne bol vyhlásený termín do 31. 3. 2025, uzávierka 1. HK bola posúvaná – oznam o posune), 2. HK uzávierka 9. 9. 2025. Výzva bola menená minimálne 4-krát (zmena č. 4 navýšila alokáciu). Aktuálne prebieha už len schvaľovanie podaných žiadostí. Dátum v zadaní („dnes 11. 12. 2026“) potvrdzuje, že lehota dávno uplynula – predbežné skóre 72 treba znížiť na „nepodateľné“.",
-    "uzavierky": [
-     {
-      "popis": "Vyhlásenie výzvy",
-      "datum": "2024-12-12"
-     },
-     {
-      "popis": "Pôvodne oznámený termín na predkladanie žiadostí (podľa tlačovej správy ÚSVRK, presný deň nepotvrdený – uvedený 31. 3. 2025) – neskôr nahradený hodnotiacimi kolami",
-      "datum": null
-     },
-     {
-      "popis": "Uzávierka 1. hodnotiaceho kola (po posune)",
-      "datum": "2025-06-06"
-     },
-     {
-      "popis": "Uzávierka 2. hodnotiaceho kola = uzatvorenie výzvy",
-      "datum": "2025-09-09"
-     }
-    ],
-    "alokacia": "Pôvodne 12 593 730 € (zdroj EÚ); po zmenách navýšená na 15 mil. € a zmenou č. 4 na 16,165 mil. € (indikatívna výška).",
-    "vyska_prispevku": "Min./max. výška NFP na projekt sa mi nepodarilo overiť (nie je v dostupných zdrojoch) – nájsť v texte výzvy (ZIP „Kompletná výzva ZŠ MRR 010 v znení zmeny1“ na romovia.vlada.gov.sk). Pre orientáciu: 16 schválených projektov = 12,52 mil. € (priemer ~0,78 mil. €/projekt).",
-    "spolufinancovanie": "Podľa ÚSVRK pri tejto výzve (ako pri predchádzajúcich výzvach ÚSVRK) nie je potrebné spolufinancovanie zo strany žiadateľa (0 %). Neoprávnené výdavky a prípadné nadštandardné náklady by znášalo mesto – overiť v texte výzvy.",
-    "sposob_podania": "Cez verejnú časť ITMS21+ (Program Slovensko, SO = Úrad vlády SR / ÚSVRK), elektronicky s podpisom štatutára (KEP/ZEP). Na tejto výzve už príjem nie je možný.",
-    "opravnene_aktivity": [
-     "Stavebné úpravy a rekonštrukcia, prístavba, nadstavba, výstavba školských budov ZŠ",
-     "Podpora desegregácie výchovy a vzdelávania",
-     "Debarierizácia škôl a školských zariadení",
-     "Materiálne vybavenie a technické zabezpečenie škôl a školských zariadení",
-     "Budovanie/modernizácia učební vrátane vonkajších",
-     "Výstavba a rekonštrukcia školských športovísk",
-     "Stavebné úpravy priestorov školskej jedálne / výdajne (podľa obdobnej výzvy ÚSVRK – overiť)"
-    ],
-    "obmedzenia": [
-     "VÝZVA JE UZAVRETÁ (9. 9. 2025) – nie je možné podať žiadosť.",
-     "Oprávnený je len žiadateľ = obec ako zriaďovateľ ZŠ/ZŠ s MŠ s prítomnosťou MRK v menej rozvinutom regióne (PSK spĺňa); výzva je cielená na obce v Atlase rómskych komunít 2019.",
-     "Projekt má zlepšovať prístup žiakov z MRK k inkluzívnemu vzdelávaniu v nesegregovanom prostredí – segregované triedy/budovy nie sú vhodné.",
-     "Pri verejnom obstarávaní sa v podobných projektoch uplatňuje sociálny aspekt (napr. povinnosť zamestnať nezamestnané osoby z MRK) – príklad z obstarávania inej obce v tejto výzve.",
-     "Duplicitné financovanie: nesmie ísť o výdavky už financované z iných verejných zdrojov (napr. POO – digitálna infraštruktúra škôl)."
-    ],
-    "overit": [
-     "Či sa Lipany nachádzajú v Atlase rómskych komunít 2019 a či má ZŠ (Komenského 113 / Hviezdoslavova 1) žiakov z MRK – bez toho by bolo mesto neoprávnené aj v budúcej výzve.",
-     "Presné podmienky oprávnenosti žiadateľa (text za slovami „ktoré majú zároveň v čase podania ŽoNFP...“ nebol dostupný) a zoznam príloh – stiahnuť ZIP „Kompletná výzva ZŠ MRR 010 v znení zmeny1“ z romovia.vlada.gov.sk (sekcia Výzvy/Vyzvania) alebo ITMS21+.",
-     "Či ÚSVRK/MIRRI plánuje opakovanú výzvu (3. HK, nová výzva na ZŠ pre MRK) – kontakt vyzvy.mrk@vlada.gov.sk.",
-     "Či Lipany podávali žiadosť v 1. alebo 2. HK (v profile mesta to nie je uvedené) a aký je jej stav.",
-     "Alternatívne výzvy pre školy v PSK: PSK-MIRRI-010-2024-ITI-EFRR (podpora rozvoja regionálneho školstva) a výzvy IROP/Program Slovensko pre kapacity MŠ a ZŠ – stav a oprávnenosť overiť.",
-     "Min./max. výška NFP na projekt a miera financovania (je uvedená 0 % spolufinancovanie).",
-     "Stav projektovej dokumentácie, stavebného povolenia a vlastníctva pozemku pre novú budovu ZŠ Komenského (6 tried).",
-     "Platnosť PHRSR mesta (program rozvoja 2016–2023 je pravdepodobne neaktuálny) – súlad so strategickým dokumentom býva podmienkou."
-    ],
-    "istota": "vysoká",
-    "istota_dovod": "Vysoká istota, že výzva je uzavretá (dátum ukončenia 9. 9. 2025 uvádza Mapa partnerstva aj ÚSVRK; projekty sú už schvaľované). Nízka istota ohľadom presného zoznamu príloh, minimálnej/maximálnej výšky NFP a plných podmienok oprávnenosti – nepodarilo sa otvoriť text výzvy ani príručku pre žiadateľa. Zoznam dokumentov nižšie je preto len typický pre infraštruktúrne projekty v ITMS21+, nie overený zoznam z tejto výzvy.",
-    "dokumenty": [
-     {
-      "nazov": "Formulár ŽoNFP v ITMS21+ (vrátane rozpočtu a merateľných ukazovateľov)",
-      "popis": "Elektronický formulár, popis projektu, ukazovatele (kapacita kmeňových tried/učební, počet žiakov z MRK), harmonogram.",
-      "kto_pripravi": "Projektový manažér mesta / externá agentúra, primátor schvaľuje",
-      "narocnost": "vysoká",
-      "odhad_dni_pripravy": 15,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Zoznam príloh nepotvrdený – overiť v Prílohe výzvy."
-     },
-     {
-      "nazov": "Projektová dokumentácia (DSP/DRS) + položkový rozpočet, výkaz výmer",
-      "popis": "Dokumentácia pre stavebné povolenie/realizáciu nového objektu ZŠ alebo rekonštrukcie.",
-      "kto_pripravi": "Externý projektant, referát výstavby MsÚ",
-      "narocnost": "vysoká",
-      "odhad_dni_pripravy": 60,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Profil uvádza len plán novej budovy ZŠ Komenského – stav neznámy."
-     },
-     {
-      "nazov": "Právoplatné stavebné povolenie / ohlásenie stavebných úprav",
-      "popis": "Doklad o povolení stavby; pri drobných stavbách ohlásenie.",
-      "kto_pripravi": "Spoločný stavebný úrad / projektant",
-      "narocnost": "vysoká",
-      "odhad_dni_pripravy": 90,
-      "pravdepodobne_mame": "neznáme"
-     },
-     {
-      "nazov": "Doklad o vlastníctve / vysporiadaní pozemkov a budov (LV, nájomná zmluva)",
-      "popis": "Výpisy z katastra, preukázanie práva k nehnuteľnosti.",
-      "kto_pripravi": "Referát majetku MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 5,
-      "pravdepodobne_mame": "neznáme"
-     },
-     {
-      "nazov": "Doklad o prítomnosti MRK a o počte žiakov z MRK v ZŠ",
-      "popis": "Preukázanie zaradenia obce v Atlase 2019 a údaje o žiakoch zo znevýhodneného prostredia/MRK (škola, CPPPaP, ÚSVRK).",
-      "kto_pripravi": "Riaditeľ ZŠ + Školský úrad Lipany + komunitné centrum",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 10,
-      "pravdepodobne_mame": "neznáme"
-     },
-     {
-      "nazov": "Údaje o kapacite a využití školy (zápisy, počty tried a zmien, spádový obvod, desegregačný plán)",
-      "popis": "Zdôvodnenie potreby – odstránenie dvojzmennej prevádzky, nesegregované prostredie.",
-      "kto_pripravi": "Riaditeľ ZŠ Komenského 113, Školský úrad",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 7,
-      "pravdepodobne_mame": "neznáme"
-     },
-     {
-      "nazov": "Uznesenie MsZ o schválení projektu a zabezpečení financovania/udržateľnosti",
-      "popis": "Súhlas zastupiteľstva s podaním a zabezpečením neoprávnených výdavkov.",
-      "kto_pripravi": "Primátor, prednosta MsÚ (zasadnutie MsZ)",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 20,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Závisí od termínov zasadnutí MsZ."
-     },
-     {
-      "nazov": "Čestné vyhlásenia žiadateľa a doklad o štatutárovi",
-      "popis": "Vyhlásenia (bezúhonnosť, nedoplatky, duplicitné financovanie, DNSH), podpis štatutára.",
-      "kto_pripravi": "Primátor, referát financií/právny referát",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "áno"
-     },
-     {
-      "nazov": "Analýza nákladov a výnosov / finančná analýza (ak sa vyžaduje) a doklad o finančnej spôsobilosti",
-      "popis": "Preukázanie schopnosti financovať neoprávnené výdavky a prevádzku.",
-      "kto_pripravi": "Ekonomický referát MsÚ / externý poradca",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 10,
-      "pravdepodobne_mame": "nie"
-     },
-     {
-      "nazov": "Doklady k energetickej hospodárnosti, EIA/zisťovacie konanie, vyjadrenia (ak relevantné)",
-      "popis": "Energetický certifikát, stanoviská dotknutých orgánov, pamiatkový úrad a pod.",
-      "kto_pripravi": "Projektant, referát výstavby",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 15,
-      "pravdepodobne_mame": "neznáme"
-     },
-     {
-      "nazov": "Doklad o súlade so strategickým dokumentom (PHRSR, plán inklúzie)",
-      "popis": "Potvrdenie, že projekt vychádza z platného PHRSR / lokálnej stratégie.",
-      "kto_pripravi": "Projektový manažér mesta",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 5,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Profil: program rozvoja 2016–2023 – overiť nový."
-     }
-    ],
-    "ulohy": [
-     {
-      "uloha": "Overiť na ÚSVRK (vyzvy.mrk@vlada.gov.sk) a v ITMS21+, či sa plánuje opakovaná/nová výzva na ZŠ pre MRK a či mesto nepodávalo v 1./2. HK",
-      "zodpovedny": "Projektový manažér mesta / prednosta MsÚ",
-      "dni_pred_terminom": 365,
-      "poznamka": "Termín podania dnes neexistuje – dni sú orientačne vzhľadom na hypotetický termín novej výzvy.",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Overiť zaradenie Lipán v Atlase rómskych komunít 2019 a počet žiakov z MRK v ZŠ Komenského 113 a Hviezdoslavova 1",
-      "zodpovedny": "Školský úrad Lipany, riaditelia ZŠ, komunitné centrum",
-      "dni_pred_terminom": 300,
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Zmapovať stav projektovej dokumentácie, stavebného povolenia a pozemkov pre novú budovu ZŠ Komenského (6 tried) a prípadné ďalšie investície",
-      "zodpovedny": "Referát výstavby / spoločný stavebný úrad",
-      "dni_pred_terminom": 280,
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Stiahnuť kompletný text výzvy (ZIP z romovia.vlada.gov.sk) a z neho zostaviť presný zoznam príloh a podmienok",
-      "zodpovedny": "Projektový manažér",
-      "dni_pred_terminom": 250,
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Objednať/aktualizovať projektovú dokumentáciu a rozpočet, začať stavebné konanie",
-      "zodpovedny": "Externý projektant, mesto",
-      "dni_pred_terminom": 240,
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Aktualizovať PHRSR mesta (aj pre MRK a školstvo) a pripraviť desegregačné zdôvodnenie",
-      "zodpovedny": "Projektový manažér, primátor",
-      "dni_pred_terminom": 150,
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Schváliť zámer a zabezpečenie financovania v MsZ",
-      "zodpovedny": "Primátor, MsZ",
-      "dni_pred_terminom": 60,
-      "termin": "2026-12-21",
-      "po_termine": false
-     },
-     {
-      "uloha": "Zhromaždiť doklady o vlastníctve, údaje o žiakoch, čestné vyhlásenia",
-      "zodpovedny": "Referát majetku, riaditelia škôl, právny referát",
-      "dni_pred_terminom": 30,
-      "termin": "2027-01-20",
-      "po_termine": false
-     },
-     {
-      "uloha": "Vyplniť ŽoNFP v ITMS21+ a zrevidovať prílohy",
-      "zodpovedny": "Projektový manažér / externá agentúra",
-      "dni_pred_terminom": 14,
-      "termin": "2027-02-05",
-      "po_termine": false
-     },
-     {
-      "uloha": "Podpísať a predložiť ŽoNFP v ITMS21+",
-      "zodpovedny": "Primátor Jozef Kanuščák (štatutár)",
-      "dni_pred_terminom": 3,
-      "termin": "2027-02-16",
-      "po_termine": false
-     }
-    ],
-    "predpripravene": {
-     "nazov_projektu": "Zlepšenie podmienok inkluzívneho vzdelávania v ZŠ Komenského 113, Lipany – odstránenie dvojzmennej prevádzky a modernizácia infraštruktúry",
-     "popis_projektu": "Mesto Lipany ako zriaďovateľ ZŠ Komenského 113 plánuje zlepšiť podmienky vzdelávania žiakov vrátane žiakov z marginalizovaných rómskych komunít (lokalita Za traťou). Základná škola v súčasnosti funguje v dvojzmennej prevádzke, čo obmedzuje čas na individuálnu podporu žiakov, záujmové aktivity a CVČ. Projekt rieši vytvorenie dodatočných kmeňových tried (nová budova/prístavba so 6 triedami – rozsah overiť podľa projektovej dokumentácie), modernizáciu odborných učební a materiálno-technického vybavenia, debarierizáciu a prípadne školské športovisko a priestory jedálne. Súčasťou je zabezpečenie nesegregovaného prostredia: žiaci z MRK sa vzdelávajú spoločne s ostatnými žiakmi v zmiešaných triedach, bez vytvárania špeciálnych tried. Výsledkom bude zrušenie dvojzmennej prevádzky, vyššia kapacita školy a lepší prístup k inkluzívnemu, kvalitnému vzdelávaniu v najmenej rozvinutom okrese Sabinov. Realizáciu zabezpečí Mesto Lipany; pri verejnom obstarávaní bude uplatnený sociálny aspekt (zamestnanie osôb z MRK). Rozpočet, harmonogram a ukazovatele sa doplnia po overení projektovej dokumentácie. [Text je určený pre prípadnú novú/opakovanú výzvu – súčasná výzva je uzavretá.]",
-     "zdovodnenie_potreby": "Okres Sabinov je najmenej rozvinutý okres (zákon č. 336/2015 Z. z.; Plán rozvoja NRO Sabinov 2022, dodatok 2024). V Lipanoch žije marginalizovaná rómska komunita v lokalite Za traťou a mesto realizuje projekty pre MRK (komunitné centrum, prístupová komunikácia, projekty predplatenej vody a elektriny). ZŠ Komenského 113 pracuje v dvojzmennej prevádzke, čo zhoršuje podmienky pre inklúziu a individuálnu prácu s deťmi zo sociálne znevýhodneného prostredia. Nová kapacita a modernizácia učební umožnia nesegregované a kvalitné vzdelávanie všetkých detí. [Počty žiakov, počet žiakov z MRK a kapacitné údaje doplniť zo školy – nie sú v profile.]",
-     "sulad_so_strategiami": "Program Slovensko 2021–2027, priorita 4P2 Kvalitné a inkluzívne vzdelávanie, špecifický cieľ RSO 4.2; Stratégia rovnosti, inklúzie a participácie Rómov do 2030 (overiť); Plán rozvoja NRO Sabinov; PHRSR mesta Lipany (platnosť overiť, program 2016–2023 je pravdepodobne neaktuálny).",
-     "udaje_ziadatela": "Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany; IČO 00327379, DIČ 2020711572; štatutár: Jozef Kanuščák, primátor mesta; Prešovský samosprávny kraj, okres Sabinov; 6 475 obyvateľov (31. 12. 2025). Zriaďovateľ ZŠ Komenského 113 a ZŠ Hviezdoslavova 1."
-    },
-    "napady_projektov": [
-     {
-      "nazov": "Nová budova ZŠ Komenského 113 – 6 tried (odstránenie dvojzmennej prevádzky)",
-      "popis": "Príprava projektu do budúcej výzvy ÚSVRK/MIRRI na kapacity ZŠ; vyriešiť PD, stavebné povolenie a pozemok.",
-      "ziadatel": "Mesto Lipany",
-      "vazba_na_profil": "Priorita mesta – odstránenie dvojzmennej prevádzky; MRK Za traťou; NRO Sabinov."
-     },
-     {
-      "nazov": "Modernizácia odborných učební, debarierizácia a vybavenie ZŠ Hviezdoslavova 1",
-      "popis": "Menšia investícia (učebne, vybavenie, bezbariérovosť, športovisko) pre ZŠ, ktorá má CVČ.",
-      "ziadatel": "Mesto Lipany",
-      "vazba_na_profil": "ZŠ Hviezdoslavova 1 – plán fotovoltiky, možnosť kombinácie s energetickými úsporami."
-     },
-     {
-      "nazov": "Komunitné centrum Za traťou – doučovanie a predškolská príprava (nadväznosť na ZŠ)",
-      "popis": "Mäkké aktivity ESF+ / výzvy ÚSVRK (inkluzívne opatrenia proti diskriminácii a segregácii PSK-UV-014-2026-DV-ESF+ – overiť oprávnenosť a stav).",
-      "ziadatel": "Mesto Lipany",
-      "vazba_na_profil": "Komunitné centrum a nájomné byty Za traťou."
-     }
-    ],
-    "zdroje": [
-     {
-      "nazov": "ÚSVRK – Výzvy/Vyzvania (termíny HK, oprávnení žiadatelia, ZIP výzvy)",
-      "url": "https://romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/vyzvy-vyzvania/"
-     },
-     {
-      "nazov": "Oznam o uzatvorení výzvy PSK-UV-010-2024-DV-EFRR (9. 9. 2025)",
-      "url": "https://www.romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/aktuality/oznam-pre-ziadatelov-vyzvy-s-kodom-psk-uv-010-2024-dv-efrr/"
-     },
-     {
-      "nazov": "Vyhlásenie výzvy – alokácia a bez spolufinancovania",
-      "url": "https://romovia.vlada.gov.sk/archiv-tlacovych-sprav/vyhlasenie-vyzvy-kvalitne-a-dostupne-vzdelavanie-pre-ziakov-z-mrk-prostrednictvom-investicii-do-infrastruktury-zakladnych-skol/"
-     },
-     {
-      "nazov": "Oznam o zmene č. 4 (navýšenie na 16,165 mil. €)",
-      "url": "https://romovia.vlada.gov.sk/sekcia-europskych-programov/programove-obdobie-2021-2027/aktuality/oznam-o-zmene-c-4-vyzvy-psk-uv-010-2024-dv-efrr/"
-     },
-     {
-      "nazov": "Schválené projekty (16 žiadostí, 12,52 mil. €)",
-      "url": "https://romovia.vlada.gov.sk/archiv-tlacovych-sprav/kvalitne-a-dostupne-vzdelavanie-pre-ziakov-z-marginalizovanych-romskych-komunit/"
-     },
-     {
-      "nazov": "Mapa partnerstva – detail výzvy",
-      "url": "https://mapapartnerstva.gov.sk/?vyzvy=kvalitne-a-dostupne-vzdelavanie-pre-ziakov-z-mrk-prostrednictvom-investicii-do-infrastruktury-zakladnych-skol"
-     },
-     {
-      "nazov": "Informácia o stave výzvy (1. HK 6. 6. 2025)",
-      "url": "https://eurofondy.gov.sk/wp-content/uploads/2025/06/Priloha-c.-3.pdf"
-     }
-    ],
-    "itms_api": null,
-    "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -1239,7 +907,7 @@
       "zodpovedny": "Primátor, prednosta MsÚ",
       "dni_pred_terminom": 95,
       "poznamka": "Termín podania nie je určený. Dni sa počítajú od plánovaného dátumu podania žiadosti (D).",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1247,7 +915,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 93,
       "poznamka": "Ak mesto nemá projektového manažéra, treba externú agentúru alebo konzultáciu s Envirofondom.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1255,7 +923,7 @@
       "zodpovedny": "Ekonomické oddelenie, hlavný kontrolór",
       "dni_pred_terminom": 90,
       "poznamka": "Využiť záverečný účet 2025 a návrh rozpočtu 2027.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1263,7 +931,7 @@
       "zodpovedny": "Majetkové oddelenie, stavebný úrad",
       "dni_pred_terminom": 88,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1271,7 +939,7 @@
       "zodpovedny": "Externý audítor, projektant (zadá MsÚ)",
       "dni_pred_terminom": 85,
       "poznamka": "Najdlhšia položka. Ak PD existuje, stačí ju aktualizovať.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1279,7 +947,7 @@
       "zodpovedny": "Spoločný stavebný úrad, projektant",
       "dni_pred_terminom": 70,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1287,7 +955,7 @@
       "zodpovedny": "Projektový manažér, IT",
       "dni_pred_terminom": 45,
       "poznamka": "",
-      "termin": "2027-01-05",
+      "termin": "2027-01-06",
       "po_termine": false
      },
      {
@@ -1295,7 +963,7 @@
       "zodpovedny": "Prednosta MsÚ",
       "dni_pred_terminom": 35,
       "poznamka": "Vzory sú na envirofond.sk/uvery.",
-      "termin": "2027-01-15",
+      "termin": "2027-01-16",
       "po_termine": false
      },
      {
@@ -1303,7 +971,7 @@
       "zodpovedny": "Hlavný kontrolór, ekonomické oddelenie",
       "dni_pred_terminom": 28,
       "poznamka": "Stanovisko musí byť hotové pred rokovaním MsZ.",
-      "termin": "2027-01-22",
+      "termin": "2027-01-23",
       "po_termine": false
      },
      {
@@ -1311,7 +979,7 @@
       "zodpovedny": "Mestské zastupiteľstvo, primátor",
       "dni_pred_terminom": 21,
       "poznamka": "Ak MsZ ešte nezasadá, naplánovať termín skôr. Overiť potrebu úpravy rozpočtu 2027.",
-      "termin": "2027-01-29",
+      "termin": "2027-01-30",
       "po_termine": false
      },
      {
@@ -1319,7 +987,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 7,
       "poznamka": "",
-      "termin": "2027-02-12",
+      "termin": "2027-02-13",
       "po_termine": false
      },
      {
@@ -1327,7 +995,7 @@
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 0,
       "poznamka": "Po podaní čakať na rozhodnutie ministra a podpísať zmluvu.",
-      "termin": "2027-02-19",
+      "termin": "2027-02-20",
       "po_termine": false
      }
     ],
@@ -1453,7 +1121,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -1675,7 +1343,7 @@
       "zodpovedny": "Projektový manažér mesta / primátor",
       "dni_pred_terminom": 180,
       "poznamka": "Bez tohto kroku nemá zmysel pokračovať.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1683,14 +1351,14 @@
       "zodpovedny": "Primátor, vedúci referátu ŽP a rozvoja",
       "dni_pred_terminom": 170,
       "poznamka": "Overiť vlastníctvo pozemkov a rozpočtový rámec.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Zabezpečiť externého spracovateľa / agentúru na prípravu projektu a PZ IÚI",
       "zodpovedny": "MsÚ – referát rozvoja, verejné obstarávanie",
       "dni_pred_terminom": 165,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1698,21 +1366,21 @@
       "zodpovedny": "Projektový manažér, primátor",
       "dni_pred_terminom": 150,
       "poznamka": "Termín PZ podľa Sekretariátu RP PSK.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Objednať projektovú dokumentáciu s hydrologickým posúdením",
       "zodpovedny": "MsÚ – verejné obstarávanie",
       "dni_pred_terminom": 140,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Požiadať o vyjadrenia (SVP, vodoprávny orgán, ochrana prírody, správcovia sietí) a zistiť potrebu zisťovacieho konania EIA",
       "zodpovedny": "Projektant, Referát ŽP",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -1720,7 +1388,7 @@
       "zodpovedny": "Spoločný stavebný úrad, projektant",
       "dni_pred_terminom": 60,
       "poznamka": "Kolízia záujmov: dodržať postup.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
@@ -1728,21 +1396,21 @@
       "zodpovedny": "Primátor, MsZ, ekonomický referát",
       "dni_pred_terminom": 50,
       "poznamka": "Využiť rokovanie o rozpočte 2027.",
-      "termin": "2026-12-31",
+      "termin": "2027-01-01",
       "po_termine": false
      },
      {
       "uloha": "Spracovať rozpočet projektu (podrobný rozpočet, položkový rozpočet, ukazovatele) a plán údržby",
       "zodpovedny": "Projektant, Technické služby, projektový manažér",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-10",
+      "termin": "2027-01-11",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť formulár ŽoNFP v ITMS21+ a všetky povinné prílohy, odoslať na kontrolu štatutárovi",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 15,
-      "termin": "2027-02-04",
+      "termin": "2027-02-05",
       "po_termine": false
      },
      {
@@ -1750,7 +1418,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák, projektový manažér",
       "dni_pred_terminom": 2,
       "poznamka": "Výzva je priebežná; podať čím skôr kvôli riziku vyčerpania alokácie.",
-      "termin": "2027-02-17",
+      "termin": "2027-02-18",
       "po_termine": false
      }
     ],
@@ -1851,7 +1519,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -2069,35 +1737,35 @@
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 180,
       "poznamka": "Urobiť okamžite (týždeň po 11. 12. 2026). Overiť aj zaradenie Lipán v Atlase 2019.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Stiahnuť a preštudovať výzvu, prílohy, príručku a FAQ (ITMS21+ a romovia.vlada.gov.sk); sprísniť zoznam príloh",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 175,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Určiť rozsah projektu (počet bytov, lokalita, rekonštrukcia vs. nová výstavba, vlastníctvo pozemkov) a odhad rozpočtu ≥ 100 000 €",
       "zodpovedny": "Primátor, referát majetku, projektant",
       "dni_pred_terminom": 165,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Zistiť stav PD a stavebného povolenia; obstarať projektanta, ak PD chýba",
       "zodpovedny": "Referát VO / referát výstavby",
       "dni_pred_terminom": 160,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Vypracovať DSP/DPS vrátane 15 % univerzálnych bytov a rozpočtu",
       "zodpovedny": "Externý projektant",
       "dni_pred_terminom": 150,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2105,42 +1773,42 @@
       "zodpovedny": "Projektant + príslušný stavebný úrad",
       "dni_pred_terminom": 60,
       "poznamka": "Povinné k termínu podania – kritická cesta.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť VZN/koncepciu prideľovania, kvóty MRK a zdravotne znevýhodnení, fond opráv 0,5 %",
       "zodpovedny": "Právnik MsÚ, sociálny referát",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
       "uloha": "Spracovať analýzu potrieb, súlad s PHRSR a plán asistencie bývania",
       "zodpovedny": "Projektový manažér, sociálny referát",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-10",
+      "termin": "2027-01-11",
       "po_termine": false
      },
      {
       "uloha": "Podrobný rozpočet, HzP a harmonogram",
       "zodpovedny": "Rozpočtár + projektový manažér",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-20",
+      "termin": "2027-01-21",
       "po_termine": false
      },
      {
       "uloha": "Schváliť zámer a spolufinancovanie/predfinancovanie v MsZ",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 21,
-      "termin": "2027-01-29",
+      "termin": "2027-01-30",
       "po_termine": false
      },
      {
       "uloha": "Vyplniť ŽoNFP v ITMS21+ a nahrať prílohy",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 10,
-      "termin": "2027-02-09",
+      "termin": "2027-02-10",
       "po_termine": false
      },
      {
@@ -2148,7 +1816,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 2,
       "poznamka": "Rezerva pre technické problémy ITMS21+.",
-      "termin": "2027-02-17",
+      "termin": "2027-02-18",
       "po_termine": false
      }
     ],
@@ -2242,7 +1910,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -2465,7 +2133,7 @@
       "zodpovedny": "Primátor J. Kanuščák + prednosta MsÚ",
       "dni_pred_terminom": 84,
       "poznamka": "Ak Lipany nie sú oprávnené, ďalšiu prácu zastaviť a presmerovať sily.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2473,7 +2141,7 @@
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 82,
       "poznamka": "Zdroje: eeagrants.org/sk/slovakia/programmes/green-transition, mapapartnerstva.gov.sk.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2481,15 +2149,15 @@
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 75,
       "poznamka": "Posledný termín na otázky 25. 2. 2027 (9 dní pred uzávierkou) – nečakať.",
-      "termin": "2026-12-21",
-      "po_termine": false
+      "termin": "2026-12-22",
+      "po_termine": true
      },
      {
       "uloha": "Zaradiť rezervu na prípravu a predfinancovanie do rozpočtu mesta 2027",
       "zodpovedny": "Ekonomické oddelenie + primátor",
       "dni_pred_terminom": 78,
       "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní od 25. 11. 2026.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2497,8 +2165,8 @@
       "zodpovedny": "Referát verejného obstarávania",
       "dni_pred_terminom": 75,
       "poznamka": "Využiť zákazku s nízkou hodnotou, ak je to možné.",
-      "termin": "2026-12-21",
-      "po_termine": false
+      "termin": "2026-12-22",
+      "po_termine": true
      },
      {
       "uloha": "Zoznam a technický stav budov mesta a škôl, výber pilotného klastra (napr. MsÚ, ZŠ Hviezdoslavova, MŠ, ZŠ Komenského, hokejová hala) a overenie vlastníctva",
@@ -2884,7 +2552,7 @@
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 150,
       "poznamka": "Termín podania nie je určený – dni sú počítané od cieľového dátumu podania ŽoNFP (T).",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2892,7 +2560,7 @@
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 148,
       "poznamka": "Rozhodujúci krok – bez schváleného PZ nie je možné podať ŽoNFP.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2900,7 +2568,7 @@
       "zodpovedny": "Primátor, projektový manažér",
       "dni_pred_terminom": 140,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2908,7 +2576,7 @@
       "zodpovedny": "Referát majetku, stavebný úrad",
       "dni_pred_terminom": 135,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2916,7 +2584,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 120,
       "poznamka": "Schválenie RP môže trvať ďalšie týždne.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2924,7 +2592,7 @@
       "zodpovedny": "Projektant, stavebný úrad",
       "dni_pred_terminom": 100,
       "poznamka": "Len ak sú stavebné práce.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2932,7 +2600,7 @@
       "zodpovedny": "Sociálny referát, externý spracovateľ",
       "dni_pred_terminom": 80,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -2940,7 +2608,7 @@
       "zodpovedny": "Právnik mesta, primátor",
       "dni_pred_terminom": 60,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
@@ -2948,7 +2616,7 @@
       "zodpovedny": "Primátor, MsZ, ekonomický referát",
       "dni_pred_terminom": 45,
       "poznamka": "Zosúladiť s rozpočtom na 2027.",
-      "termin": "2027-01-05",
+      "termin": "2027-01-06",
       "po_termine": false
      },
      {
@@ -2956,7 +2624,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 20,
       "poznamka": "",
-      "termin": "2027-01-30",
+      "termin": "2027-01-31",
       "po_termine": false
      },
      {
@@ -2964,7 +2632,7 @@
       "zodpovedny": "Ekonomický referát, právnik, primátor",
       "dni_pred_terminom": 7,
       "poznamka": "",
-      "termin": "2027-02-12",
+      "termin": "2027-02-13",
       "po_termine": false
      },
      {
@@ -2972,7 +2640,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 0,
       "poznamka": "",
-      "termin": "2027-02-19",
+      "termin": "2027-02-20",
       "po_termine": false
      }
     ],
@@ -3057,7 +2725,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -3291,7 +2959,7 @@
       "zodpovedny": "Primátor / projektový manažér mesta",
       "dni_pred_terminom": 90,
       "poznamka": "Bez tohto kroku je ďalší postup neistý; podať ŽoNFP sa dá len k schválenému zámeru.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -3299,21 +2967,21 @@
       "zodpovedny": "Projektový manažér / externá agentúra",
       "dni_pred_terminom": 85,
       "poznamka": "Tento zoznam príloh je predbežný – dokumenty výzvy nebolo možné stiahnuť priamo.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Ak PZ nie je schválený alebo vypršal: požiadať RP PSK o predĺženie/nové schválenie alebo sledovať otvorenie nového okna námetov v RISK",
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 80,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Overiť stav projektovej dokumentácie, stavebného povolenia a vlastníctva pozemkov",
       "zodpovedny": "Referát výstavby / spoločný stavebný úrad / referát majetku",
       "dni_pred_terminom": 75,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -3321,42 +2989,42 @@
       "zodpovedny": "Projektant / spoločný stavebný úrad",
       "dni_pred_terminom": 60,
       "poznamka": "Najdlhšia položka; bez právoplatného povolenia ŽoNFP nepodať.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
       "uloha": "Aktualizovať rozpočet, prieskum trhu/PHZ a finančný plán so spolufinancovaním 8 %",
       "zodpovedny": "Ekonóm mesta + rozpočtár",
       "dni_pred_terminom": 45,
-      "termin": "2027-01-05",
+      "termin": "2027-01-06",
       "po_termine": false
      },
      {
       "uloha": "Rozhodnúť o prevádzkovom modeli a pripraviť vyhlásenie o využití infraštruktúry (hospodárska vs. nehospodárska činnosť)",
       "zodpovedny": "Projektový manažér + referát športu/kultúry",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-10",
+      "termin": "2027-01-11",
       "po_termine": false
      },
      {
       "uloha": "Získať súhlasy vlastníkov pozemkov, partnerov (PSK, Združenie obcí Hornej Torysy, SÚC PSK, Thermalpark ako užívateľ) a stanoviská dotknutých orgánov",
       "zodpovedny": "Primátor / referát majetku",
       "dni_pred_terminom": 35,
-      "termin": "2027-01-15",
+      "termin": "2027-01-16",
       "po_termine": false
      },
      {
       "uloha": "Schváliť v MsZ projekt, spolufinancovanie a udržateľnosť (aj v rozpočte na 2027)",
       "zodpovedny": "Mestské zastupiteľstvo",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-20",
+      "termin": "2027-01-21",
       "po_termine": false
      },
      {
       "uloha": "Spracovať formulár ŽoNFP a opis projektu v ITMS21+ (využiť predpripravený text)",
       "zodpovedny": "Projektový manažér / externý spracovateľ",
       "dni_pred_terminom": 20,
-      "termin": "2027-01-30",
+      "termin": "2027-01-31",
       "po_termine": false
      },
      {
@@ -3364,14 +3032,14 @@
       "zodpovedny": "Ekonomický odbor / sekretariát",
       "dni_pred_terminom": 15,
       "poznamka": "Potvrdenia nie staršie ako 3 mesiace.",
-      "termin": "2027-02-04",
+      "termin": "2027-02-05",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola ŽoNFP (kritériá, prílohy, rozpočet, súlad s PZ IÚI a uznesením RP PSK)",
       "zodpovedny": "Primátor / prednosta / externý hodnotiteľ",
       "dni_pred_terminom": 7,
-      "termin": "2027-02-12",
+      "termin": "2027-02-13",
       "po_termine": false
      },
      {
@@ -3379,7 +3047,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 2,
       "poznamka": "Overiť funkčnosť kvalifikovaného elektronického podpisu.",
-      "termin": "2027-02-17",
+      "termin": "2027-02-18",
       "po_termine": false
      }
     ],
@@ -3467,7 +3135,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -3703,70 +3371,70 @@
       "zodpovedny": "Primátor / prednosta MsÚ",
       "dni_pred_terminom": 180,
       "poznamka": "Urobiť okamžite – určuje, či sa dá podať ŽoNFP alebo treba nový PZ.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Stiahnuť z ITMS21+/eurofondy.gov.sk výzvu s prílohami (zoznam povinných príloh, príručka pre žiadateľa, ukazovatele) a pripraviť kontrolný zoznam",
       "zodpovedny": "Projektový manažér mesta",
       "dni_pred_terminom": 175,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnúť o projekte (autocamping / kultúrny priestor / okolie kostola / Archeopark) a o partneroch; vypracovať/aktualizovať PZ IÚI v RISK, ak uznesenie už nie je platné",
       "zodpovedny": "Primátor, projektový manažér",
       "dni_pred_terminom": 170,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Zistiť stav projektovej dokumentácie, stavebného povolenia a vlastníctva pozemkov",
       "zodpovedny": "Referát výstavby/majetku, Spoločný stavebný úrad",
       "dni_pred_terminom": 160,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Objednať/aktualizovať projektovú dokumentáciu a rozpočet stavby (ak chýba)",
       "zodpovedny": "Projektant (externe) – objedná MsÚ",
       "dni_pred_terminom": 150,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Vybaviť stanoviská (pamiatkový úrad, ochrana prírody, EIA) a stavebné povolenie",
       "zodpovedny": "Projektant, Spoločný stavebný úrad",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Pripraviť finančnú analýzu/CBA, ak ju výzva vyžaduje",
       "zodpovedny": "Externý spracovateľ",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
       "uloha": "Zapracovať vlastný podiel do rozpočtu 2027 a pripraviť podklady o finančnej spôsobilosti",
       "zodpovedny": "Ekonomický referát, primátor",
       "dni_pred_terminom": 55,
-      "termin": "2026-12-26",
+      "termin": "2026-12-27",
       "po_termine": false
      },
      {
       "uloha": "Pripraviť text žiadosti, rozpočet a ukazovatele v ITMS21+",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-10",
+      "termin": "2027-01-11",
       "po_termine": false
      },
      {
       "uloha": "Zmluvy o partnerstve a súhlasy partnerov (farnosť, Thermalpark, Združenie obcí)",
       "zodpovedny": "Právnik mesta, primátor",
       "dni_pred_terminom": 35,
-      "termin": "2027-01-15",
+      "termin": "2027-01-16",
       "po_termine": false
      },
      {
@@ -3774,21 +3442,21 @@
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 25,
       "poznamka": "Naplánovať podľa harmonogramu MsZ.",
-      "termin": "2027-01-25",
+      "termin": "2027-01-26",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola prílohy-podmienky-ukazovatele, podpis štatutára KEP",
       "zodpovedny": "Projektový manažér, primátor",
       "dni_pred_terminom": 7,
-      "termin": "2027-02-12",
+      "termin": "2027-02-13",
       "po_termine": false
      },
      {
       "uloha": "Podanie ŽoNFP cez ITMS21+ (najneskôr do 6 mesiacov od schválenia PZ IÚI)",
       "zodpovedny": "Primátor (štatutár) / projektový manažér",
       "dni_pred_terminom": 0,
-      "termin": "2027-02-19",
+      "termin": "2027-02-20",
       "po_termine": false
      }
     ],
@@ -3876,7 +3544,7 @@
     "alokacia": "",
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4109,7 +3777,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 260,
       "poznamka": "Termín = lehota na podanie ŽoNFP (6 mesiacov po schválení zámeru RP PSK). Čísla sú orientačné.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4117,7 +3785,7 @@
       "zodpovedny": "Projektový manažér MsÚ",
       "dni_pred_terminom": 255,
       "poznamka": "Ak je alokácia vyčerpaná alebo výzva uzavretá, projekt sa nedá podať (hľadať alternatívy).",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4125,7 +3793,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 250,
       "poznamka": "Tu doplniť presný zoznam príloh podľa výzvy.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4133,7 +3801,7 @@
       "zodpovedny": "Referent ŽP + Technické služby",
       "dni_pred_terminom": 245,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4141,7 +3809,7 @@
       "zodpovedny": "Referent majetku MsÚ",
       "dni_pred_terminom": 240,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4149,7 +3817,7 @@
       "zodpovedny": "Projektový manažér + externý projektant",
       "dni_pred_terminom": 235,
       "poznamka": "PD trvá cca 60–90 dní.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4157,7 +3825,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 230,
       "poznamka": "Použiť predpripravené texty nižšie.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4165,7 +3833,7 @@
       "zodpovedny": "Primátor + MsZ + ekonomický úsek",
       "dni_pred_terminom": 225,
       "poznamka": "Overiť dátum nasledujúceho MsZ.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4173,7 +3841,7 @@
       "zodpovedny": "Projektový manažér, podpis primátor",
       "dni_pred_terminom": 222,
       "poznamka": "Overiť, či platí pôvodná lehota 30 pracovných dní.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4181,7 +3849,7 @@
       "zodpovedny": "Rada partnerstva PSK (Lipany: primátor/projektový manažér prezentuje, ak treba)",
       "dni_pred_terminom": 180,
       "poznamka": "Dátum zasadnutia je mimo kontroly mesta.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4189,7 +3857,7 @@
       "zodpovedny": "Spoločný stavebný úrad + referent ŽP",
       "dni_pred_terminom": 120,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4197,7 +3865,7 @@
       "zodpovedny": "Projektant + projektový manažér",
       "dni_pred_terminom": 75,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4205,7 +3873,7 @@
       "zodpovedny": "Primátor + IT správca",
       "dni_pred_terminom": 60,
       "poznamka": "",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
@@ -4213,7 +3881,7 @@
       "zodpovedny": "Referent ŽP, majetku, ekonomický úsek",
       "dni_pred_terminom": 45,
       "poznamka": "",
-      "termin": "2027-01-05",
+      "termin": "2027-01-06",
       "po_termine": false
      },
      {
@@ -4221,7 +3889,7 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 30,
       "poznamka": "",
-      "termin": "2027-01-20",
+      "termin": "2027-01-21",
       "po_termine": false
      },
      {
@@ -4229,7 +3897,7 @@
       "zodpovedny": "Prednosta MsÚ + ekonóm",
       "dni_pred_terminom": 10,
       "poznamka": "Ak MsZ potrebuje schváliť samotné podanie, zabezpečiť to už skôr.",
-      "termin": "2027-02-09",
+      "termin": "2027-02-10",
       "po_termine": false
      },
      {
@@ -4237,7 +3905,7 @@
       "zodpovedny": "Štatutár – primátor mesta",
       "dni_pred_terminom": 3,
       "poznamka": "",
-      "termin": "2027-02-16",
+      "termin": "2027-02-17",
       "po_termine": false
      }
     ],
@@ -4291,7 +3959,7 @@
     "zdroje": [],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4437,42 +4105,42 @@
       "zodpovedny": "Projektový manažér MsÚ",
       "dni_pred_terminom": 120,
       "poznamka": "Rozhodujúci krok – ak Lipany nie sú v zozname, výzvu uzavrieť a pokračovať alternatívami.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Zistiť zaradenie Lipán (EO aglomerácie, kanalizačný systém, ČOV) podľa Národného programu pre aglomerácie a PRVVK 2021–2027; zistiť vlastníka a prevádzkovateľa siete",
       "zodpovedny": "Referát ŽP/majetku MsÚ, prevádzkovateľ siete",
       "dni_pred_terminom": 115,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Konzultácia so sekretariátom Rady partnerstva PSK a RO (MIRRI): zaradenie Lipán do územnej stratégie, stav výzvy 012 vs. 030-2026, voľná alokácia, termíny PZ IÚI",
       "zodpovedny": "Primátor / projektový manažér",
       "dni_pred_terminom": 110,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnutie primátora o pokračovaní (GO/NO-GO) a určenie žiadateľa",
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 105,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Aktualizácia/overenie PHRSR a zosúladenie s projektom",
       "zodpovedny": "MsÚ, MsZ",
       "dni_pred_terminom": 100,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Zabezpečiť projektovú dokumentáciu a stavebné povolenie, vyriešiť vlastnícke vzťahy",
       "zodpovedny": "Projektant, stavebný úrad, referát majetku",
       "dni_pred_terminom": 90,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4480,21 +4148,21 @@
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 60,
       "poznamka": "Bez schváleného PZ nie je možné podať ŽoNFP.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
       "uloha": "Schválenie projektu a spolufinancovania v MsZ",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 30,
-      "termin": "2027-01-20",
+      "termin": "2027-01-21",
       "po_termine": false
      },
      {
       "uloha": "Príprava ŽoNFP v ITMS21+, rozpočet, ukazovatele, finančné doklady",
       "zodpovedny": "Projektový manažér, ekonomický referát",
       "dni_pred_terminom": 14,
-      "termin": "2027-02-05",
+      "termin": "2027-02-06",
       "po_termine": false
      },
      {
@@ -4502,7 +4170,7 @@
       "zodpovedny": "Primátor Jozef Kanuščák",
       "dni_pred_terminom": 1,
       "poznamka": "Dni sú orientačné, výzva nemá termín uzavretia – závisia od harmonogramu PZ IÚI.",
-      "termin": "2027-02-18",
+      "termin": "2027-02-19",
       "po_termine": false
      }
     ],
@@ -4602,7 +4270,7 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
    }
   },
@@ -4827,21 +4495,21 @@
       "zodpovedny": "Projektový manažér mesta / primátor",
       "dni_pred_terminom": 270,
       "poznamka": "Termín = plánovaný deň podania ŽoNFP (T). Pevný termín výzva nemá.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Rozhodnutie o projekte (prestupný bod pri stanici / zastávky / predprípravná štúdia) a o rozpočte; konzultácia s ŽSR, SAD a SÚC PSK",
       "zodpovedny": "Primátor, prednosta, MsÚ",
       "dni_pred_terminom": 260,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Overenie vlastníckych vzťahov k pozemkom, stavu PD a stavebného povolenia",
       "zodpovedny": "Referát majetku, stavebný úrad",
       "dni_pred_terminom": 250,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4849,28 +4517,28 @@
       "zodpovedny": "Referát rozvoja, externý spracovateľ",
       "dni_pred_terminom": 240,
       "poznamka": "Môže byť najdlhšia položka.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Vypracovanie formulára projektového zámeru IÚI (názov, rozpočet, aktivity, ukazovatele, súlad s IÚS PSK – IPB C Rozvoj dopravnej obslužnosti v SPR Šariš)",
       "zodpovedny": "Projektový manažér / externá agentúra",
       "dni_pred_terminom": 200,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Uznesenie MsZ o PZ a spolufinancovaní (aj pre RP)",
       "zodpovedny": "Primátor, MsZ",
       "dni_pred_terminom": 190,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Doručiť PZ na sekretariát RP PSK – najneskôr 45 pracovných dní (cca 65 kal. dní) pred zasadnutím RP",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 180,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
@@ -4878,49 +4546,49 @@
       "zodpovedny": "Primátor",
       "dni_pred_terminom": 120,
       "poznamka": "Získať uznesenie RP – nutná príloha ŽoNFP.",
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Objednať/dokončiť projektovú dokumentáciu a vydanie stavebného povolenia (ak PD chýba)",
       "zodpovedny": "Projektant, stavebný úrad",
       "dni_pred_terminom": 110,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": true
      },
      {
       "uloha": "Rozpočet stavby, výkaz výmer, kontrola cien",
       "zodpovedny": "Projektant/rozpočtár",
       "dni_pred_terminom": 60,
-      "termin": "2026-12-21",
+      "termin": "2026-12-22",
       "po_termine": false
      },
      {
       "uloha": "Doklady k pozemkom, zmluvy o partnerstve, súhlasy ŽSR/SÚC PSK/SAD",
       "zodpovedny": "Referát majetku, právnik",
       "dni_pred_terminom": 50,
-      "termin": "2026-12-31",
+      "termin": "2027-01-01",
       "po_termine": false
      },
      {
       "uloha": "EIA/DNSH, ACB/štúdia uskutočniteľnosti (ak je potrebná)",
       "zodpovedny": "Externý odborník",
       "dni_pred_terminom": 40,
-      "termin": "2027-01-10",
+      "termin": "2027-01-11",
       "po_termine": false
      },
      {
       "uloha": "Vyplnenie ŽoNFP v ITMS21+, rozpočet, harmonogram, ukazovatele",
       "zodpovedny": "Projektový manažér",
       "dni_pred_terminom": 20,
-      "termin": "2027-01-30",
+      "termin": "2027-01-31",
       "po_termine": false
      },
      {
       "uloha": "Interná kontrola a podpis štatutára; nahratie príloh",
       "zodpovedny": "Primátor, prednosta",
       "dni_pred_terminom": 5,
-      "termin": "2027-02-14",
+      "termin": "2027-02-15",
       "po_termine": false
      },
      {
@@ -4928,7 +4596,7 @@
       "zodpovedny": "Primátor (štatutár)",
       "dni_pred_terminom": 0,
       "poznamka": "Priebežná výzva – podať čím skôr (dátum podania rozhoduje pri vyčerpávaní alokácie).",
-      "termin": "2027-02-19",
+      "termin": "2027-02-20",
       "po_termine": false
      }
     ],
@@ -5025,775 +4693,8 @@
     ],
     "itms_api": null,
     "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-02-19",
+    "planovaci_termin": "2027-02-20",
     "planovaci_termin_zdroj": "odporúčaný interný termín (výzva nemá pevný termín – podať čo najskôr)"
-   }
-  },
-  {
-   "slug": "ext-a761ff4aab7c",
-   "nazov": "Výzva č. 5/2027 – 8.2 Podpora detí a mládeže – tanec",
-   "url": "https://www.fpu.sk/sk/podpora/8-2-tanec/",
-   "stav": "otvorená",
-   "datum_vyhlasenia": null,
-   "datum_ukoncenia": "2027-01-11",
-   "uzemia": [],
-   "vyhlasovatel": "Fond na podporu umenia",
-   "program": "",
-   "temy": [],
-   "typ": "",
-   "kod": "",
-   "ziadatelia": "",
-   "oficialny_odkaz": "https://www.fpu.sk/sk/podpora/8-2-tanec/",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 55,
-    "kategorie": [
-     "mesto",
-     "skoly",
-     "oz"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany ako zriaďovateľ ZŠ/ZUŠ (ak by mesto malo vlastný tanečný projekt s deťmi); alebo ZŠ Hviezdoslavova 1 / ZŠ Komenského 113 / ZUŠ, resp. OZ Tanečný klub Tília – odporúčanie pre tieto subjekty, mesto ako iniciátor",
-    "vylucujuci_dovod": null,
-    "dovod": "Výzva je relevantná pre detské a mládežnícke tanečné zoskupenia (dotácia 1 000 – 15 000 €, spolufinancovanie 10 % alebo 20 % pri zriaďovateľskej pôsobnosti). Mesto ako obec nie je typický žiadateľ, ale školy (ZŠ, ZUŠ) a OZ Tília sú oprávnení. Termín je veľmi krátky (do 11. 1. 2027, cca mesiac), takže treba rýchlo overiť, či je tanečný projekt pripravený (dramaturgická explikácia, inscenačný zámer, vysporiadané autorské práva, čestné vyhlásenie poštou v origináli)."
-   },
-   "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "analyzovane": "2026-12-12T05:50+00:00",
-   "analyza": {
-    "zhrnutie": "Fond na podporu umenia (FPU) vyhlásil 7. 12. 2026 piatu výzvu na rok 2027. Podprogram 8.2 Podpora detí a mládeže – tanec podporuje tvorbu detských a mládežníckych tanečných zoskupení pri základných školách, stredných školách, ZUŠ a konzervatóriách. Alokácia pre 8.2 je 150 000 €. Dotácia je 1 000 – 15 000 € na projekt. Spolufinancovanie je 20 % z rozpočtu projektu, ak je žiadateľ v zriaďovateľskej pôsobnosti samosprávy alebo štátu. Ostatní žiadatelia dávajú 10 %. Žiadosť sa podáva elektronicky cez registračný systém FPU najneskôr 11. 1. 2027 do 15:00. Podpísané potvrdenie o podaní treba v stanovenom termíne doručiť fondu osobitne. Rozhodnutie rady fondu sa očakáva 21. 4. 2027. Presný text podprogramu 8.2 (zoznam povinných príloh, začiatok realizácie, limit počtu žiadostí) som z dostupných zdrojov nevedel načítať celý. Preto sú tieto údaje označené na overenie.",
-    "kto_ma_podat": "Základná škola, Hviezdoslavova 1 (IČO 37876813, vlastná právna subjektivita, zriaďovateľ Mesto Lipany) ako hlavný žiadateľ s detským tanečným zoskupením školy. Mesto Lipany nie je hlavný žiadateľ. Mesto vystupuje ako zriaďovateľ, ktorý projekt iniciuje a zabezpečí spolufinancovanie. Rovnaký projekt môže podať ZUŠ alebo ZŠ Komenského 113, ak má vlastnú právnu subjektivitu. Pri OZ Tanečný klub Tília ide len o odporúčanie, lebo oprávnenosť OZ v programe 8 treba overiť.",
-    "ziadatelia_v_lipanoch": [
-     {
-      "kategoria": "skoly",
-      "subjekt": "Základná škola, Hviezdoslavova 1 (IČO 37876813)",
-      "rola": "hlavný žiadateľ",
-      "preco": "Má vlastnú právnu subjektivitu, ide o ZŠ, a teda cieľovú organizáciu programu 8. Zriaďovateľom je mesto, preto platí spolufinancovanie 20 %. Škola má aj CVČ, ktoré môže viesť tanečný krúžok."
-     },
-     {
-      "kategoria": "skoly",
-      "subjekt": "Základná umelecká škola Lipany (adresu a právnu subjektivitu overiť)",
-      "rola": "odporučiť",
-      "preco": "ZUŠ je v programe 8 priamo uvedená a má odborné kapacity pre tanečný odbor. Ak má právnu subjektivitu, je najvhodnejším žiadateľom. Treba overiť, či má tanečný odbor."
-     },
-     {
-      "kategoria": "skoly",
-      "subjekt": "Základná škola, Komenského 113 (s CVČ)",
-      "rola": "odporučiť",
-      "preco": "Môže podať vlastný projekt, ak má právnu subjektivitu (overiť). Škola má dvojzmennú prevádzku, preto je nutné overiť priestory na skúšky."
-     },
-     {
-      "kategoria": "oz",
-      "subjekt": "Tanečný klub Tília",
-      "rola": "odporučiť",
-      "preco": "OZ pôsobí v tanci. Program 8 je však určený deťom z ZŠ, SŠ, ZUŠ a konzervatórií. Tanečný šport a voľnočasové aktivity sú z FPU vylúčené. Preto oprávnenosť OZ treba overiť u FPU. Možná je spolupráca so školou."
-     },
-     {
-      "kategoria": "mesto",
-      "subjekt": "Mesto Lipany (primátor Jozef Kanuščák, Krivianska 1, 082 71 Lipany, IČO 00327379)",
-      "rola": "partner",
-      "preco": "Mesto je zriaďovateľ škôl. Zabezpečí spolufinancovanie (20 % z rozpočtu projektu), súhlas zriaďovateľa a prípadne priestory (kultúrne priestory, hokejová hala pre vystúpenia) a prezentáciu."
-     }
-    ],
-    "termin_podania": "2027-01-11",
-    "termin_poznamka": "Výzva č. 5/2027 je otvorená do pondelka 11. 1. 2027. V posledný deň je systém otvorený do 15:00 (TASR, zahori.sk). Podanie je elektronické cez registračný systém FPU. Podpísané potvrdenie o podaní žiadosti treba fondu doručiť v stanovenom termíne. Presný dátum a spôsob (pošta, osobne, e-schránka) overiť vo výzve. Nejde o hodnotiace kolá. Výzva je uzavretá, rozhodnutie rady fondu sa predpokladá 21. 4. 2027. Najskorší začiatok realizácie je v iných podprogramoch 1. 7. 2027, pre 8.2 treba overiť. Do termínu je 30 dní, z toho cez sviatky a školské prázdniny. Skutočný čas na prípravu je menej než 3 týždne.",
-    "dokumenty": [
-     {
-      "nazov": "Elektronická žiadosť v registračnom systéme FPU",
-      "popis": "Formulár žiadosti vrátane popisu projektu, rozpočtu, výnosov a komentára k rozpočtu. Treba mať registráciu žiadateľa v systéme.",
-      "kto_pripravi": "Riaditeľ/ka ZŠ Hviezdoslavova 1 + ekonómka školy, s podporou MsÚ",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 4,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Registráciu školy v systéme FPU overiť. Ak ju škola nemá, treba ju urobiť hneď."
-     },
-     {
-      "nazov": "Umelecký/choreografický zámer a popis projektu (príloha podľa 8.2, názov a rozsah overiť)",
-      "popis": "Cieľ, tvorba nových choreografií detského zoskupenia, forma prezentácie a plán realizácie.",
-      "kto_pripravi": "Vedúci tanečného zoskupenia / učiteľ tanca + riaditeľ školy",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 4,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Presný zoznam povinných príloh 8.2 sa mi nepodarilo načítať. Je v časti 8.2 dokumentu Zásady a priority 2027 (zhruba str. 154–155) a na stránke fpu.sk/sk/podpora/8-2-tanec/."
-     },
-     {
-      "nazov": "Zoznam účinkujúcich (šablóna FPU, xlsx)",
-      "popis": "Zoznam dohodnutých alebo oslovených účinkujúcich a tvorcov. Ak niekto nie je oslovený, treba to uviesť. Inak hrozí vyradenie žiadosti.",
-      "kto_pripravi": "Vedúci tanečného zoskupenia",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Je v zásadách FPU (Program 1) a vo vzoroch na fpu.sk/sk/vzory-a-tlaciva/. Pre 8.2 overiť, či ide o povinnú prílohu."
-     },
-     {
-      "nazov": "Rozpočet projektu a doklad o zdrojoch spolufinancovania",
-      "popis": "Rozpočet len z oprávnených výdavkov (honoráre, nájom, technika, kostýmy a materiál nevyhnutný k projektu, propagácia). Spolufinancovanie 20 % (resp. 10 %). Pri max. dotácii 15 000 € je rozpočet cca 18 750 € a vlastný podiel cca 3 750 €.",
-      "kto_pripravi": "Ekonómka školy + ekonomický odbor MsÚ",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Spolufinancovanie nemôže byť z iných zdrojov FPU. Overiť, či je možný vlastný aj iný zdroj a či sa uznáva nepeňažný vklad."
-     },
-     {
-      "nazov": "Čestné vyhlásenia (výdavky, generatívna AI, de minimis, bezdlžnosť/konkurz a ďalšie podľa výzvy)",
-      "popis": "Čestné vyhlásenie, že pri tvorbe choreografie a hudby nebola použitá generatívna AI neprípustným spôsobom. Vyhlásenia k de minimis a k nezaradeniu do nútenej správy.",
-      "kto_pripravi": "Štatutár školy (riaditeľ/ka)",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Vzory sú na fpu.sk/sk/vzory-a-tlaciva/. Zistiť, či škola neprekročila limit de minimis (300 000 € za 3 roky) a či sa vzťahuje na rozpočtovú organizáciu obce."
-     },
-     {
-      "nazov": "Doklad o vysporiadaní autorských práv k použitej hudbe",
-      "popis": "Licencia alebo súhlas autora, prípadne zmluva s OSA ak je hudba chránená.",
-      "kto_pripravi": "Vedúci zoskupenia + škola",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Pri tanečných podprogramoch FPU sa zvyčajne vyžaduje, ak sa použije hudobné dielo. Overiť, či sa pri 8.2 žiada hneď pri podaní alebo až k zmluve."
-     },
-     {
-      "nazov": "Potvrdenie o podaní žiadosti (podpísané štatutárom)",
-      "popis": "Vytlačí sa zo systému po elektronickom podaní. Treba ho podpísať a doručiť fondu v stanovenom termíne.",
-      "kto_pripravi": "Štatutár školy, podateľňa",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Termín a spôsob doručenia sú vo výzve (zahori.sk uvádza povinnosť doručenia). Odoslať doporučene hneď po podaní."
-     },
-     {
-      "nazov": "Súhlas zriaďovateľa (Mesto Lipany) s podaním a zabezpečením spolufinancovania",
-      "popis": "Písomný súhlas primátora alebo uznesenie, rozpočtové krytie 20 % a prípadne prisľúbenie priestorov.",
-      "kto_pripravi": "MsÚ Lipany (primátor, ekonomický odbor, školský úrad)",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Rozpočet mesta na rok 2027 je v pripomienkovaní od 25. 11. 2026. Zabezpečiť krytie v rozpočte alebo rozpočtovým opatrením."
-     },
-     {
-      "nazov": "Doklady o právnej subjektivite žiadateľa (zriaďovacia listina, rozhodnutie o určení štatutára, IČO)",
-      "popis": "Údaje a doklady, ktoré FPU môže vyžadovať pri registrácii alebo zmluve.",
-      "kto_pripravi": "Škola + MsÚ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "áno",
-      "poznamka": "Overiť aktuálne údaje štatutára školy."
-     },
-     {
-      "nazov": "Nepovinné prílohy (fotodokumentácia, videozáznamy, posudok garanta, listy o doterajších vystúpeniach)",
-      "popis": "Doloženie doterajšej činnosti zoskupenia, ocenení a ohlasov.",
-      "kto_pripravi": "Vedúci zoskupenia",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 2,
-      "pravdepodobne_mame": "áno",
-      "poznamka": "Zvyšuje kvalitu hodnotenia. Celkový limit veľkosti príloh overiť (v 2026 bol max. 10 MB)."
-     }
-    ],
-    "ulohy": [
-     {
-      "uloha": "Rozhodnúť, ktorá škola alebo ZUŠ podá, a potvrdiť, že má detské tanečné zoskupenie a právnu subjektivitu",
-      "zodpovedny": "Primátor + prednosta/vedúci školského úradu",
-      "dni_pred_terminom": 29,
-      "poznamka": "Hneď. Termín je krátky a zahŕňa sviatky.",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Stiahnuť a prečítať si časť 8.2 v dokumente Zásady a priority 2027 a oficiálnu výzvu 5/2027. Overiť povinné prílohy, začiatok realizácie, limit počtu žiadostí, oprávnenosť právnej formy a termín doručenia potvrdenia.",
-      "zodpovedny": "Projektový manažér MsÚ / externý konzultant",
-      "dni_pred_terminom": 28,
-      "poznamka": "Môj výpis sa nezhoduje s celým textom 8.2, preto je to kľúčový krok.",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Overiť registráciu žiadateľa v registračnom systéme FPU a prípadne ju založiť",
-      "zodpovedny": "Riaditeľ/ka školy",
-      "dni_pred_terminom": 27,
-      "poznamka": "Ak škola nie je registrovaná, urobiť hneď.",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Zhromaždiť podklady o zoskupení: história, členovia, doterajšie vystúpenia, vedúci, skúšobné priestory, zoznam účinkujúcich",
-      "zodpovedny": "Vedúci tanečného zoskupenia",
-      "dni_pred_terminom": 24,
-      "poznamka": "Overiť, či má škola tanečný odbor alebo krúžok.",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Navrhnúť umelecký zámer a koncepciu (nové choreografie, prezentácia, ukončenie najskôr po vyhlásení výsledkov)",
-      "zodpovedny": "Vedúci zoskupenia + riaditeľ školy",
-      "dni_pred_terminom": 21,
-      "poznamka": "Bez použitia generatívnej AI pri tvorbe choreografie, textu a hudby. Pri písaní textu žiadosti AI použiť len na technické úpravy.",
-      "termin": "2026-12-21",
-      "po_termine": false
-     },
-     {
-      "uloha": "Zostaviť rozpočet a plán výnosov, určiť zdroje spolufinancovania (20 %)",
-      "zodpovedny": "Ekonómka školy + ekonomický odbor MsÚ",
-      "dni_pred_terminom": 18,
-      "poznamka": "Dotácia max. 15 000 €. Nakupovať len oprávnené výdavky. Overiť podiel kostýmov, ak je limit.",
-      "termin": "2026-12-24",
-      "po_termine": false
-     },
-     {
-      "uloha": "Schváliť spolufinancovanie a súhlas zriaďovateľa (rozpočet mesta 2027 / rozpočtové opatrenie)",
-      "zodpovedny": "Primátor, mestské zastupiteľstvo, ekonomický odbor",
-      "dni_pred_terminom": 14,
-      "poznamka": "Ak nestihne zastupiteľstvo, zistiť, či stačí súhlas primátora.",
-      "termin": "2026-12-28",
-      "po_termine": false
-     },
-     {
-      "uloha": "Vysporiadať autorské práva k hudbe (licencia, súhlas, OSA) a vypracovať zoznam hudobných diel",
-      "zodpovedny": "Vedúci zoskupenia + škola",
-      "dni_pred_terminom": 14,
-      "poznamka": "Overiť, či sa doklad žiada pri podaní alebo až k zmluve.",
-      "termin": "2026-12-28",
-      "po_termine": false
-     },
-     {
-      "uloha": "Pripraviť čestné vyhlásenia, nepovinné prílohy a doklady o právnej subjektivite",
-      "zodpovedny": "Štatutár školy + sekretariát",
-      "dni_pred_terminom": 10,
-      "poznamka": "Overiť stav de minimis školy.",
-      "termin": "2027-01-01",
-      "po_termine": false
-     },
-     {
-      "uloha": "Vyplniť žiadosť v systéme FPU a nahrať prílohy (PDF, v rámci limitu veľkosti)",
-      "zodpovedny": "Riaditeľ/ka školy + projektový manažér MsÚ",
-      "dni_pred_terminom": 7,
-      "poznamka": "Interná kontrola podľa zásad. Skontrolovať, či sú všetky povinné prílohy a či sú správne sumy a výdavky.",
-      "termin": "2027-01-04",
-      "po_termine": false
-     },
-     {
-      "uloha": "Kontrola žiadosti druhou osobou a schválenie štatutárom",
-      "zodpovedny": "Projektový manažér MsÚ / primátor",
-      "dni_pred_terminom": 4,
-      "poznamka": "Nenechávať podanie na posledný deň, systém je v posledný deň otvorený len do 15:00.",
-      "termin": "2027-01-07",
-      "po_termine": false
-     },
-     {
-      "uloha": "Elektronické podanie žiadosti cez registračný systém FPU",
-      "zodpovedny": "Riaditeľ/ka školy",
-      "dni_pred_terminom": 3,
-      "poznamka": "Hneď po podaní vytlačiť potvrdenie.",
-      "termin": "2027-01-08",
-      "po_termine": false
-     },
-     {
-      "uloha": "Podpísať potvrdenie o podaní a doručiť ho fondu v stanovenom termíne (poštou alebo iným spôsobom podľa výzvy)",
-      "zodpovedny": "Štatutár školy, podateľňa",
-      "dni_pred_terminom": 2,
-      "poznamka": "Presný termín doručenia a spôsob overiť vo výzve. Odoslať doporučene s dostatočným predstihom.",
-      "termin": "2027-01-09",
-      "po_termine": false
-     }
-    ],
-    "predpripravene": {
-     "nazov_projektu": "Tancom k sebe – nové choreografie detského tanečného súboru ZŠ Hviezdoslavova Lipany (pracovný názov)",
-     "popis_projektu": "Projekt podporí tvorbu a verejné uvedenie nových choreografií detského tanečného zoskupenia pri Základnej škole, Hviezdoslavova 1 v Lipanoch. Zoskupenie združuje [počet] detí vo veku [vek], ktoré sa tancu venujú pod vedením [meno vedúceho/vedúcej]. V rokoch [doplniť] sa predstavilo na [doplniť podujatia]. V rámci projektu vznikne [počet] nových choreografií inšpirovaných [téma – napr. tradície Šariša a súčasný tanec]. Choreografie pripravia pedagógovia v spolupráci s [externý choreograf/ lektor – overiť]. Súčasťou projektu sú pravidelné skúšky, tvorivé workshopy, nákup nevyhnutného vybavenia a kostýmov v rámci limitov FPU a verejné prezentácie. Prvé uvedenie plánujeme na [mesiac, miesto – napr. mestské kultúrne podujatie v Lipanoch] a ďalšie vystúpenia v regióne. Do projektu chceme zapojiť aj deti zo sociálne znevýhodneného prostredia vrátane detí z lokality Za traťou. Chceme tak rozvíjať ich pohybovú a umeleckú gramotnosť a vzťah k umeniu. Projekt je pripravený bez použitia generatívnej umelej inteligencie pri tvorbe diela. Realizačný tím tvoria [mená]. Projekt zabezpečuje škola s podporou zriaďovateľa – Mesta Lipany – ktorý zabezpečí spolufinancovanie vo výške 20 % rozpočtu. [Doplniť rozpočet a konkrétne údaje.]",
-     "zdovodnenie_potreby": "Lipany sú centrom mikroregiónu Horná Torysa v okrese Sabinov, ktorý patrí medzi najmenej rozvinuté okresy. Ponuka kvalitnej umeleckej výchovy pre deti je tu obmedzená a rodiny s nižším príjmom si platené krúžky často nemôžu dovoliť. Projekt vytvára deťom z Lipian a okolia prístup k tvorivému tanečnému vzdelávaniu a verejnej prezentácii. Posilňuje ich sebavedomie, spoluprácu a vzťah ku kultúre. V meste žije aj marginalizovaná rómska komunita, preto je projekt otvorený všetkým deťom bez rozdielu a môže prispieť k inklúzii. Mesto je zriaďovateľom škôl a podporuje rozvoj kultúry. Projekt nadväzuje na tradície miestnych súborov (FS Šarišská Lipa, Tanečný klub Tília) a je v súlade s prioritou FPU Umenie pre školy. [Doplniť údaje o ZŠ a zoskupení.]",
-     "sulad_so_strategiami": "Priorita FPU: Umenie pre školy a Program 8 – rozvoj tvorivého potenciálu detí a mládeže. Súlad s Programom rozvoja mesta Lipany 2016–2023 a Plánom rozvoja NRO Sabinov (2022, Dodatok č. 1 2024) – treba overiť konkrétne opatrenia (kultúra, vzdelávanie, inklúzia). Mesto nemá potvrdený nový PHRSR po roku 2023 [overiť].",
-     "udaje_ziadatela": "Základná škola, Hviezdoslavova 1, Lipany (IČO 37876813), zriaďovateľ Mesto Lipany. Štatutár školy: [doplniť – profil mesta ho neobsahuje]. Zriaďovateľ: Mesto Lipany, Mestský úrad, Krivianska 1, 082 71 Lipany, IČO 00327379, DIČ 2020711572, štatutár: Jozef Kanuščák, primátor mesta."
-    },
-    "vyska_prispevku": "Dotácia 1 000 – 15 000 € na projekt (potvrdené z ZPPČ 2027 pre 8.2 a zahori.sk). Alokácia podprogramu je 150 000 €. Maximálna podpora jednému žiadateľovi je 300 000 € za 3 roky ako de minimis.",
-    "spolufinancovanie": "20 % z rozpočtu projektu pre žiadateľa v zriaďovateľskej pôsobnosti samosprávy alebo štátu (teda aj pre mestské ZŠ a ZUŠ). Ostatní žiadatelia 10 %. Pri max. dotácii 15 000 € znamená 20 % rozpočet cca 18 750 € a spolufinancovanie cca 3 750 €. Pri 10 % je to rozpočet cca 16 670 € a spolufinancovanie cca 1 670 €. Zdroj spolufinancovania treba v rozpočte mesta alebo školy zabezpečiť vopred.",
-    "sposob_podania": "Elektronicky cez registračný systém FPU (nie ITMS21+). Prílohy sa nahrávajú len elektronicky. Po podaní treba podpísané potvrdenie o podaní žiadosti doručiť fondu v stanovenom termíne (spôsob overiť vo výzve).",
-    "obmedzenia": [
-     "Program 8 je určený deťom a mládeži v organizáciách, ktoré systematicky pracujú na výchove a vzdelávaní (ZŠ, SŠ, ZUŠ, konzervatóriá). Oprávnenosť OZ Tília treba overiť.",
-     "FPU nepodporuje tanečný šport ani voľnočasové aktivity a športové podujatia. Pri tanečnom športe sú projekty vylúčené.",
-     "Neprípustná je generatívna AI pri tvorbe choreografie, hudby a ďalšej tvorivej zložky. Žiadateľ to potvrdzuje čestným vyhlásením.",
-     "Pri odlišnom type projektu (folklór) patrí detský folklór do podprogramu 8.6, nie do 8.2. Treba rozhodnúť, kam FS Šarišská Lipa a detský folklór patria.",
-     "Pri nekvalitnom zozname účinkujúcich môže FPU žiadosť vyradiť z formálnych dôvodov.",
-     "Výzva je krátka (30 dní vrátane sviatkov), preto je podanie rizikové. Kto nemá pripravený umelecký zámer, nemá šancu stihnúť kvalitný projekt.",
-     "Najskorší začiatok realizácie 1. 7. 2027 platí pri iných podprogramoch. Pre 8.2 to treba overiť a plánovať projekt až po rozhodnutí 21. 4. 2027.",
-     "Kostýmy a materiál môžu mať limit podielu na dotácii (pri folklórnom podprograme 35 %). Pre 8.2 overiť."
-    ],
-    "opravnene_aktivity": [
-     "Tvorba nových tanečných diel a choreografií detských a mládežníckych zoskupení (vrátane klasických foriem – podľa ZPPČ 2027)",
-     "Skúšky a príprava verejných vystúpení detí a mládeže pri ZŠ, SŠ, ZUŠ (podrobný zoznam účelov 8.2 overiť)",
-     "Oprávnené výdavky pri podobných podprogramoch: autorské honoráre, personálne náklady, nájom priestorov a techniky, propagácia, materiál nevyhnutný pre projekt, služby priamo súvisiace s projektom (pre 8.2 overiť)"
-    ],
-    "overit": [
-     "Presný zoznam povinných príloh pre 8.2 (fpu.sk/sk/podpora/8-2-tanec/ a časť 8.2 v ZPPČ 2027, cca str. 154–155). Nepodarilo sa mi načítať celý text.",
-     "Oprávnené právne formy žiadateľa pri 8.2 (rozpočtová organizácia obce, ZUŠ, OZ) a či ZŠ Komenského 113 a ZUŠ majú vlastnú právnu subjektivitu.",
-     "Či OZ Tanečný klub Tília spĺňa podmienku organizácie, ktorá systematicky pracuje na výchove detí (program 8).",
-     "Či má ZŠ Hviezdoslavova 1 alebo ZUŠ detské tanečné zoskupenie a vedúceho, ktorý projekt napíše.",
-     "Dátum a spôsob doručenia podpísaného potvrdenia o podaní žiadosti a limit počtu žiadostí od jedného žiadateľa v 8.2.",
-     "Najskorší začiatok a maximálnu dĺžku realizácie 8.2 (pri iných podprogramoch 1. 7. 2027 – 30. 6. 2028).",
-     "Stav de minimis žiadateľa (300 000 € za 3 roky).",
-     "Či mesto a škola majú v rozpočte na rok 2027 krytie spolufinancovania.",
-     "Platný PHRSR mesta po roku 2023 a či sa súlad so strategiou vyžaduje.",
-     "Registráciu žiadateľa v registračnom systéme FPU."
-    ],
-    "istota": "stredná",
-    "istota_dovod": "Termín (11. 1. 2027, 15:00), alokácia 150 000 €, rozmedzie 1 000 – 15 000 €, spolufinancovanie 20 % / 10 %, elektronické podanie, doručenie potvrdenia a dátum rozhodnutia 21. 4. 2027 sú podložené článkami TASR a zahori.sk a textom ZPPČ 2027. Presné povinné prílohy a niektoré podmienky 8.2 (oprávnené právne formy, začiatok realizácie, limit žiadostí) som z dostupných výpisov nezískal. Preto sú dokumenty označené ako pravdepodobné a čaká sa na overenie.",
-    "napady_projektov": [
-     {
-      "nazov": "Nové choreografie detského tanečného súboru ZŠ Hviezdoslavova",
-      "popis": "Tvorba 2–3 nových choreografií a ich verejné uvedenie v Lipanoch, s využitím CVČ a spolupráce s lektorom tanca.",
-      "ziadatel": "ZŠ Hviezdoslavova 1 (zriaďovateľ Mesto Lipany)",
-      "vazba_na_profil": "Škola má CVČ a právnu subjektivitu. Mesto je zriaďovateľ a môže zabezpečiť priestory a spolufinancovanie."
-     },
-     {
-      "nazov": "Tanečný odbor ZUŠ – nová choreografia pre mládež",
-      "popis": "Detské a mládežnícke zoskupenie ZUŠ pripraví novú tanečnú inscenáciu, ktorú uvedie na mestskom podujatí a v regióne.",
-      "ziadatel": "ZUŠ Lipany (overiť právnu subjektivitu a tanečný odbor)",
-      "vazba_na_profil": "ZUŠ je v profile mesta, ale chýbajú údaje. Ak tanečný odbor existuje, je to najvhodnejší žiadateľ."
-     },
-     {
-      "nazov": "Tanec bez bariér – inkluzívny tanečný krúžok",
-      "popis": "Tanečné zoskupenie, kde sa zapájajú deti z rôznych sociálnych prostredí vrátane lokality Za traťou, s verejnou prezentáciou.",
-      "ziadatel": "ZŠ Komenského 113 alebo ZŠ Hviezdoslavova 1 v spolupráci s komunitným centrom (partner: Mesto Lipany)",
-      "vazba_na_profil": "Komunitné centrum Za traťou, NRO Sabinov a MRK. Treba overiť, či sa dá zosúladiť s podmienkami 8.2 a nie s kategóriou 7.8."
-     }
-    ],
-    "zdroje": [
-     {
-      "nazov": "FPU – stránka podprogramu 8.2 Podpora detí a mládeže – tanec",
-      "url": "https://www.fpu.sk/sk/podpora/8-2-tanec/"
-     },
-     {
-      "nazov": "FPU – Zásady a priority podpornej činnosti na rok 2027",
-      "url": "https://www.fpu.sk/wp-content/uploads/zppc-2027-definitivne-znenie.pdf"
-     },
-     {
-      "nazov": "FPU – prehľad výziev a harmonogram 2027",
-      "url": "https://www.fpu.sk/sk/vyzvy/"
-     },
-     {
-      "nazov": "FPU – vzory a tlačivá (zoznam účinkujúcich, čestné vyhlásenia)",
-      "url": "https://www.fpu.sk/sk/vzory-a-tlaciva/"
-     },
-     {
-      "nazov": "TASR – FPU vyhlásil piatu výzvu na rok 2027",
-      "url": "https://www.teraz.sk/slovensko/fond-na-podporu-umenia-vyhlasil-piatu-v/1014088-clanok.html"
-     },
-     {
-      "nazov": "Zahori.sk – piata výzva 2027 (termín, spolufinancovanie, rozhodnutie 21. 4. 2027)",
-      "url": "https://zahori.sk/110068/fond-na-podporu-umenia-vyclenil-dalsich-175-miliona-eur-podpori-aj-detske-folklorne-subory/"
-     },
-     {
-      "nazov": "FPU – Výzva č. 5/2026 (predchádzajúci ročník, na porovnanie)",
-      "url": "https://www.fpu.sk/wp-content/uploads/vyzva-c-52026.pdf"
-     }
-    ],
-    "uzavierky": [
-     {
-      "datum": "2027-01-11",
-      "popis": "Uzávierka elektronického podania žiadostí do 15:00 (výzva č. 5/2027). Potvrdenie o podaní doručiť v stanovenom termíne (dátum overiť)."
-     },
-     {
-      "datum": "2027-04-21",
-      "popis": "Predpokladaný termín zverejnenia rozhodnutí rady FPU."
-     }
-    ],
-    "alokacia": "",
-    "itms_api": null,
-    "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-01-11",
-    "planovaci_termin_zdroj": "termín podania"
-   }
-  },
-  {
-   "slug": "ext-0659393a5c1d",
-   "nazov": "Výzva č. 5/2027 – 8.7 Podpora detí a mládeže – prehliadky, súťaže, festivaly",
-   "url": "https://www.fpu.sk/sk/podpora/8-7-podpora-deti-a-mladeze-prehliadky-sutaze-festivaly/",
-   "stav": "otvorená",
-   "datum_vyhlasenia": null,
-   "datum_ukoncenia": "2027-01-11",
-   "uzemia": [],
-   "vyhlasovatel": "Fond na podporu umenia",
-   "program": "",
-   "temy": [],
-   "typ": "",
-   "kod": "",
-   "ziadatelia": "",
-   "oficialny_odkaz": "https://www.fpu.sk/sk/podpora/8-7-podpora-deti-a-mladeze-prehliadky-sutaze-festivaly/",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 55,
-    "kategorie": [
-     "mesto",
-     "skoly",
-     "oz"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany ako zriaďovateľ ZŠ/ZUŠ alebo organizátor podujatia (napr. Mestská knižnica, Mestská galéria); pre školy a OZ (FS Šarišská Lipa, Tanečný klub Tília) len odporúčanie na samostatné podanie",
-    "dovod": "Výzva z Fondu na podporu umenia financuje prehliadky, súťaže a festivaly detí a mládeže (dotácia 10 000 – 100 000 €, spolufinancovanie 20 % pre zriaďovateľa obec, inak 10 %), mesto ako obec je oprávnený žiadateľ, ak má kultúrne podujatie pre deti a mládež (napr. folklórny festival, výtvarná alebo literárna súťaž). Termín podania je veľmi krátky (do 11. 1. 2027, dnes 11. 12. 2026), žiadosť sa podáva cez registračný systém FPU, nie ITMS21+, a vyžaduje posudok garanta, štatút súťaže a čestné vyhlásenie poslané poštou v originály.",
-    "vylucujuci_dovod": null
-   },
-   "prvykrat_videne": "2026-12-11T18:28+00:00",
-   "analyzovane": "2026-12-12T05:50+00:00",
-   "analyza": {
-    "zhrnutie": "Výzva č. 5/2027 Fondu na podporu umenia (FPU) podprogram 8.7 podporuje podujatia, ktoré prezentujú kultúrne aktivity detí a mládeže: prehliadky, súťaže a festivaly v divadle, tanci, hudbe, výtvarnom umení, literatúre a folklóre. Alokácia podprogramu je 400 000 €, žiadať možno 10 000 – 100 000 €. Podáva sa elektronicky cez registračný systém FPU (nie ITMS21+) do 11. 1. 2027 do 15:00. Rozhodnutia rady FPU sa predpokladajú 21. 4. 2027. Pre Lipany je to reálna príležitosť pre školy, ZUŠ, CVČ, OZ a PSK gymnázium. Či môže podať priamo mesto ako obec, treba overiť. Do termínu zostáva 30 dní vrátane vianočných sviatkov. POZOR: text podprogramu 8.7 sa mi podarilo overiť len zo stránky FPU (vychádzala z výzvy 5/2026) a z čiastočných úryvkov Zásad a priorít 2027. Dodaný dokument končí pred kap. 8.7. Pred podaním treba porovnať znenie 8.7 na stránke výzvy 5/2027.",
-    "kto_ma_podat": "Hlavným kandidátom je organizátor podujatia, ktorý je v zriaďovateľskej pôsobnosti mesta a má vlastnú právnu subjektivitu (rozpočtová alebo príspevková organizácia mesta). Napr. ZŠ Hviezdoslavova 1 (IČO 37876813; zriaďovateľ Mesto Lipany), ZUŠ alebo ZŠ Komenského 113 po overení právnej subjektivity. Mesto Lipany ako obec podáva len vtedy, ak sa overí, že obec je v 8.7 oprávnená (zoznam právnych foriem v dostupnom texte je neúplný). Ostatným (FS Šarišská Lipa, Komunitná nadácia Modrá Torysa, Gymnázium Komenského 13 ako organizácia PSK) mesto žiadosť odporúča na samostatné podanie.",
-    "ziadatelia_v_lipanoch": [
-     {
-      "kategoria": "skoly",
-      "subjekt": "Základná škola, Hviezdoslavova 1 (IČO 37876813), zriaďovateľ Mesto Lipany, vrátane CVČ",
-      "rola": "hlavný žiadateľ",
-      "preco": "Má vlastnú právnu subjektivitu, takže spadá pod 'rozpočtová/príspevková organizácia obce'. Môže organizovať školskú alebo regionálnu prehliadku či súťaž (recitačná, výtvarná, hudobná, folklórna). Spolufinancovanie 20 % kryje rozpočet školy alebo mesto. [overiť, či ide o rozpočtovú alebo príspevkovú organizáciu a či škola nemá už vyčerpané de minimis]"
-     },
-     {
-      "kategoria": "skoly",
-      "subjekt": "ZUŠ v Lipanoch (zriaďovateľ mesto) [overiť adresu a právnu subjektivitu]",
-      "rola": "hlavný žiadateľ",
-      "preco": "Prirodzený organizátor súťaží a prehliadok detí v hudbe, tanci a výtvarnom umení. Ak má právnu subjektivitu, je to najlepší kandidát. Ak ju nemá, podáva Mesto Lipany za ňu, ak je obec oprávnená."
-     },
-     {
-      "kategoria": "skoly",
-      "subjekt": "ZŠ Komenského 113 (s CVČ) [overiť právnu subjektivitu]",
-      "rola": "hlavný žiadateľ",
-      "preco": "Alternatíva pre ďalšie podujatie. Škola má dvojzmennú prevádzku, preto je dôležité časovanie a priestory."
-     },
-     {
-      "kategoria": "mesto",
-      "subjekt": "Mesto Lipany (Mestský úrad, Krivianska 1; štatutár primátor Jozef Kanuščák) – napr. cez Mestskú knižnicu, Mestskú galériu, Klientske centrum",
-      "rola": "hlavný žiadateľ",
-      "preco": "Mesto je zriaďovateľ škôl a organizátor kultúry. Treba overiť, či je obec v 8.7 oprávnená priamo. V podprograme 2.2 obec uvedená je, v dostupnom texte 8.7 sa uvádzajú rozpočtové a príspevkové organizácie obce. Ak obec nie je oprávnená, mesto môže byť len zriaďovateľom, ktorý schváli podanie organizácie a zabezpečí spolufinancovanie."
-     },
-     {
-      "kategoria": "oz",
-      "subjekt": "Folklórny súbor Šarišská Lipa (OZ) [doplniť IČO a štatutára]",
-      "rola": "odporučiť",
-      "preco": "Detská prehliadka folklóru alebo festival detských súborov je jadrom podprogramu 8.7. Spolufinancovanie je 10 % (ak nie je v zriaďovateľskej pôsobnosti). Súbor môže byť organizátorom aj partnerom škôl."
-     },
-     {
-      "kategoria": "oz",
-      "subjekt": "Komunitná nadácia Modrá Torysa",
-      "rola": "odporučiť",
-      "preco": "Nadácia môže byť organizátorom regionálneho festivalu alebo súťaže s účasťou obcí Hornej Torysy. [overiť, či spĺňa požiadavku na činnosť v umení a kultúre]"
-     },
-     {
-      "kategoria": "oz",
-      "subjekt": "Tanečný klub Tília",
-      "rola": "odporučiť",
-      "preco": "Len ak ide o umelecký tanec (nie tanečný šport). FPU nepodporuje voľnočasové aktivity, športové podujatia ani tanečný šport. [overiť zameranie]"
-     },
-     {
-      "kategoria": "vuc",
-      "subjekt": "Gymnázium, Komenského 13 (IČO 00161047), zriaďovateľ PSK",
-      "rola": "odporučiť",
-      "preco": "Rozpočtová organizácia PSK je oprávnená forma. Mohla by organizovať študentský festival, súťaž alebo prehliadku (divadelnú, literárnu, hudobnú) na regionálnej úrovni."
-     },
-     {
-      "kategoria": "cirkev",
-      "subjekt": "Farnosť sv. Martina, detský spevácky zbor",
-      "rola": "odporučiť",
-      "preco": "Cirkevná farnosť nie je zjavne v zozname oprávnených právnych foriem. Zbor sa môže zapojiť ako účinkujúci (partner) na podujatí organizovanom školou alebo OZ. [overiť]"
-     }
-    ],
-    "termin_podania": "2027-01-11",
-    "termin_poznamka": "Uzavretie príjmu žiadostí je 11. 1. 2027 o 15:00, v posledný deň je systém otvorený len do 15:00. Ide o jedno kolo, nie priebežnú výzvu. Výzva 5/2027 je posledná z harmonogramu FPU na rok 2027. Po elektronickom podaní treba v stanovenom termíne doručiť aj podpísané potvrdenie o podaní žiadosti [overiť presný dátum a formu doručenia, predbežné posúdenie hovorí o origináli poštou]. Rozhodnutia rady FPU sa predpokladajú 21. 4. 2027. Termín realizácie projektov v 8.7 pre rok 2027 [overiť začiatok a koniec realizácie, v úryvkoch Zásad sa objavujú dátumy 1. 1. 2027 / 1. 7. 2027 a 31. 12. 2027 / 29. 2. 2028 bez jasného priradenia k 8.7]. Skutočné termíny medzi 24. 12. a 6. 1. ovplyvnia sviatky, preto plánujte hotovosť do 22. 12.",
-    "uzavierky": [
-     {
-      "datum": "2027-01-11",
-      "popis": "Koniec príjmu žiadostí cez registračný systém FPU (do 15:00)"
-     },
-     {
-      "datum": null,
-      "popis": "Doručenie podpísaného potvrdenia o podaní žiadosti fondu – termín stanovený výzvou [overiť na stránke výzvy 5/2027]"
-     },
-     {
-      "datum": "2027-04-21",
-      "popis": "Predpokladané zverejnenie rozhodnutí rady FPU"
-     }
-    ],
-    "vyska_prispevku": "10 000 – 100 000 € na projekt (podľa mediálnych informácií o výzve; overiť v texte 8.7). Alokácia podprogramu 8.7: 400 000 € (v oznámení výzvy číslo 5). Odporúčané žiadať 10 000 – 30 000 €, lebo konkurencia je vysoká (vo výzve č. 3 prišlo 499 žiadostí na 7,8 mil. € pri alokácii 2,7 mil. €).",
-    "spolufinancovanie": "Pre žiadateľa v zriaďovateľskej pôsobnosti samosprávy alebo štátu (napr. škola mesta) 20 % z rozpočtu projektu. Pre ostatných (OZ, nadácie) 10 % [pri 8.7 overiť, hodnoty sú z predbežného posúdenia a z iných podprogramov ZPPČ 2027]. Príklad: rozpočet 25 000 € → dotácia 20 000 €, vlastné zdroje 5 000 € (pri 20 %). Spolufinancovanie z vlastných alebo iných zdrojov, nie z iných verejných zdrojov štátnej pomoci. Treba ho zdokladovať aj pri vyúčtovaní. Mesto musí mať na tento účel rozpočtovú položku v rozpočte 2027 (návrh bol v pripomienkovaní od 25. 11. 2026). Platí aj limit de minimis 300 000 € za tri roky na žiadateľa.",
-    "sposob_podania": "Elektronicky cez registračný systém Fondu na podporu umenia (nie ITMS21+). Žiadateľ sa musí zaregistrovať a vyplniť žiadosť online. Prílohy sa nahrávajú výlučne elektronicky. Po podaní sa vytlačí potvrdenie o podaní žiadosti, podpíše ho štatutár a doručí sa fondu v stanovenom termíne [overiť formu: pošta, osobne, e-schránka]. Odkaz: fpu.sk/sk/podpora/8-7-podpora-deti-a-mladeze-prehliadky-sutaze-festivaly/",
-    "opravnene_aktivity": [
-     "Organizovanie a realizácia prehliadok, súťaží a festivalov detí a mládeže v divadle, tanci, hudbe, výtvarnom a vizuálnom umení, literatúre a tradičnej ľudovej kultúre a folklóre",
-     "Podujatia, ktoré prezentujú kultúrne aktivity detí a mládeže z podprogramov 8.1 – 8.6",
-     "Oprávnené výdavky typicky: honoráre, personálne náklady, prenájom priestorov a techniky, propagácia, materiál nevyhnutný pre projekt, služby na faktúru, doprava techniky (zoznam v kap. 2 Zásad a priorít, overiť pre 8.7)"
-    ],
-    "obmedzenia": [
-     "FPU nepodporuje voľnočasové aktivity a športové podujatia vrátane tanečného športu",
-     "Nepodporuje aktivity národnostných menšín ani určené prioritne národnostným menšinám [overiť pri zapojení rómskej komunity: musí ísť o všeobecné podujatie]",
-     "Nepodporuje podujatia v rámci družobnej spolupráce na miestnej a regionálnej úrovni",
-     "Nepodporuje cestovný ruch a gastronómiu, preto nejde o obecné slávnosti ani dni mesta",
-     "Rozpočtová alebo príspevková organizácia obce nemôže žiadať cez tretiu osobu (OZ) ani cez fyzickú osobu, ak ide o jej hlavnú činnosť",
-     "Platí zákaz používať generatívnu AI na tvorbu umeleckého obsahu, ak podporované dielo vzniká tvorbou (čestné vyhlásenie) – pri 8.7 overiť, či sa vyhlásenie vyžaduje",
-     "Limit de minimis 300 000 € za tri roky vrátane iných poskytovateľov",
-     "Dotáciu možno použiť len na podujatie, ktoré sa uskutoční v období stanovenom výzvou"
-    ],
-    "dokumenty": [
-     {
-      "nazov": "Posudok garanta",
-      "popis": "Nezávislé a nestranné posúdenie kvality projektu odborníkom (v 2026 uvedený ako povinná príloha 8.7, v iných podprogramoch ZPPČ 2027 ako nepovinná, overiť).",
-      "kto_pripravi": "Externý garant (napr. metodik osvety / Prešovské osvetové stredisko, pedagóg ZUŠ alebo umelec). Zabezpečí projektový manažér mesta alebo organizátor.",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 7,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Garant nesmie byť v konflikte záujmov (nie zamestnanec žiadateľa). Oslovte ho ihneď, počas sviatkov bude ťažko dostupný."
-     },
-     {
-      "nazov": "Informácia o počte návštevníkov z predchádzajúceho ročníka + metodika merania návštevnosti",
-      "popis": "Počet návštevníkov a kapacita priestoru z minulého ročníka, metodika podľa vzoru zverejneného na webe FPU (iný formát sa neakceptuje). Pri prvom ročníku sa nepredkladá.",
-      "kto_pripravi": "Organizátor podujatia (riaditeľ školy / ZUŠ / OZ) s podporou kultúrneho referenta mesta",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 2,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Treba stiahnuť vzor z webu FPU. Údaje z predchádzajúceho ročníka musia byť doložiteľné."
-     },
-     {
-      "nazov": "Štatút súťaže",
-      "popis": "Povinný pri žiadosti na realizáciu súťaže (pravidlá, kategórie, porota, kritériá, ceny).",
-      "kto_pripravi": "Organizátor súťaže (škola / ZUŠ / CVČ)",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Pri prehliadke alebo festivale bez súťaže sa nepredkladá."
-     },
-     {
-      "nazov": "Žiadosť v registračnom systéme FPU (popis projektu, harmonogram, rozpočet, komentár k výnosom)",
-      "popis": "Online formulár s popisom, cieľmi, cieľovou skupinou, harmonogramom, rozpočtom, výnosmi a zdrojmi spolufinancovania.",
-      "kto_pripravi": "Projektový manažér mesta alebo externá agentúra v spolupráci s organizátorom podujatia",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 6,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Žiadateľ musí mať registráciu v systéme FPU. Overiť, či ju škola alebo mesto už majú z minulosti."
-     },
-     {
-      "nazov": "Rozpočet projektu s kalkuláciou výdavkov",
-      "popis": "Rozpočet v súlade s oprávnenými výdavkami FPU a s podielom spolufinancovania 20 % alebo 10 %.",
-      "kto_pripravi": "Ekonómka mesta / školy + organizátor",
-      "narocnost": "stredná",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Spolufinancovanie nesmie byť kryté inými verejnými zdrojmi štátnej pomoci."
-     },
-     {
-      "nazov": "Doklad o zabezpečení spolufinancovania",
-      "popis": "Potvrdenie ekonomického oddelenia, rozpočtové opatrenie alebo uznesenie MsZ o zdroji vlastných prostriedkov.",
-      "kto_pripravi": "Ekonomické oddelenie MsÚ, primátor / MsZ",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 3,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Overiť, či FPU vyžaduje doklad pri podaní alebo až pri zmluve. Rozpočet mesta 2027 musí obsahovať kryciu položku."
-     },
-     {
-      "nazov": "Podpísané potvrdenie o podaní žiadosti",
-      "popis": "Dokument vygenerovaný systémom po odoslaní, podpísaný štatutárom a doručený fondu v stanovenom termíne.",
-      "kto_pripravi": "Štatutár (primátor Jozef Kanuščák, resp. riaditeľ školy) + podateľňa",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Predbežné posúdenie uvádza originál poštou, zdroje hovoria o doručení v stanovenom termíne, overiť formu a dátum."
-     },
-     {
-      "nazov": "Doklady o právnej subjektivite a štatutárovi žiadateľa",
-      "popis": "Zriaďovacia listina školy / stanovy a registrácia OZ, potvrdenie o štatutárnom zástupcovi, IČO, bankový účet.",
-      "kto_pripravi": "Organizácia žiadateľa",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 2,
-      "pravdepodobne_mame": "áno",
-      "poznamka": "Údaje o meste ber z profilu: Mestský úrad, Krivianska 1, 082 71 Lipany, IČO 00327379, štatutár Jozef Kanuščák."
-     },
-     {
-      "nazov": "Čestné vyhlásenia (de minimis, bez dlhov a pod.)",
-      "popis": "Vyhlásenia požadované v žiadosti, napr. o pomoci de minimis; pri tvorbe nového umeleckého obsahu vyhlásenie o nepoužití generatívnej AI.",
-      "kto_pripravi": "Štatutár žiadateľa",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 1,
-      "pravdepodobne_mame": "neznáme",
-      "poznamka": "Pred podpisom overiť stav de minimis (limit 300 000 € za tri roky)."
-     },
-     {
-      "nazov": "Súhlas zriaďovateľa (ak žiada škola)",
-      "popis": "Súhlas Mesta Lipany ako zriaďovateľa s projektom a spolufinancovaním.",
-      "kto_pripravi": "Primátor / MsÚ, školský úrad",
-      "narocnost": "nízka",
-      "odhad_dni_pripravy": 2,
-      "pravdepodobne_mame": "nie",
-      "poznamka": "Nie je zrejmé, či ho FPU vyžaduje, ale je vhodný interne pre zdroj 20 % spolufinancovania."
-     }
-    ],
-    "ulohy": [
-     {
-      "uloha": "Rozhodnúť, ktoré podujatie (podujatia) mesto podporí a kto bude žiadateľom. Konzultovať s riaditeľmi škôl a ZUŠ.",
-      "zodpovedný": "Primátor + prednosta MsÚ",
-      "dni_pred_terminom": 29,
-      "poznamka": "Do 14. 12. Treba rozhodnúť rýchlo, rozpätie je len 30 dní.",
-      "zodpovedny": "",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Overiť na stránke výzvy 5/2027 a v kap. 8.7 Zásad 2027 oprávnené právne formy (či je obec oprávnená), povinné prílohy, výšku spolufinancovania, termín realizácie a formu doručenia potvrdenia. Pri nejasnostiach kontaktovať FPU.",
-      "zodpovedný": "Projektový manažér mesta",
-      "dni_pred_terminom": 28,
-      "poznamka": "Dodaný dokument končí pred kap. 8.7. Zistenia z 2026 treba potvrdiť.",
-      "zodpovedny": "",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Zistiť, či má vybraný žiadateľ právnu subjektivitu a registráciu v systéme FPU. Ak nie, zaregistrovať ho.",
-      "zodpovedný": "Projektový manažér + riaditeľ školy / štatutár OZ",
-      "dni_pred_terminom": 27,
-      "poznamka": "Registrácia môže trvať niekoľko dní.",
-      "zodpovedny": "",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Oslovenie a dohoda s garantom na posudku. Zaslať mu stručný popis projektu.",
-      "zodpovedný": "Organizátor podujatia",
-      "dni_pred_terminom": 26,
-      "poznamka": "Posudok bude mať odhadom 5 – 7 dní, zadajte pred sviatkami.",
-      "zodpovedny": "",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Zozbierať údaje z predchádzajúceho ročníka (počty návštevníkov, kapacita priestoru, účinkujúci) a stiahnuť vzor metodiky merania návštevnosti.",
-      "zodpovedný": "Organizátor podujatia",
-      "dni_pred_terminom": 25,
-      "poznamka": "Ak ide o prvý ročník, príloha sa nepredkladá.",
-      "zodpovedny": "",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Spracovať koncept projektu: ciele, program, termín, miesto, účinkujúci, harmonogram. Využiť predpripravený text.",
-      "zodpovedný": "Organizátor + projektový manažér",
-      "dni_pred_terminom": 23,
-      "poznamka": "Texty o umeleckom obsahu píše človek, nie AI.",
-      "zodpovedny": "",
-      "termin": "2026-12-21",
-      "po_termine": true
-     },
-     {
-      "uloha": "Pripraviť štatút súťaže (ak ide o súťaž).",
-      "zodpovedný": "Organizátor súťaže",
-      "dni_pred_terminom": 21,
-      "poznamka": "",
-      "zodpovedny": "",
-      "termin": "2026-12-21",
-      "po_termine": false
-     },
-     {
-      "uloha": "Pripraviť rozpočet a komentár k výnosom, určiť zdroj spolufinancovania (20 % alebo 10 %).",
-      "zodpovedný": "Ekonómka MsÚ / školy",
-      "dni_pred_terminom": 20,
-      "poznamka": "Dokončiť do 22. 12. pred sviatkami.",
-      "zodpovedny": "",
-      "termin": "2026-12-22",
-      "po_termine": false
-     },
-     {
-      "uloha": "Zabezpečiť v rozpočte mesta na rok 2027 krytie spolufinancovania a vystaviť potvrdenie ekonomického oddelenia (resp. uznesenie MsZ).",
-      "zodpovedný": "Ekonomické oddelenie MsÚ, primátor",
-      "dni_pred_terminom": 19,
-      "poznamka": "Návrh rozpočtu 2027 je v pripomienkovaní od 25. 11. 2026, overiť termín MsZ.",
-      "zodpovedny": "",
-      "termin": "2026-12-23",
-      "po_termine": false
-     },
-     {
-      "uloha": "Dodanie posudku garanta",
-      "zodpovedný": "Externý garant",
-      "dni_pred_terminom": 15,
-      "poznamka": "Rezerva na sviatky.",
-      "zodpovedny": "",
-      "termin": "2026-12-27",
-      "po_termine": false
-     },
-     {
-      "uloha": "Vyplniť žiadosť v registračnom systéme FPU a nahrať prílohy.",
-      "zodpovedný": "Projektový manažér",
-      "dni_pred_terminom": 10,
-      "poznamka": "Po sviatkoch, 2. – 4. 1.",
-      "zodpovedny": "",
-      "termin": "2027-01-01",
-      "po_termine": false
-     },
-     {
-      "uloha": "Interná kontrola (rozpočet, prílohy, súlad s oprávnenými výdavkami a obmedzeniami) a pripomienky.",
-      "zodpovedný": "Prednosta MsÚ + riaditeľ organizátora",
-      "dni_pred_terminom": 6,
-      "poznamka": "Overiť, či nejde o voľnočasové, športové alebo družobné aktivity.",
-      "zodpovedny": "",
-      "termin": "2027-01-05",
-      "po_termine": false
-     },
-     {
-      "uloha": "Elektronické odoslanie žiadosti. Nenechávať na posledný deň (systém je v posledný deň otvorený len do 15:00).",
-      "zodpovedný": "Projektový manažér",
-      "dni_pred_terminom": 3,
-      "poznamka": "Cieľ 8. 1. 2027.",
-      "zodpovedny": "",
-      "termin": "2027-01-08",
-      "po_termine": false
-     },
-     {
-      "uloha": "Vytlačiť potvrdenie o podaní, podpis štatutára, doručiť fondu v stanovenom termíne.",
-      "zodpovedný": "Štatutár + podateľňa",
-      "dni_pred_terminom": 0,
-      "poznamka": "Overiť konkrétny termín a formu doručenia.",
-      "zodpovedny": "",
-      "termin": "2027-01-11",
-      "po_termine": false
-     },
-     {
-      "uloha": "Sledovať rozhodnutia rady FPU (predpoklad 21. 4. 2027) a pripraviť zmluvu a vyúčtovanie.",
-      "zodpovedný": "Projektový manažér",
-      "dni_pred_terminom": -100,
-      "poznamka": "Po termíne podania.",
-      "zodpovedny": "",
-      "termin": "2027-01-11",
-      "po_termine": false
-     }
-    ],
-    "napady_projektov": [
-     {
-      "nazov": "Detská prehliadka folklóru Šarišská Lipa",
-      "popis": "Regionálna prehliadka detských folklórnych súborov a ľudových speváckych skupín z Hornej Torysy a okolia, s dielňami a vystúpením. Mohlo by ísť o tradičné podujatie, ak ho organizujú.",
-      "vazba_na_profil": "FS Šarišská Lipa, Letná škola remesiel, mikroregión Horná Torysa",
-      "ziadatel": "ZŠ Hviezdoslavova / ZUŠ alebo OZ FS Šarišská Lipa"
-     },
-     {
-      "nazov": "Súťaž ZUŠ v hudbe a tanci",
-      "popis": "Okresná alebo regionálna súťaž a koncertná prehliadka mladých interpretov. Štatút súťaže je povinná príloha.",
-      "vazba_na_profil": "ZUŠ v meste, Tanečný klub Tília (len umelecký tanec)",
-      "ziadatel": "ZUŠ (po overení právnej subjektivity)"
-     },
-     {
-      "nazov": "Výtvarná alebo literárna súťaž a prehliadka detí",
-      "popis": "Súťaž s výstavou prác v Mestskej galérii, prípadne recitačná súťaž v literárnej oblasti.",
-      "vazba_na_profil": "Mestská galéria a knižnica, CVČ pri ZŠ",
-      "ziadatel": "ZŠ Hviezdoslavova (CVČ) alebo mesto, ak je oprávnené"
-     },
-     {
-      "nazov": "Festival detských a študentských divadiel a speváckych zborov",
-      "popis": "Prehliadka školských divadelných súborov a zborov (aj zbor pri chráme sv. Martina) s účasťou škôl okresu Sabinov.",
-      "vazba_na_profil": "Gymnázium Komenského 13, detský spevácky zbor",
-      "ziadatel": "Gymnázium Komenského 13 (PSK) alebo škola mesta"
-     },
-     {
-      "nazov": "Inkluzívna prehliadka 'Spolu na scéne'",
-      "popis": "Prehliadka s účasťou detí z lokality Za traťou a z komunitného centra. Musí ísť o všeobecné podujatie pre deti a mládež, nie primárne pre menšinu.",
-      "vazba_na_profil": "MRK Za traťou, komunitné centrum, NRO Sabinov",
-      "ziadatel": "Škola mesta alebo OZ v spolupráci s mestom"
-     }
-    ],
-    "overit": [],
-    "zdroje": [],
-    "alokacia": "",
-    "istota_dovod": "",
-    "istota": "nízka",
-    "predpripravene": {},
-    "itms_api": null,
-    "profil_hash": "a00605dfc904",
-    "planovaci_termin": "2027-01-11",
-    "planovaci_termin_zdroj": "termín podania"
    }
   }
  ],
@@ -6412,6 +5313,24 @@
     "hlavny_ziadatel": "\"\"",
     "dovod": "Výzva má kód NP (národný projekt) a vyhlasuje ju ÚV (PSK-UV-017), pričom žiadateľom je zvyčajne konkrétny štátny subjekt a nie obec; mesto Lipany ju nemôže podať. Výzva je navyše dátumovo uzavretá 31. 12. 2026 (dnes je 11. 12. 2026), a údaje o vyhlasovateľovi, oprávnených žiadateľoch a type sú v zázname prázdne.",
     "vylucujuci_dovod": "Národný projekt (kód NP-ESF+) – oprávneným žiadateľom nie je mesto; uzávierka 31. 12. 2026 je o necelé tri týždne."
+   }
+  },
+  {
+   "slug": "vybudovanie-katalogu-poplatkov",
+   "nazov": "Vybudovanie katalógu poplatkov",
+   "url": "https://mapapartnerstva.gov.sk/?vyzvy=vybudovanie-katalogu-poplatkov",
+   "datum_ukoncenia": "2027-02-18",
+   "vyhlasovatel": "",
+   "zdroj": "Mapa partnerstva",
+   "triedenie": {
+    "relevantne": false,
+    "skore": 5,
+    "kategorie": [
+     "ine"
+    ],
+    "hlavny_ziadatel": "",
+    "dovod": "Výzva je národný projekt (kód NP, MIRRI) s názvom „Vybudovanie katalógu poplatkov“, ktorý je určený pre konkrétny štátny subjekt, nie pre mesto. Mesto Lipany ju nemôže podať a nemá s ňou súvis; výzva nesúvisí s investíciami do budov, energetikou, cestovným ruchom ani inými prioritami mesta.",
+    "vylucujuci_dovod": "Národný projekt (NP) – žiadateľom nie je mesto ani iná oprávnená organizácia z Lipian; typ výzvy nie je pre obec oprávnený. Mapa partnerstva neuvádza vyhlasovateľa ani žiadateľov, takže oprávnený subjekt treba overiť priamo vo výzve."
    }
   },
   {
@@ -7511,196 +6430,6 @@
    }
   },
   {
-   "slug": "ext-37da6efcc0f3",
-   "nazov": "Výzva č. 5/2027 – 1.5.1 Tvorba pôvodnej slovenskej umeleckej literatúry",
-   "url": "https://www.fpu.sk/sk/podpora/1-5-1-tvorba-povodnej-slovenskej-umeleckej-literatury/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": false,
-    "skore": 8,
-    "kategorie": [
-     "ine"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany nie je oprávneným žiadateľom; prípadne fyzická osoba – autor/literát z Lipian alebo OZ (napr. literárny spolok) len ako odporúčanie",
-    "dovod": "Výzva je určená na tvorbu a vydávanie pôvodnej literatúry pre fyzické osoby-živnostníkov, OZ, nadácie a obchodné spoločnosti s oprávnením na vydavateľskú činnosť; mesto ako žiadateľ nie je oprávnené a nemá v profile literárny projekt. Výzva je pre mesto nerelevantná, najviac ju možno odporučiť miestnemu autorovi alebo OZ, ak takí existujú (overiť).",
-    "vylucujuci_dovod": "Typ žiadateľa: mesto (obec) nie je v zozname oprávnených žiadateľov. Výzva nie je zameraná na územie ani na mestské投资ky; zároveň zahŕňa len literárnu tvorbu a vydávanie, nie investície do budov alebo infraštruktúry."
-   }
-  },
-  {
-   "slug": "ext-0ddabb31b53e",
-   "nazov": "Výzva č. 5/2027 – 1.5.2 Vydávanie pôvodnej slovenskej umeleckej literatúry",
-   "url": "https://www.fpu.sk/sk/podpora/1-5-2-vydavanie-povodnej-slovenskej-umeleckej-literatury/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": false,
-    "skore": 8,
-    "kategorie": [
-     "ine"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany nie je oprávnený žiadateľ; relevantné by bolo len externé literárne vydavateľstvo alebo OZ s vydavateľskou činnosťou (nie mesto ani jeho organizácie bez vydavateľského oprávnenia)",
-    "dovod": "Výzva je dotácia z Fondu na podporu umenia pre subjekty s vydavateľskou činnosťou (živnostník, OZ, nezisková organizácia, obchodná spoločnosť, nadácia, prípadne nezisková organizácia založená obcou alebo VÚC). Obec ani mestské zariadenia (knižnica, galéria) nie sú v zozname oprávnených žiadateľov, a výzva nepodporuje aktivity knižníc. Nič v profile mesta nenaznačuje, že by mesto vydávalo pôvodnú literatúru, takže zámer nie je v profile; len Mestská knižnica ani Mestská galéria nemôžu žiadať. Lipanské FS Šarišská Lipa a iné OZ tiež nemajú v profile literárnu aktivitu.",
-    "vylucujuci_dovod": "Mesto Lipany a jeho organizácie nie sú oprávnenými žiadateľmi (chýba vydavateľská činnosť a ide o subjekt, ktorý nie je z taxatívneho zoznamu právnych foriem); zároveň výzva má termín do 11.01.2027, takže príprava v čase je veľmi krátka."
-   }
-  },
-  {
-   "slug": "ext-fefe113ba3a9",
-   "nazov": "Výzva č. 5/2027 – 1.5.5 Odborné vydávanie slovenskej literárnej klasiky",
-   "url": "https://www.fpu.sk/sk/podpora/1-5-5-odborne-vydavanie-slovenskej-literarnej-klasiky/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": false,
-    "skore": 8,
-    "kategorie": [
-     "ine"
-    ],
-    "hlavny_ziadatel": "\"\"",
-    "dovod": "Výzva je určená výlučne vydavateľom (živnostníci, OZ, neziskovky, nadácie, obchodné spoločnosti) na odborné vydávanie slovenskej literárnej klasiky; mesto Lipany ani jeho zariadenia (knižnica, galéria) nie sú oprávnení žiadatelia a mesto nemá vlastnú vydavateľskú činnosť. Relevantné len ak by miestny subjekt s vydavateľskou licenciou mal konkrétny projekt klasickej literatúry.",
-    "vylucujuci_dovod": "Žiadateľ musí byť vydavateľ (zoznam právnych foriem bez obce/mestského úradu a bez rozpočtových/príspevkových organizácií); mesto a jeho zariadenia nespĺňajú podmienky."
-   }
-  },
-  {
-   "slug": "ext-7eea5633a8cd",
-   "nazov": "Výzva č. 5/2027 – 1.5.7 Tvorba, vydávanie a šírenie audiokníh slovenských autorov",
-   "url": "https://www.fpu.sk/sk/podpora/1-5-7-tvorba-vydavanie-a-sirenie-audioknih-slovenskych-autorov/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": false,
-    "skore": 5,
-    "kategorie": [
-     "ine"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany nie je oprávnený žiadateľ; v Lipanoch nie je vydavateľstvo, ktoré by výzvu mohlo podať (overiť u Mestskej knižnice a OZ)",
-    "vylucujuci_dovod": "Oprávnený žiadateľ musí byť vydavateľstvo s oprávnením na výkon činnosti a skúsenosťami s celým procesom a distribúciou audiokníh; mesto ani obec nie je v zozname právnych foriem. Mesto ani mestské zariadenia (knižnica, galéria, TIC) nie sú vydavatelia audiokníh.",
-    "dovod": "Výzva je určená vydavateľstvám (obchodné spoločnosti, OZ, nadácie a pod.) na tvorbu a šírenie audiokníh slovenskej literatúry; mesto Lipany ju nemôže podať a v meste nie je známy vydavateľ audiokníh. Výzvu môže mesto len odporúčať prípadnému literárnemu OZ alebo vydavateľovi v regióne, ak existuje. Bez relevancie pre mesto, dotácia 1 000–20 000 €, príjem žiadostí do 11. 1. 2027 (čerpanie od 1. 7. 2027), spolufinancovanie 10 %."
-   }
-  },
-  {
-   "slug": "ext-5f6f108f0992",
-   "nazov": "Výzva č. 5/2027 – 8.1 Podpora detí a mládeže – divadlo",
-   "url": "https://www.fpu.sk/sk/podpora/8-1-divadlo/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": false,
-    "skore": 12,
-    "kategorie": [
-     "skoly",
-     "mesto",
-     "oz"
-    ],
-    "hlavny_ziadatel": "Žiadne konkrétne – mesto Lipany nemá známe detské či mládežnícke divadelné zoskupenie priamo pod sebou; prípadne ZŠ/ZUŠ ako odporúčanie, ak by pripravili inscenáciu",
-    "dovod": "Výzva podporuje tvorbu a uvedenie divadelných inscenácií detských a mládežníckych divadiel; nie je to typ výzvy na investície do budov ani na infraštruktúru, ktoré mesto primárne potrebuje. Termín je extrémne krátky (do 11. 1. 2027) a nemáme v profile mesta žiadny pripravený divadelný projekt, takže podanie nie je reálne bez rýchleho rozhodnutia o konkrétnom projekte.",
-    "vylucujuci_dovod": "Nie je vylučujúci dôvod. Mesto Lipany (nad 1 000 obyvateľov) je oprávnený typ, ale mesto ako obec nie je v zozname oprávnených žiadateľov explicitne uvedené (oprávnené sú rozpočtové/príspevkové org. obce, nezisková org. založená obcou, OZ, ZŠ, ZUŠ, s.r.o.). Priamo mesto ako samosprávny celok teda výzvu nepodáva; relevantné je len cez jeho organizácie."
-   }
-  },
-  {
-   "slug": "ext-9ea4c8ee5fc1",
-   "nazov": "Výzva č. 5/2027 – 8.3 Podpora detí a mládeže – hudba",
-   "url": "https://www.fpu.sk/sk/podpora/8-3-hudba/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 45,
-    "kategorie": [
-     "skoly",
-     "mesto",
-     "oz"
-    ],
-    "hlavny_ziadatel": "ZUŠ alebo ZŠ/SŠ v zriaďovateľskej pôsobnosti Mesta Lipany (ak bude mať hudobný projekt); mesto ako zriaďovateľ odporúča, alebo folklórny súbor Šarišská Lipa / iné OZ. Mesto Lipany priamo nie je hlavným žiadateľom – v úvahe je len ako zriaďovateľ/odporúčateľ.",
-    "dovod": "Výzva je oprávnená pre obce nad 1 000 obyvateľov (rozpočtové/príspevkové org. obce, ZUŠ, školy, OZ, obchodné spoločnosti) a nemá územné obmedzenie, takže Lipany spĺňajú podmienky. Je však len pre hudobné projekty detských/mládežníckych interpretov (koncert, tvorba diela) s dotáciou 1 000–15 000 € a spolufinancovaním 20 % (zriaďovateľská pôsobnosť) alebo 10 % (ostatní); termín je veľmi krátky (do 11. 1. 2027), navyše treba potvrdenia o návšteve školy a vysporiadané autorské práva, a ak ide o tvorbu diela, platia aj obmedzenia na generatívnu AI.",
-    "vylucujuci_dovod": null
-   }
-  },
-  {
-   "slug": "ext-a08deadd35fc",
-   "nazov": "Výzva č. 5/2027 – 8.4 Podpora detí a mládeže – výtvarné a vizuálne umenie",
-   "url": "https://www.fpu.sk/sk/podpora/8-4-podpora-deti-a-mladeze-vytvarne-a-vizualne-umenie/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 45,
-    "kategorie": [
-     "skoly",
-     "mesto",
-     "oz"
-    ],
-    "hlavny_ziadatel": "ZUŠ alebo ZŠ/SŠ v Lipanoch (zriaďovateľ mesto) – mesto Lipany ako zriaďovateľ môže žiadať len cez svoju rozpočtovú/príspevkovú organizáciu alebo vlastnú nezisk. organizáciu; mesto priamo nie je v zozname oprávnených subjektov. Odporúčame odporučiť ZUŠ/ZŠ Hviezdoslavova alebo Komenského, prípadne ŠK/OZ s výtvarným programom.",
-    "vylucujuci_dovod": "Mesto Lipany priamo nie je oprávneným žiadateľom (právna forma obce nie je v zozname). Výzva je len pre subjekty tvoriace výtvarné umenie a organizácie s kultúrnym vzdelávaním detí a mládeže.",
-    "dovod": "Podprogram podporuje tvorbu a výstavy detí a mládeže vo výtvarnom umení, dotácia 1 000–15 000 € s 20 % spolufinancovaním pre zriaďovateľa. Termín je veľmi krátky (do 11. 1. 2027), žiadosť treba stihnúť za pár týždňov a navyše treba poštou listinný originál čestného vyhlásenia o návšteve školy účinkujúcich a dodržať pravidlo o generatívnej AI pri tvorbe diel. Relevantné pre školy a ZUŠ v Lipanoch, nie priamo pre mesto."
-   }
-  },
-  {
-   "slug": "ext-2b0e74b8a39d",
-   "nazov": "Výzva č. 5/2027 – 8.5 Podpora detí a mládeže – literatúra",
-   "url": "https://www.fpu.sk/sk/podpora/8-5-podpora-deti-a-mladeze-literatura/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 35,
-    "kategorie": [
-     "mesto",
-     "skoly",
-     "oz"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany nepriamo (ako zriaďovateľ ZŠ/ZUŠ, ak by išlo o knižné dielo žiakov); hlavne ZŠ Hviezdoslavova 1 alebo ZŠ Komenského 113 ako žiadateľ/prijímateľ, prípadne Mestská knižnica Lipany ako príspevková organizácia mesta (overiť), alebo OZ/folklórny súbor – iba ak by projekt bol knižná publikácia detských/mládežníckych autorov. Mesto ako žiadateľ nie je cieľová skupina.",
-    "dovod": "Výzva je dotácia FPU na tvorbu a vydanie knižnej literatúry detí a mládeže, čerpanie od 1. 1. 2027, 1 000–15 000 €, spolufinancovanie 20 % (zriaďovateľská pôsobnosť) alebo 10 % (ostatní). Podať môžu aj ZŠ a ZUŠ zriadené obcou, ale mesto priamo nie je typickým žiadateľom a výzva nie je územne viazaná na PSK; termín je veľmi krátky (do 11. 1. 2027) a výzva nie je zameraná na investície ani na priority mesta (cestovný ruch, doprava, energie). Skóre nízke, odporúčam len ako tip pre školy/knižnicu.",
-    "vylucujuci_dovod": null
-   }
-  },
-  {
-   "slug": "ext-d6f622a0f42e",
-   "nazov": "Výzva č. 5/2027 – 8.6 Podpora detí a mládeže – tradičná ľudová kultúra a folklór",
-   "url": "https://www.fpu.sk/sk/podpora/8-6-podpora-deti-a-mladeze-tradicna-ludova-kultura-a-folklor/",
-   "datum_ukoncenia": "2027-01-11",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": true,
-    "skore": 45,
-    "kategorie": [
-     "skoly",
-     "oz",
-     "mesto"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany nie je oprávneným žiadateľom priamo za seba (zámer nie je v jeho pôsobnosti). Reálne: ZUŠ alebo ZŠ/ŠKD v Lipanoch (ak má folklórny súbor, napr. Folklórny súbor Šarišská Lipa pri škole alebo jeho OZ), alebo OZ Folklórny súbor Šarišská Lipa. Mesto môže odporučiť a podporiť, ako zriaďovateľ rozpočtovej/príspevkovej org. vystupuje len ak je žiadateľom ním riadená organizácia.",
-    "dovod": "Výzva je otvorená do 11. 1. 2027 a je určená pre folklórne telesá a organizácie pracujúce s deťmi a mládežou (vrátane ZŠ, ZUŠ a OZ) s dotáciou 1 000–15 000 € a 10 % spolufinancovaním (20 % pri zriaďovateľskej pôsobnosti obce). Pre Lipany ide o relevantnú výzvu pre folklórny súbor Šarišská Lipa alebo ZUŠ/ZŠ, nie pre samotné mesto, a termín je veľmi krátky (necelý mesiac), preto je potrebné žiadosť pripraviť okamžite. Overiť: či je FS Šarišská Lipa detským/mládežníckym telesom, jeho právnu formu (OZ alebo pri škole) a či má zámer s verejným podujatím; overiť, či je v registračnom systéme FPU a či bude mať k 11. 1. 2027 potrebné prílohy (dramaturgický zámer, čestné vyhlásenie o návšteve školy – originál poštou).",
-    "vylucujuci_dovod": null
-   }
-  },
-  {
-   "slug": "ext-b9908b7f2ff7",
-   "nazov": "Výzva č. 4/2027 – 10.2.1 Štipendiá v oblasti tanca",
-   "url": "https://www.fpu.sk/sk/podpora/10-2-1-stipendia-v-oblasti-tanca/",
-   "datum_ukoncenia": "2026-12-21",
-   "vyhlasovatel": "Fond na podporu umenia",
-   "zdroj": "Fond na podporu umenia",
-   "triedenie": {
-    "relevantne": false,
-    "skore": 3,
-    "kategorie": [
-     "ine"
-    ],
-    "hlavny_ziadatel": "Mesto Lipany nie je oprávneným žiadateľom. Výzva je určená výlučne fyzickým osobám – jednotlivým tanečníkom. Mesto môže len informovať miestnych tanečníkov, ak nejaký existuje.",
-    "dovod": "Štipendium 10.2.1 je len pre fyzické osoby pôsobiace v tanci, nie pre obce, školy, cirkev ani OZ. Termín je 21. 12. 2026, čiže do 10 dní od dnešného dátumu, a výzva je podľa zdroja možno už zatvorená. Odporúčam len informačne preposlať túto výzvu talentovaným jednotlivcom z Lipian, ak existujú.",
-    "vylucujuci_dovod": "Typ žiadateľa: oprávnený je výlučne fyzická osoba (jednotlivec) v oblasti tanca, nie obec ani organizácie. Mesto nemôže žiadať."
-   }
-  },
-  {
    "slug": "kyberneticka-bezpecnost-samosprav-do-6000-obyvatelov",
    "nazov": "Kybernetická bezpečnosť samospráv do 6000 obyvateľov",
    "url": "https://mapapartnerstva.gov.sk/?vyzvy=kyberneticka-bezpecnost-samosprav-do-6000-obyvatelov",
@@ -7771,10 +6500,31 @@
     "dovod": "Výzva na nákup HW pre záložné dátové centrum je určená na IT infraštruktúru (pravdepodobne pre štátnu správu alebo subjekty s dátovým centrom, kód 16I04 patrí do komponentu digitalizácie). Mesto Lipany nemá v profile záložné dátové centrum ani plánovaný IT projekt tohto typu; typ žiadateľa, vyhlasovateľ ani podmienky výzvy nie sú v dátach uvedené.",
     "vylucujuci_dovod": "Nie je jasné, či je oprávneným žiadateľom samospráva (obec); výzva je zjavne zameraná na dátové centrá, ktoré mesto nemá. Chýbajú údaje o vyhlasovateľovi, type výzvy, termíne a oprávnených žiadateľoch."
    }
+  },
+  {
+   "slug": "ext-b060eb8aa683",
+   "nazov": "Výzva č. 5/2027",
+   "url": "https://www.fpu.sk/sk/vyzvy/",
+   "datum_ukoncenia": "2027-01-11",
+   "vyhlasovatel": "Fond na podporu umenia",
+   "zdroj": "Fond na podporu umenia",
+   "triedenie": {
+    "relevantne": true,
+    "skore": 45,
+    "kategorie": [
+     "mesto",
+     "skoly",
+     "cirkev",
+     "oz"
+    ],
+    "hlavny_ziadatel": "Mesto Lipany nie je v tejto výzve uvedené ako oprávnený žiadateľ (výzva sa zatiaľ nedá priradiť k žiadnemu konkrétnemu subjektu). Pre mesto by bol relevantný program 8.x (Podpora detí a mládeže), ak ho FPU v zásadach pre mesto otvorí. Pre ZUŠ, školy alebo OZ (folklórny súbor, tanečný klub) ide o odporúčanie.",
+    "dovod": "Výzva č. 5/2027 je dotačná výzva Fondu na podporu umenia s termínom do 11. 1. 2027, ktorý je o 20 dní. Relevantné sú najmä programy 8.1–8.7 pre deti a mládež (divadlo, tanec, hudba, výtvarné umenie, folklór) a 1.5.x pre literatúru; ide však o kultúrne programy bez priameho vzťahu k investíciám mesta. Pre mesto je to skôr odporúčanie pre ZUŠ, ZŠ, folklórny súbor Šarišská Lipa alebo tanečný klub Tília. Podanie ide výhradne cez portál FPU, nie cez ITMS21+, a oprávnenosť žiadateľa (napr. mesto ako žiadateľ, obec nad 1 000 obyvateľov) treba overiť v Zásadách a prioritách na rok 2027.",
+    "vylucujuci_dovod": null
+   }
   }
  ],
  "statistika": {
-  "na_mape": 807,
+  "na_mape": 814,
   "zdroje": [
    "Mapa partnerstva",
    "Informačná poradenská linka MIRRI SR (prehľad všetkých výziev)",
@@ -7786,8 +6536,8 @@
    "Úrad splnomocnenca vlády pre rómske komunity",
    "Fond na podporu športu – športová infraštruktúra"
   ],
-  "aktivne_psk": 123,
-  "relevantne": 15,
+  "aktivne_psk": 112,
+  "relevantne": 12,
   "nove_analyzy": 0
  }
 }
